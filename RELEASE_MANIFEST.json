@@ -1,0 +1,177 @@
+{
+  "exact_v76_checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+  "exact_v76_trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+  "formal_seed": 42,
+  "formal_variant": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
+  "generated_at": "2026-09-18T23:24:25.227986",
+  "policy": {
+    "checkpoint_reserialized": false,
+    "formal_checkpoint_byte_exact": true,
+    "original_files_modified": false,
+    "v50_warmstart_included": false,
+    "v75_graph_splits_included": false
+  },
+  "purpose": "Frozen HGT/WRSG upstream artifact used by ArchiGuard.",
+  "release_copies": [
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/artifacts/v76/original/step5s_c_clean_masked_runtime_hgt_trainer.py",
+      "sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+      "size_bytes": 92537,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5s_c_clean_masked_runtime_hgt_trainer.py"
+    },
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/checkpoints/wrsg_hgt_v76_seed42.pt",
+      "sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+      "size_bytes": 20586307,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2/seed_42/best_model.pt"
+    },
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/artifacts/v76/config/graph_spec.json",
+      "sha256": "3935376d5e70fdacb83f126537c347cb5b87e9014245800f57119ce90eee849c",
+      "size_bytes": 19202,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5g_b_hgt_graph_spec.json"
+    },
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/artifacts/v76/config/variant_plan.json",
+      "sha256": "868870d87699fab4e339ca6a0105290dacbe039f15bdba1387c1ded9494bb139",
+      "size_bytes": 1581,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5g_b_hgt_variant_plan.json"
+    },
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/artifacts/v76/results/train_summary.json",
+      "sha256": "e659c91148ead349b777e965bc6802f58fd591308ba0d40ad72e4d2485902bbc",
+      "size_bytes": 35498,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5g_b_hgt_train_summary.json"
+    },
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/artifacts/v76/audit/hgt_sanity.json",
+      "sha256": "268412418b12d0f5cd51fb263ce9041b837b3be6f0622a3dbf30e16930e8fa9d",
+      "size_bytes": 11527,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5g_b_hgt_sanity.json"
+    },
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/artifacts/v76/audit/patch_report.json",
+      "sha256": "d0c78adf250bf7321336f6e89e1f459ec601fd15f847bc9ba997b3f9c2d12d8d",
+      "size_bytes": 787,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5s_c_patch_report.json"
+    },
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/artifacts/v76/results/metrics.json",
+      "sha256": "d51810d435d7c2c7cd1173c1b12135b8dc723364a82ef6f7c61662bd82acb83c",
+      "size_bytes": 11207,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2/seed_42/metrics.json"
+    },
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/artifacts/v76/results/training_log.csv",
+      "sha256": "2dae7489bc32331cda7c41683cdd13695334340c36ed49c4911da8bf9ff91052",
+      "size_bytes": 5782,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2/seed_42/training_log.csv"
+    },
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/artifacts/v76/results/resume_status.json",
+      "sha256": "a0106aefd2e1c500ad0f45f83c9ec87f58b28e47802abf5f28f928c8fc0d7b33",
+      "size_bytes": 538,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2/seed_42/resume_status.json"
+    },
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/data/manifests/v76_data_inventory.json",
+      "sha256": "0e67137cb56457625fe2dd9228c89fc4651b2f5e455b8d8c85f71acab346e9be",
+      "size_bytes": 1610,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v95g_step5s_al_v76_clean_ancestor_certification_seed42/v95g_data_inventory.json"
+    },
+    {
+      "destination": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/artifacts/v76/audit/lineage_hash_audit.json",
+      "sha256": "c1dc0340ec9ede13ae2cd95e1a6919aa11a2374ac67e490e1ee1850182770616",
+      "size_bytes": 1628,
+      "source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v102b1_context_hardpair_exact_v76_finetune_seed42/preparation/v102b1_lineage_and_hash_audit.json"
+    }
+  ],
+  "release_name": "ArchiGuard_HGT_V76_release",
+  "sources": {
+    "optional_audits": {
+      "v102b1_lineage_hash_audit": {
+        "exists": true,
+        "git_lfs_pointer": false,
+        "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v102b1_context_hardpair_exact_v76_finetune_seed42/preparation/v102b1_lineage_and_hash_audit.json",
+        "sha256": "c1dc0340ec9ede13ae2cd95e1a6919aa11a2374ac67e490e1ee1850182770616",
+        "size_bytes": 1628,
+        "size_human": "1.59 KB"
+      },
+      "v95g_data_inventory": {
+        "exists": true,
+        "git_lfs_pointer": false,
+        "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v95g_step5s_al_v76_clean_ancestor_certification_seed42/v95g_data_inventory.json",
+        "sha256": "0e67137cb56457625fe2dd9228c89fc4651b2f5e455b8d8c85f71acab346e9be",
+        "size_bytes": 1610,
+        "size_human": "1.57 KB"
+      }
+    },
+    "v50_warm_start": {
+      "exists": false,
+      "git_lfs_pointer": false,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v50_step5h_full_only_finegrained_seed42/hgt_full_runtime__rt_full__sel_performance__h128_l2/seed_42/best_model.pt",
+      "sha256": null,
+      "size_bytes": null,
+      "size_human": null
+    },
+    "v75_graph_splits": {
+      "test": {
+        "exists": true,
+        "expected_graph_n": 1790,
+        "expected_sha256": "e0a9b69ce94691dc56b9c7ab2d68b6981ca9eeae9d4125fc0eda2053d850cc51",
+        "git_lfs_pointer": false,
+        "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_test.pt",
+        "sha256": "e0a9b69ce94691dc56b9c7ab2d68b6981ca9eeae9d4125fc0eda2053d850cc51",
+        "sha256_exact": true,
+        "size_bytes": 79251463,
+        "size_human": "75.58 MB"
+      },
+      "train": {
+        "exists": true,
+        "expected_graph_n": 15688,
+        "expected_sha256": "4d47415a3636ec483db28b51040cd1d03bc642da0f1fb40cb38b5c88b0c5be5f",
+        "git_lfs_pointer": false,
+        "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_train.pt",
+        "sha256": "4d47415a3636ec483db28b51040cd1d03bc642da0f1fb40cb38b5c88b0c5be5f",
+        "sha256_exact": true,
+        "size_bytes": 747165819,
+        "size_human": "712.55 MB"
+      },
+      "val": {
+        "exists": true,
+        "expected_graph_n": 1812,
+        "expected_sha256": "7b782547684f2c4d1556a89e07c564fba32a467ddba4d6e15557728ee24ac2cd",
+        "git_lfs_pointer": false,
+        "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_val.pt",
+        "sha256": "7b782547684f2c4d1556a89e07c564fba32a467ddba4d6e15557728ee24ac2cd",
+        "sha256_exact": true,
+        "size_bytes": 79801945,
+        "size_human": "76.11 MB"
+      }
+    },
+    "v75_trainer": {
+      "exists": true,
+      "git_lfs_pointer": false,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/step5s_b_patched_full_only_hgt_trainer.py",
+      "sha256": "bf127b3e06351ad17d74e43a755b04c71b23cfebd75e6be9f55e828478f8cf00",
+      "size_bytes": 84583,
+      "size_human": "82.60 KB"
+    },
+    "v76_checkpoint": {
+      "exists": true,
+      "git_lfs_pointer": false,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2/seed_42/best_model.pt",
+      "sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+      "size_bytes": 20586307,
+      "size_human": "19.63 MB"
+    },
+    "v76_trainer": {
+      "exists": true,
+      "git_lfs_pointer": false,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5s_c_clean_masked_runtime_hgt_trainer.py",
+      "sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+      "size_bytes": 92537,
+      "size_human": "90.37 KB"
+    }
+  }
+}

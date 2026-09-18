@@ -1,0 +1,144 @@
+000043:   MAX_EPOCHS=50 PATIENCE=8 BATCH_SIZE=48 HIDDEN_DIM=128 HGT_LAYERS=2 \
+000047:   MODE=all SEEDS=42 MAX_EPOCHS=3 VARIANT_SET=quick \
+000143:             "optimizer_not_loaded=true scheduler_not_loaded=true",
+000205: MAX_EPOCHS = int(os.environ.get("MAX_EPOCHS", "50"))
+000206: PATIENCE = int(os.environ.get("PATIENCE", "8"))
+000207: BATCH_SIZE = int(os.environ.get("BATCH_SIZE", "48"))
+000208: HIDDEN_DIM = int(os.environ.get("HIDDEN_DIM", "128"))
+000209: HGT_LAYERS = int(os.environ.get("HGT_LAYERS", "2"))
+000210: MLP_LAYERS = int(os.environ.get("MLP_LAYERS", "2"))
+000211: DROPOUT = float(os.environ.get("DROPOUT", "0.20"))
+000212: LR = float(os.environ.get("LR", "7e-4"))
+000213: WEIGHT_DECAY = float(os.environ.get("WEIGHT_DECAY", "1e-4"))
+000215: ROBUSTNESS_LOSS_WEIGHT = float(os.environ.get("ROBUSTNESS_LOSS_WEIGHT", "0.20"))
+000230: THRESHOLD_MIN = float(os.environ.get("THRESHOLD_MIN", "0.05"))
+000231: THRESHOLD_MAX = float(os.environ.get("THRESHOLD_MAX", "0.95"))
+000232: THRESHOLD_STEP = float(os.environ.get("THRESHOLD_STEP", "0.01"))
+000236:     "wrong_answer", "hidden_failure", "failure_type", "correctness", "robustness",
+000251:     "v31_step5d_fix_v4_1_target_label_inference_head", "v32_step5e_high_f1_binary_threshold_ensemble",
+000413: def get_robustness_label(g: Dict[str, Any]) -> int:
+000414:     y = label_to_int(get_labels(g).get("robustness_label"), default=1)
+000464:             "max_epochs": MAX_EPOCHS,
+000465:             "patience": PATIENCE,
+000466:             "batch_size": BATCH_SIZE,
+000467:             "hidden_dim": HIDDEN_DIM,
+000468:             "hgt_layers": HGT_LAYERS,
+000469:             "mlp_layers": MLP_LAYERS,
+000470:             "dropout": DROPOUT,
+000471:             "lr": LR,
+000472:             "weight_decay": WEIGHT_DECAY,
+000473:             "robustness_loss_weight": ROBUSTNESS_LOSS_WEIGHT,
+000524:     robustness = [get_robustness_label(g) for g in graphs]
+000559:         "robustness": dict(Counter(str(x) for x in robustness)),
+000561:         "invalid_robustness_count": sum(1 for x in robustness if x not in {0, 1, 2}),
+001043:         yr = get_robustness_label(g)
+001051:             "y_robustness": yr,
+001081:     def __init__(self, spec: GraphSpec, hidden_dim: int, dropout: float):
+001084:         self.hidden_dim = hidden_dim
+001087:             sanitize_name(nt): nn.Linear(hidden_dim, hidden_dim)
+001092:             edge_module_name(et): nn.Linear(hidden_dim, hidden_dim)
+001097:             sanitize_name(nt): nn.LayerNorm(hidden_dim)
+001101:         self.dropout = nn.Dropout(dropout)
+001113:                 new_h[nt] = torch.zeros(0, self.hidden_dim, device=device)
+001114:                 msg_sum[nt] = torch.zeros(0, self.hidden_dim, device=device)
+001167:             x = self.dropout(x)
+001174:     def __init__(self, spec: GraphSpec, hidden_dim: int, layers: int, dropout: float):
+001177:         self.hidden_dim = hidden_dim
+001180:             sanitize_name(nt): nn.Linear(spec.node_dims[nt], hidden_dim)
+001185:             sanitize_name(nt): nn.Parameter(torch.zeros(hidden_dim))
+001190:             HGTLayer(spec, hidden_dim, dropout)
+001195:         self.readout_dim = len(spec.node_types) * hidden_dim * 2 + 7
+001206:                 h[nt] = torch.zeros(0, self.hidden_dim, device=device)
+001220:                 parts.append(torch.zeros(self.hidden_dim * 2, device=device))
+001238:         self.encoder = HGTPairContrastEncoder(spec, HIDDEN_DIM, HGT_LAYERS, DROPOUT)
+001242:         for _ in range(max(1, MLP_LAYERS)):
+001243:             mlp += [nn.Linear(d, HIDDEN_DIM), nn.GELU(), nn.Dropout(DROPOUT)]
+001244:             d = HIDDEN_DIM
+001246:         self.binary = nn.Linear(HIDDEN_DIM, 2)
+001247:         self.robustness = nn.Linear(HIDDEN_DIM, 3)
+001254:             "robustness_logits": self.robustness(h),
+001270: def class_weights_robustness(graphs: List[Dict[str, Any]]) -> torch.Tensor:
+001271:     vals = [get_robustness_label(g) for g in graphs]
+001304:     yr = batch_labels(batch, "y_robustness")
+001306:     lb = F.cross_entropy(out["binary_logits"], yb, weight=bw)
+001307:     lr = F.cross_entropy(out["robustness_logits"], yr, weight=rw) if ROBUSTNESS_LOSS_WEIGHT > 0 else out["robustness_logits"].sum() * 0.0
+001310:     loss = lb + ROBUSTNESS_LOSS_WEIGHT * lr + CONTRASTIVE_LOSS_WEIGHT * lc
+001314:         "loss_robustness": float(lr.detach().cpu()),
+001319: def threshold_candidates() -> List[float]:
+001321:     t = THRESHOLD_MIN
+001322:     while t <= THRESHOLD_MAX + 1e-9:
+001324:         t += THRESHOLD_STEP
+001328: def predict_labels_from_probs(p_high: List[float], threshold: float) -> List[int]:
+001329:     return [2 if p >= threshold else 0 for p in p_high]
+001369: def subset_metrics(rows: List[Dict[str, Any]], threshold: float) -> Dict[str, Any]:
+001372:     return basic_metrics(y, predict_labels_from_probs(p, threshold))
+001375: def metrics_from_rows(rows: List[Dict[str, Any]], threshold: float, selection_mode: str) -> Dict[str, Any]:
+001378:     pred = predict_labels_from_probs(p, threshold)
+001382:         r["threshold"] = threshold
+001388:     m["threshold"] = threshold
+001403:             m[name] = subset_metrics(items, threshold)
+001423: def tune_threshold(rows: List[Dict[str, Any]], selection_mode: str) -> Tuple[float, Dict[str, Any]]:
+001425:     for t in threshold_candidates():
+001434: def robustness_macro_f1(y_true: List[int], y_pred: List[int]) -> float:
+001460:         pr = out["robustness_logits"].argmax(-1).detach().cpu().tolist()
+001468:                 "y_true_robustness": item["y_robustness"],
+001469:                 "y_pred_robustness": pr[i],
+001484:         f"__h{HIDDEN_DIM}_l{HGT_LAYERS}"
+001590:         for k in ["macro_f1", "acc", "false_high", "false_low", "recall_low", "recall_high", "threshold"]:
+001618:     return DataLoader(ds, batch_size=BATCH_SIZE, shuffle=train, collate_fn=collate_graphs, num_workers=0)
+001642:                 "train_loss", "train_loss_binary", "val_loss", "threshold",
+001644:                 "val_recall_high", "val_codecontests_f1", "lr", "sec"
+001671:     opt: torch.optim.Optimizer,
+001693:         "optimizer_state": opt.state_dict(),
+001698:             "threshold": float(best.get("threshold", 0.5)),
+001704:         "hidden_dim": HIDDEN_DIM,
+001705:         "hgt_layers": HGT_LAYERS,
+001706:         "max_epochs": MAX_EPOCHS,
+001725:     opt: torch.optim.Optimizer,
+001735:       restores model/optimizer/scheduler from latest_checkpoint.pt and continues
+001744:       loads best_model.pt and continues training with a fresh optimizer. Use
+001750:     best = {"score": -1e18, "epoch": -1, "threshold": 0.5, "path": exp_dir / "best_model.pt"}
+001761:                 if ckpt.get("optimizer_state") is not None:
+001762:                     opt.load_state_dict(ckpt["optimizer_state"])
+001769:                     "threshold": safe_float(b.get("threshold"), 0.5),
+001796:                     best_threshold = safe_float(best_row.get("threshold"), safe_float(ckpt.get("threshold"), 0.5))
+001801:                     best_threshold = safe_float(ckpt.get("threshold"), 0.5)
+001808:                     "threshold": best_threshold,
+001817:                     return MAX_EPOCHS + 1, best, bad, logs, "eval_best_only"
+001823:                         f"start_epoch={start_epoch}, optimizer is fresh"
+001892:     rw = class_weights_robustness(train_graphs).to(DEVICE)
+001894:     opt = torch.optim.AdamW(model.parameters(), lr=LR, weight_decay=WEIGHT_DECAY)
+001895:     scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(opt, mode="max", factor=0.5, patience=3)
+001911:     print(f"resume_mode={resume_mode} start_epoch={start_epoch} max_epochs={MAX_EPOCHS} best_epoch={best['epoch']}")
+001914:     if start_epoch <= MAX_EPOCHS:
+001915:         for epoch in range(start_epoch, MAX_EPOCHS + 1):
+001926:                 "max_epochs": MAX_EPOCHS,
+001942:             threshold, val_m = tune_threshold(val_rows, v["selection_mode"])
+001950:                 "threshold": threshold,
+001959:                 "lr": opt.param_groups[0]["lr"],
+001965:                 best = {"score": row["val_score"], "epoch": epoch, "threshold": threshold, "path": exp_dir / "best_model.pt"}
+001973:                     "threshold": threshold,
+001974:                     "hidden_dim": HIDDEN_DIM,
+001975:                     "hgt_layers": HGT_LAYERS,
+001991:                 f"thr={threshold:.2f} score={row['val_score']:.4f} sec={row['sec']:.1f}"
+001994:             if bad >= PATIENCE:
+002000:             f"start_epoch={start_epoch} > MAX_EPOCHS={MAX_EPOCHS}; evaluating best model only."
+002017:                 "threshold": safe_float(ckpt_latest.get("best", {}).get("threshold"), 0.5),
+002018:                 "hidden_dim": HIDDEN_DIM,
+002019:                 "hgt_layers": HGT_LAYERS,
+002037:     threshold = float(ckpt.get("threshold", best.get("threshold", 0.5)))
+002042:     val_m = metrics_from_rows(val_rows, threshold, v["selection_mode"])
+002043:     test_m = metrics_from_rows(test_rows, threshold, v["selection_mode"])
+002046:         yr_true = [label_to_int(r["y_true_robustness"]) for r in rows]
+002047:         yr_pred = [label_to_int(r["y_pred_robustness"]) for r in rows]
+002048:         m["robustness_macro_f1"] = robustness_macro_f1(yr_true, yr_pred)
+002059:         "hidden_dim": HIDDEN_DIM,
+002060:         "hgt_layers": HGT_LAYERS,
+002061:         "mlp_layers": MLP_LAYERS,
+002063:         "best": {"epoch": best["epoch"], "score": best["score"], "threshold": threshold, "path": str(best["path"])},
+002098:         "threshold": r["best"]["threshold"],
+002113:         "test_robustness_macro_f1": t.get("robustness_macro_f1"),
+002147:             "test_robustness_macro_f1",
+002202:     thr, val_m = tune_threshold(val_rows, v["selection_mode"])
+002214:         "threshold": thr,
+002239:             "threshold": er["threshold"],

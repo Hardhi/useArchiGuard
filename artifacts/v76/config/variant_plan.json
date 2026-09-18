@@ -1,0 +1,37 @@
+{
+  "variant_set": "single_seed_core",
+  "plan": [
+    {
+      "name": "hgt_full_profile_clean",
+      "profile_mode": "profile",
+      "runtime_mode": "full",
+      "selection_mode": "performance",
+      "hypothesis": "Clean profile node with full runtime/compile/backend signals; source shortcut removed.",
+      "variant_name": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+    },
+    {
+      "name": "hgt_strong_profile_clean",
+      "profile_mode": "profile",
+      "runtime_mode": "strong_only",
+      "selection_mode": "performance",
+      "hypothesis": "Clean profile node using only trusted strong-negative runtime evidence; weak/no-patch/source removed.",
+      "variant_name": "hgt_strong_profile_clean__profile_profile__rt_strong_only__sel_performance__h128_l2"
+    },
+    {
+      "name": "hgt_no_runtime_profile_struct",
+      "profile_mode": "profile",
+      "runtime_mode": "none",
+      "selection_mode": "performance",
+      "hypothesis": "Profile node keeps only structural and code/test-size statistics; all runtime/source signals removed.",
+      "variant_name": "hgt_no_runtime_profile_struct__profile_profile__rt_none__sel_performance__h128_l2"
+    },
+    {
+      "name": "hgt_no_profile_no_runtime",
+      "profile_mode": "no_profile",
+      "runtime_mode": "none",
+      "selection_mode": "performance",
+      "hypothesis": "Strict baseline: profile node and profile edges removed; runtime evidence removed.",
+      "variant_name": "hgt_no_profile_no_runtime__profile_no_profile__rt_none__sel_performance__h128_l2"
+    }
+  ]
+}

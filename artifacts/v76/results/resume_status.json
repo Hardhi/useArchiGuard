@@ -1,0 +1,6 @@
+{
+  "state": "complete",
+  "metrics": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2/seed_42/metrics.json",
+  "latest_checkpoint": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2/seed_42/latest_checkpoint.pt",
+  "updated_at": "2026-07-02 07:52:55"
+}

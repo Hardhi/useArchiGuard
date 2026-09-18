@@ -1,0 +1,94 @@
+{
+  "artifact": "ArchiGuard WRSG HGT V76",
+  "checkpoint_metadata": {
+    "edge_types_n": 114,
+    "epoch": 18,
+    "hgt_layers": 2,
+    "hidden_dim": 128,
+    "keys": [
+      "epoch",
+      "graph_spec",
+      "hgt_layers",
+      "hidden_dim",
+      "model_state",
+      "run_version",
+      "seed",
+      "threshold",
+      "val_score",
+      "variant",
+      "variant_name"
+    ],
+    "load_ok": true,
+    "node_types_n": 18,
+    "run_version": "step5s_c_clean_masked_runtime_hgt_trainer",
+    "seed": 42,
+    "threshold": 0.57,
+    "val_score": 0.8537332684758019,
+    "variant_name": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+  },
+  "codecriticbench_used_for_hgt_training": false,
+  "generated_at": "2026-09-18T23:24:25.140683",
+  "git_lfs_pointer": false,
+  "lineage_dependencies": {
+    "v50_warm_start": {
+      "exists": false,
+      "git_lfs_pointer": false,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v50_step5h_full_only_finegrained_seed42/hgt_full_runtime__rt_full__sel_performance__h128_l2/seed_42/best_model.pt",
+      "sha256": null,
+      "size_bytes": null,
+      "size_human": null
+    },
+    "v75_trainer": {
+      "exists": true,
+      "git_lfs_pointer": false,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/step5s_b_patched_full_only_hgt_trainer.py",
+      "sha256": "bf127b3e06351ad17d74e43a755b04c71b23cfebd75e6be9f55e828478f8cf00",
+      "size_bytes": 84583,
+      "size_human": "82.60 KB"
+    }
+  },
+  "release_checkpoint": "checkpoints/wrsg_hgt_v76_seed42.pt",
+  "role": "frozen_graph_encoder",
+  "seed": 42,
+  "sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+  "size_bytes": 20586307,
+  "source_checkpoint": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2/seed_42/best_model.pt",
+  "trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+  "trainer_source": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5s_c_clean_masked_runtime_hgt_trainer.py",
+  "training_graph_splits": {
+    "test": {
+      "exists": true,
+      "expected_graph_n": 1790,
+      "expected_sha256": "e0a9b69ce94691dc56b9c7ab2d68b6981ca9eeae9d4125fc0eda2053d850cc51",
+      "git_lfs_pointer": false,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_test.pt",
+      "sha256": "e0a9b69ce94691dc56b9c7ab2d68b6981ca9eeae9d4125fc0eda2053d850cc51",
+      "sha256_exact": true,
+      "size_bytes": 79251463,
+      "size_human": "75.58 MB"
+    },
+    "train": {
+      "exists": true,
+      "expected_graph_n": 15688,
+      "expected_sha256": "4d47415a3636ec483db28b51040cd1d03bc642da0f1fb40cb38b5c88b0c5be5f",
+      "git_lfs_pointer": false,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_train.pt",
+      "sha256": "4d47415a3636ec483db28b51040cd1d03bc642da0f1fb40cb38b5c88b0c5be5f",
+      "sha256_exact": true,
+      "size_bytes": 747165819,
+      "size_human": "712.55 MB"
+    },
+    "val": {
+      "exists": true,
+      "expected_graph_n": 1812,
+      "expected_sha256": "7b782547684f2c4d1556a89e07c564fba32a467ddba4d6e15557728ee24ac2cd",
+      "git_lfs_pointer": false,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_val.pt",
+      "sha256": "7b782547684f2c4d1556a89e07c564fba32a467ddba4d6e15557728ee24ac2cd",
+      "sha256_exact": true,
+      "size_bytes": 79801945,
+      "size_human": "76.11 MB"
+    }
+  },
+  "variant_name": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+}

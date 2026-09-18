@@ -1,0 +1,39 @@
+experiment: wrsg_hgt_v76
+release_role: frozen_wrsg_encoder
+
+seed: 42
+
+model:
+  hidden_dim: 128
+  hgt_layers: 2
+  mlp_layers: 2
+  dropout: 0.20
+  num_heads: null  # recover from exact trainer; do not infer
+
+training:
+  max_epochs: 50
+  patience: 8
+  batch_size: 32
+  learning_rate: 0.0007
+  weight_decay: 0.0001
+
+variant:
+  name: hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2
+  profile_mode: profile
+  runtime_mode: full
+  selection_mode: performance
+
+schema:
+  build_from_train_only: true
+  remove_source_shortcuts: true
+
+frozen_checkpoint:
+  expected_sha256: 15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459
+  selected_epoch: 18
+  threshold: 0.57
+  historical_validation_score: 0.8537332684758019
+
+data:
+  train_graphs: 15688
+  validation_graphs: 1812
+  test_graphs: 1790

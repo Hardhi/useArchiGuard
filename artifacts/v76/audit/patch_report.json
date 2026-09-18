@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "v75_trainer": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/step5s_b_patched_full_only_hgt_trainer.py",
+  "v76_trainer": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5s_c_clean_masked_runtime_hgt_trainer.py",
+  "original_size": 84576,
+  "patched_size": 92530,
+  "patches": {
+    "warmstart_block_replaced": 1,
+    "extract_node_features_replaced": 1,
+    "extract_edge_index_replaced": 1,
+    "variant_plan_replaced": 1,
+    "graphspec_train_only": true,
+    "source_shortcut_cols_zeroed": true,
+    "runtime_profile_masked": true
+  },
+  "py_compile_returncode": 0,
+  "py_compile_stdout": "",
+  "py_compile_stderr": ""
+}

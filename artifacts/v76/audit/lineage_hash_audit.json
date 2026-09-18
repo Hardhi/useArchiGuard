@@ -1,0 +1,32 @@
+{
+  "actual_sha256": {
+    "builder_source": "8afa90b3e9b068cf5916bc12d61914d84d3b348e86b7cf4d3c331c3bb41cae80",
+    "legacy_test": "e0a9b69ce94691dc56b9c7ab2d68b6981ca9eeae9d4125fc0eda2053d850cc51",
+    "legacy_train": "94b5ccc72e1d95da1a414a3dd8aa789daf2200ba3d6cd53fec047e33dd040846",
+    "legacy_val": "7b782547684f2c4d1556a89e07c564fba32a467ddba4d6e15557728ee24ac2cd",
+    "v100a_source": "736a29c434c4e817371651695a5e8b3a7b90bfde20d1c6aaac7b2ea907d666aa",
+    "v101a_source": "73ffe88ecb8ddd5562b244acd59374dda9e92b61c6fb20c9c1d3ec6e9a544b73",
+    "v102a1_collision_manifest": "a80bd720881c5dd1c02356879de54576162a839689da0f4d1605e6880e7b22ac",
+    "v102a1_inventory": "f4b673cf5f63258f7db163bbc8a3507f9287d824889d500fe6dda9c31fb625e2",
+    "v102a1_source": "3d60f2c76ce19b99696684739bcb82dc6f703a4006c49a3587ae987d21952413",
+    "v76_checkpoint": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+    "v76_trainer": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+    "v99a_graph_source": "eeea1b5e7ed47cb9cc43dfa5922d1b094a4bfdb18c420ffa1c6c2ff23b170ff9",
+    "v99a_targets": "5bb819a8fe93b9b5237fe53b15125afaf20a621f35b03f77eb08d70d169b03b0"
+  },
+  "checks": {
+    "builder_source_exact": true,
+    "legacy_train_certified": true,
+    "legacy_val_certified": true,
+    "test_hash_exact": true,
+    "v100a_source_exact": true,
+    "v101a_source_exact": true,
+    "v102a1_source_exact": true,
+    "v76_checkpoint_exact": true,
+    "v76_trainer_exact": true,
+    "v99a_graph_source_exact": true,
+    "v99a_targets_exact": true
+  },
+  "passed": true,
+  "version": "v102b1_lineage_v1"
+}

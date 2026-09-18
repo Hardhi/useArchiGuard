@@ -1,0 +1,320 @@
+{
+  "train": {
+    "n": 15688,
+    "correctness": {
+      "0": 7851,
+      "2": 7837
+    },
+    "robustness": {
+      "1": 11877,
+      "2": 3811
+    },
+    "invalid_correctness_count": 0,
+    "invalid_robustness_count": 0,
+    "candidate_dataset": {
+      "apps_mutant": 1357,
+      "apps": 1357,
+      "code_contests": 4986,
+      "fixeval": 7988
+    },
+    "candidate_role": {
+      "mutated_candidate": 1357,
+      "reference_solution": 1357,
+      "accepted_candidate": 2486,
+      "incorrect_candidate": 2500,
+      "buggy_candidate": 3994,
+      "fixed_candidate": 3994
+    },
+    "pair_source": {
+      "apps_mutant_vs_reference": 2714,
+      "code_contests_incorrect_correct": 4986,
+      "fixeval_buggy_fixed": 7988
+    },
+    "failure_type": {
+      "synthetic_mutation::min_to_max": 4,
+      "accepted": 3843,
+      "synthetic_mutation::operator_plus_to_minus": 1169,
+      "synthetic_mutation::equality_to_inequality": 85,
+      "synthetic_mutation::boundary_ge_to_gt": 10,
+      "synthetic_mutation::max_to_min": 10,
+      "synthetic_mutation::operator_minus_to_plus": 35,
+      "synthetic_mutation::remove_inplace_sort": 10,
+      "synthetic_mutation::return_to_zero": 26,
+      "synthetic_mutation::boundary_le_to_lt": 8,
+      "wrong_answer_or_hidden_failure": 2500,
+      "buggy_source": 3994,
+      "fixed": 3994
+    },
+    "runtime_patch_present": {
+      "0": 10805,
+      "1": 4883
+    },
+    "runtime_evidence_class": {
+      "no_patch": 10805,
+      "trusted_weak_public_pass": 2469,
+      "trusted_strong_negative": 2414
+    },
+    "node_occurrences_top": {
+      "fg_candidate_token": 410805,
+      "fg_diff_token": 343142,
+      "fg_reference_token": 337523,
+      "fg_candidate_stmt": 244112,
+      "fg_candidate_var": 179540,
+      "fg_reference_stmt": 146177,
+      "fg_reference_var": 143304,
+      "fg_control": 67816,
+      "test": 53055,
+      "dimension": 31376,
+      "spec": 15688,
+      "candidate_code": 15688,
+      "reference_code": 15688,
+      "diff_hunk": 15688,
+      "semantic_delta": 15688,
+      "evidence": 15688,
+      "runtime_patch": 15688,
+      "step5s_runtime_profile": 15688
+    },
+    "edge_occurrences_top": {
+      "fg_candidate_stmt|fg_uses_token|fg_candidate_token": 2174269,
+      "fg_reference_stmt|fg_uses_token|fg_reference_token": 1113208,
+      "fg_candidate_stmt|fg_uses_var|fg_candidate_var": 656062,
+      "fg_control|fg_controls_candidate_stmt|fg_candidate_stmt": 443923,
+      "fg_diff_token|fg_refines_delta|semantic_delta": 343142,
+      "fg_reference_stmt|fg_uses_var|fg_reference_var": 324311,
+      "fg_candidate_token|fg_matches_diff|fg_diff_token": 262200,
+      "candidate_code|fg_has_stmt|fg_candidate_stmt": 244112,
+      "fg_candidate_stmt|fg_next_stmt|fg_candidate_stmt": 236487,
+      "fg_control|fg_controls_reference_stmt|fg_reference_stmt": 229620,
+      "fg_reference_token|fg_matches_diff|fg_diff_token": 196317,
+      "runtime_patch|fg_contextualizes_stmt|fg_candidate_stmt": 186191,
+      "reference_code|fg_has_stmt|fg_reference_stmt": 146177,
+      "fg_reference_stmt|fg_next_stmt|fg_reference_stmt": 138552,
+      "candidate_code|fg_has_control|fg_control": 67816,
+      "reference_code|fg_has_control|fg_control": 67816,
+      "step5s_runtime_profile|profile_to_fg_control|fg_control": 67816,
+      "fg_control|fg_control_to_profile|step5s_runtime_profile": 67816,
+      "spec|has_test|test": 53055,
+      "test|tests_candidate|candidate_code": 53055,
+      "test|tests_reference|reference_code": 53055,
+      "candidate_code|tested_by|test": 53055,
+      "step5s_runtime_profile|profile_to_test|test": 53055,
+      "test|test_to_profile|step5s_runtime_profile": 53055,
+      "runtime_patch|runs_on|test": 49639,
+      "test|has_runtime_result|runtime_patch": 49639,
+      "semantic_delta|evidence_for|dimension": 31376,
+      "evidence|evidence_for|dimension": 31376,
+      "dimension|constrains|candidate_code": 31376,
+      "step5s_runtime_profile|profile_to_dimension|dimension": 31376
+    }
+  },
+  "val": {
+    "n": 1812,
+    "correctness": {
+      "0": 906,
+      "2": 906
+    },
+    "robustness": {
+      "1": 1402,
+      "2": 410
+    },
+    "invalid_correctness_count": 0,
+    "invalid_robustness_count": 0,
+    "candidate_dataset": {
+      "apps_mutant": 179,
+      "apps": 179,
+      "code_contests": 468,
+      "fixeval": 986
+    },
+    "candidate_role": {
+      "mutated_candidate": 179,
+      "reference_solution": 179,
+      "accepted_candidate": 234,
+      "incorrect_candidate": 234,
+      "buggy_candidate": 493,
+      "fixed_candidate": 493
+    },
+    "pair_source": {
+      "apps_mutant_vs_reference": 358,
+      "code_contests_incorrect_correct": 468,
+      "fixeval_buggy_fixed": 986
+    },
+    "failure_type": {
+      "synthetic_mutation::operator_plus_to_minus": 159,
+      "accepted": 413,
+      "synthetic_mutation::equality_to_inequality": 9,
+      "synthetic_mutation::boundary_ge_to_gt": 2,
+      "synthetic_mutation::boundary_le_to_lt": 3,
+      "synthetic_mutation::return_to_zero": 3,
+      "synthetic_mutation::max_to_min": 3,
+      "wrong_answer_or_hidden_failure": 234,
+      "buggy_source": 493,
+      "fixed": 493
+    },
+    "runtime_patch_present": {
+      "0": 1362,
+      "1": 450
+    },
+    "runtime_evidence_class": {
+      "no_patch": 1362,
+      "trusted_weak_public_pass": 205,
+      "trusted_strong_negative": 245
+    },
+    "node_occurrences_top": {
+      "fg_candidate_token": 41389,
+      "fg_reference_token": 34956,
+      "fg_diff_token": 33080,
+      "fg_candidate_stmt": 24167,
+      "fg_candidate_var": 17714,
+      "fg_reference_stmt": 15243,
+      "fg_reference_var": 14629,
+      "fg_control": 7148,
+      "test": 5058,
+      "dimension": 3624,
+      "spec": 1812,
+      "candidate_code": 1812,
+      "reference_code": 1812,
+      "diff_hunk": 1812,
+      "semantic_delta": 1812,
+      "evidence": 1812,
+      "runtime_patch": 1812,
+      "step5s_runtime_profile": 1812
+    },
+    "edge_occurrences_top": {
+      "fg_candidate_stmt|fg_uses_token|fg_candidate_token": 209727,
+      "fg_reference_stmt|fg_uses_token|fg_reference_token": 114274,
+      "fg_candidate_stmt|fg_uses_var|fg_candidate_var": 63062,
+      "fg_control|fg_controls_candidate_stmt|fg_candidate_stmt": 44283,
+      "fg_reference_stmt|fg_uses_var|fg_reference_var": 33283,
+      "fg_diff_token|fg_refines_delta|semantic_delta": 33080,
+      "fg_candidate_token|fg_matches_diff|fg_diff_token": 25185,
+      "fg_control|fg_controls_reference_stmt|fg_reference_stmt": 24549,
+      "candidate_code|fg_has_stmt|fg_candidate_stmt": 24167,
+      "fg_candidate_stmt|fg_next_stmt|fg_candidate_stmt": 23350,
+      "fg_reference_token|fg_matches_diff|fg_diff_token": 19376,
+      "runtime_patch|fg_contextualizes_stmt|fg_candidate_stmt": 16311,
+      "reference_code|fg_has_stmt|fg_reference_stmt": 15243,
+      "fg_reference_stmt|fg_next_stmt|fg_reference_stmt": 14426,
+      "candidate_code|fg_has_control|fg_control": 7148,
+      "reference_code|fg_has_control|fg_control": 7148,
+      "step5s_runtime_profile|profile_to_fg_control|fg_control": 7148,
+      "fg_control|fg_control_to_profile|step5s_runtime_profile": 7148,
+      "spec|has_test|test": 5058,
+      "test|tests_candidate|candidate_code": 5058,
+      "test|tests_reference|reference_code": 5058,
+      "candidate_code|tested_by|test": 5058,
+      "step5s_runtime_profile|profile_to_test|test": 5058,
+      "test|test_to_profile|step5s_runtime_profile": 5058,
+      "runtime_patch|runs_on|test": 4582,
+      "test|has_runtime_result|runtime_patch": 4582,
+      "semantic_delta|evidence_for|dimension": 3624,
+      "evidence|evidence_for|dimension": 3624,
+      "dimension|constrains|candidate_code": 3624,
+      "step5s_runtime_profile|profile_to_dimension|dimension": 3624
+    }
+  },
+  "test": {
+    "n": 1790,
+    "correctness": {
+      "0": 895,
+      "2": 895
+    },
+    "robustness": {
+      "1": 1407,
+      "2": 383
+    },
+    "invalid_correctness_count": 0,
+    "invalid_robustness_count": 0,
+    "candidate_dataset": {
+      "apps_mutant": 145,
+      "apps": 145,
+      "code_contests": 480,
+      "fixeval": 1020
+    },
+    "candidate_role": {
+      "mutated_candidate": 145,
+      "reference_solution": 145,
+      "accepted_candidate": 240,
+      "incorrect_candidate": 240,
+      "buggy_candidate": 510,
+      "fixed_candidate": 510
+    },
+    "pair_source": {
+      "apps_mutant_vs_reference": 290,
+      "code_contests_incorrect_correct": 480,
+      "fixeval_buggy_fixed": 1020
+    },
+    "failure_type": {
+      "synthetic_mutation::operator_plus_to_minus": 130,
+      "accepted": 385,
+      "synthetic_mutation::equality_to_inequality": 8,
+      "synthetic_mutation::operator_minus_to_plus": 2,
+      "synthetic_mutation::min_to_max": 1,
+      "synthetic_mutation::boundary_le_to_lt": 2,
+      "synthetic_mutation::return_to_zero": 2,
+      "wrong_answer_or_hidden_failure": 240,
+      "buggy_source": 510,
+      "fixed": 510
+    },
+    "runtime_patch_present": {
+      "0": 1327,
+      "1": 463
+    },
+    "runtime_evidence_class": {
+      "no_patch": 1327,
+      "trusted_weak_public_pass": 231,
+      "trusted_strong_negative": 232
+    },
+    "node_occurrences_top": {
+      "fg_candidate_token": 41511,
+      "fg_reference_token": 34247,
+      "fg_diff_token": 33579,
+      "fg_candidate_stmt": 24217,
+      "fg_candidate_var": 18018,
+      "fg_reference_stmt": 14822,
+      "fg_reference_var": 14538,
+      "fg_control": 6735,
+      "test": 5150,
+      "dimension": 3580,
+      "spec": 1790,
+      "candidate_code": 1790,
+      "reference_code": 1790,
+      "diff_hunk": 1790,
+      "semantic_delta": 1790,
+      "evidence": 1790,
+      "runtime_patch": 1790,
+      "step5s_runtime_profile": 1790
+    },
+    "edge_occurrences_top": {
+      "fg_candidate_stmt|fg_uses_token|fg_candidate_token": 219142,
+      "fg_reference_stmt|fg_uses_token|fg_reference_token": 113016,
+      "fg_candidate_stmt|fg_uses_var|fg_candidate_var": 65523,
+      "fg_control|fg_controls_candidate_stmt|fg_candidate_stmt": 45033,
+      "fg_diff_token|fg_refines_delta|semantic_delta": 33579,
+      "fg_reference_stmt|fg_uses_var|fg_reference_var": 32446,
+      "fg_candidate_token|fg_matches_diff|fg_diff_token": 25791,
+      "candidate_code|fg_has_stmt|fg_candidate_stmt": 24217,
+      "fg_control|fg_controls_reference_stmt|fg_reference_stmt": 23916,
+      "fg_candidate_stmt|fg_next_stmt|fg_candidate_stmt": 23452,
+      "fg_reference_token|fg_matches_diff|fg_diff_token": 19281,
+      "runtime_patch|fg_contextualizes_stmt|fg_candidate_stmt": 17771,
+      "reference_code|fg_has_stmt|fg_reference_stmt": 14822,
+      "fg_reference_stmt|fg_next_stmt|fg_reference_stmt": 14057,
+      "candidate_code|fg_has_control|fg_control": 6735,
+      "reference_code|fg_has_control|fg_control": 6735,
+      "step5s_runtime_profile|profile_to_fg_control|fg_control": 6735,
+      "fg_control|fg_control_to_profile|step5s_runtime_profile": 6735,
+      "spec|has_test|test": 5150,
+      "test|tests_candidate|candidate_code": 5150,
+      "test|tests_reference|reference_code": 5150,
+      "candidate_code|tested_by|test": 5150,
+      "step5s_runtime_profile|profile_to_test|test": 5150,
+      "test|test_to_profile|step5s_runtime_profile": 5150,
+      "runtime_patch|runs_on|test": 4790,
+      "test|has_runtime_result|runtime_patch": 4790,
+      "semantic_delta|evidence_for|dimension": 3580,
+      "evidence|evidence_for|dimension": 3580,
+      "dimension|constrains|candidate_code": 3580,
+      "step5s_runtime_profile|profile_to_dimension|dimension": 3580
+    }
+  }
+}

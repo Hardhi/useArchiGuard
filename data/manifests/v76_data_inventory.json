@@ -1,0 +1,52 @@
+{
+  "train": {
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_train.pt",
+    "sha256": "4d47415a3636ec483db28b51040cd1d03bc642da0f1fb40cb38b5c88b0c5be5f",
+    "graphs_n": 15688,
+    "correctness_counts": {
+      "0": 7851,
+      "2": 7837
+    },
+    "robustness_counts": {
+      "1": 11877,
+      "2": 3811
+    },
+    "pair_source_counts": {
+      "apps_mutant_vs_reference": 2714,
+      "code_contests_incorrect_correct": 4986,
+      "fixeval_buggy_fixed": 7988
+    },
+    "candidate_dataset_counts": {
+      "apps_mutant": 1357,
+      "apps": 1357,
+      "code_contests": 4986,
+      "fixeval": 7988
+    }
+  },
+  "val": {
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_val.pt",
+    "sha256": "7b782547684f2c4d1556a89e07c564fba32a467ddba4d6e15557728ee24ac2cd",
+    "graphs_n": 1812,
+    "correctness_counts": {
+      "0": 906,
+      "2": 906
+    },
+    "robustness_counts": {
+      "1": 1402,
+      "2": 410
+    }
+  },
+  "test": {
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_test.pt",
+    "sha256": "e0a9b69ce94691dc56b9c7ab2d68b6981ca9eeae9d4125fc0eda2053d850cc51",
+    "graphs_n": 1790,
+    "correctness_counts": {
+      "0": 895,
+      "2": 895
+    },
+    "robustness_counts": {
+      "1": 1407,
+      "2": 383
+    }
+  }
+}

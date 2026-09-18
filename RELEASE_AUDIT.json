@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "checkpoint_not_lfs_pointer": true,
+    "checkpoint_sha256_exact": true,
+    "graph_spec_present": true,
+    "manifest_present": true,
+    "metrics_present": true,
+    "model_manifest_present": true,
+    "release_checkpoint_exists": true,
+    "release_root_exists": true,
+    "sha256sums_present": true,
+    "trainer_exists": true,
+    "trainer_sha256_exact": true,
+    "training_log_present": true,
+    "variant_plan_present": true
+  },
+  "formal_variant": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
+  "generated_at": "2026-09-18T23:24:25.391750",
+  "status": "PASS",
+  "v76_checkpoint": {
+    "exists": true,
+    "git_lfs_pointer": false,
+    "path": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/checkpoints/wrsg_hgt_v76_seed42.pt",
+    "sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+    "size_bytes": 20586307,
+    "size_human": "19.63 MB"
+  },
+  "v76_trainer": {
+    "exists": true,
+    "git_lfs_pointer": false,
+    "path": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/artifacts/v76/original/step5s_c_clean_masked_runtime_hgt_trainer.py",
+    "sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+    "size_bytes": 92537,
+    "size_human": "90.37 KB"
+  }
+}
