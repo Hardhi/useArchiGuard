@@ -1,0 +1,40 @@
+{
+  "checkpoint": {
+    "epoch": 18,
+    "hgt_layers": 2,
+    "hidden_dim": 128,
+    "seed": 42,
+    "sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+    "size_bytes": 20586307,
+    "threshold": 0.57,
+    "val_score": 0.8537332684758019
+  },
+  "experiment": "V76_CLEAN_PUBLIC_IMPLEMENTATION",
+  "generated_at": "2026-09-19T10:22:21.803381",
+  "historical_clean_equivalence": {
+    "binary_logits": {
+      "allclose": true,
+      "max_abs_diff": 0.0
+    },
+    "embedding": {
+      "allclose": true,
+      "max_abs_diff": 0.0
+    },
+    "robustness_logits": {
+      "allclose": true,
+      "max_abs_diff": 0.0
+    }
+  },
+  "public_checkpoint_load": "PASS",
+  "public_forward_smoke_test": "PASS",
+  "public_inference_py_compile": "PASS",
+  "public_model": {
+    "class": "HGTClassifier",
+    "edge_type_n": 114,
+    "missing_keys": [],
+    "node_type_n": 18,
+    "parameter_n": 5074323,
+    "unexpected_keys": []
+  },
+  "status": "PASS"
+}

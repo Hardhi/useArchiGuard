@@ -1,0 +1,38 @@
+{
+  "checkpoint": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/checkpoints/wrsg_hgt_v76_seed42.pt",
+  "checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+  "dependency_symbol_n": 20,
+  "dependency_symbols": [
+    "ADD_REVERSE_EDGES",
+    "ADD_SELF_LOOPS_AS_SELF_LINEAR",
+    "DROPOUT",
+    "DROP_SUSPICIOUS_NODE_KEYS",
+    "GraphSpec",
+    "HGTClassifier",
+    "HGTLayer",
+    "HGTPairContrastEncoder",
+    "HGT_LAYERS",
+    "HIDDEN_DIM",
+    "MLP_LAYERS",
+    "SUSPICIOUS_SUBSTRINGS",
+    "as_edge_index",
+    "as_tensor",
+    "edge_key_to_str",
+    "edge_module_name",
+    "parse_edge_key",
+    "reverse_edge_type",
+    "sanitize_name",
+    "suspicious_key"
+  ],
+  "final_model_class": "HGTClassifier",
+  "generated_at": "2026-09-19T10:11:43.782273",
+  "generated_exact_core_sha256": "66e1806cf91b26d085cc45c36c2e87dd2de1cc07a3b6e82c1ce769400694f537",
+  "seed_symbols": [
+    "GraphSpec",
+    "HGTClassifier",
+    "HGTLayer",
+    "HGTPairContrastEncoder"
+  ],
+  "source_trainer": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5s_c_clean_masked_runtime_hgt_trainer.py",
+  "source_trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8"
+}
