@@ -1,0 +1,24 @@
+@torch.no_grad()
+def predict_rows(model: nn.Module, loader: DataLoader, bw: torch.Tensor, rw: torch.Tensor) -> Tuple[List[Dict[str, Any]], float]:
+    model.eval()
+    rows = []
+    losses = []
+    for batch in loader:
+        out = model(batch)
+        loss, lp = compute_loss(out, batch, bw, rw)
+        losses.append(lp["loss"])
+
+        p = torch.softmax(out["binary_logits"], dim=-1).detach().cpu()
+        pr = out["robustness_logits"].argmax(-1).detach().cpu().tolist()
+
+        for i, item in enumerate(batch):
+            rows.append({
+                **item["meta"],
+                "y_true_correctness": item["y_correctness"],
+                "p_correctness_low": float(p[i, 0]),
+                "p_correctness_high": float(p[i, 1]),
+                "y_true_robustness": item["y_robustness"],
+                "y_pred_robustness": pr[i],
+            })
+
+    return rows, sum(losses) / max(1, len(losses))

@@ -1,0 +1,73 @@
+version: archiguard_v76_recovered_config_v1
+artifact_identity:
+  trainer_sha256: d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8
+  checkpoint_sha256: 15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459
+  formal_variant: hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2
+model:
+  class: HGTClassifier
+  hidden_dim: 128
+  hgt_layers: 2
+  mlp_layers: 2
+  dropout: 0.2
+  node_type_count: 18
+  edge_type_count: 114
+  parameter_count: 5074323
+training:
+  seed: 42
+  max_epochs: 50
+  patience: 8
+  batch_size: 32
+  learning_rate: 0.0007
+  weight_decay: 0.0001
+  optimizer: AdamW
+  scheduler:
+    name: ReduceLROnPlateau
+    mode: max
+    factor: 0.5
+    patience: 3
+loss:
+  robustness_loss_weight: 0.2
+  contrastive_loss_weight: 0.0
+threshold_search:
+  min: 0.05
+  max: 0.95
+  step: 0.01
+  selected_checkpoint_threshold: 0.57
+variant:
+  profile_mode: profile
+  runtime_mode: full
+  selection_mode: performance
+  variant_name: null
+graph_policy:
+  add_reverse_edges: true
+  self_linear: true
+  drop_patch_presence: true
+  drop_suspicious_node_keys: true
+data:
+  train_graphs: /home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_train.pt
+  val_graphs: /home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_val.pt
+  test_graphs: /home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_test.pt
+  train_count: 15688
+  val_count: 1812
+  test_count: 1790
+historical_lineage:
+  v50_warm_start_checkpoint: /home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v50_step5h_full_only_finegrained_seed42/hgt_full_runtime__rt_full__sel_performance__h128_l2/seed_42/best_model.pt
+  v50_warm_start_available: false
+recovery:
+  critical_parameters_not_run_confirmed:
+    - max_epochs
+    - patience
+    - batch_size
+    - dropout
+    - weight_decay
+    - robustness_loss_weight
+    - contrastive_loss_weight
+    - threshold_min
+    - threshold_max
+    - threshold_step
+    - add_reverse_edges
+    - add_self_loops_as_self_linear
+    - drop_patch_presence
+    - drop_suspicious_node_keys
+  critical_parameters_unresolved:
+  note: "Values marked trainer_default_only in the audit are historical trainer defaults, not independently confirmed formal-run environment values."

@@ -1,0 +1,21 @@
+{
+  "cuda_numerical_equivalence": true,
+  "cuda_numerical_out_of_tolerance_n": 0,
+  "duplicate_prediction_indices": [],
+  "full_correctness_decision_mismatch_n": 0,
+  "full_robustness_decision_mismatch_n": 0,
+  "historical_reference_high_probability_mismatch_n": 0,
+  "historical_reference_low_probability_mismatch_n": 0,
+  "historical_reference_robustness_mismatch_n": 0,
+  "legacy_strict_forward_mismatch_n": 569,
+  "max_binary_logit_abs_diff": 7.62939453125e-06,
+  "max_embedding_abs_diff": 1.52587890625e-05,
+  "max_historical_reference_high_probability_abs_diff": 3.129243850708008e-07,
+  "max_historical_reference_low_probability_abs_diff": 2.5331974029541016e-07,
+  "max_probability_abs_diff": 8.344650268554688e-07,
+  "max_robustness_logit_abs_diff": 6.103515625e-05,
+  "missing_prediction_indices": [],
+  "passed": true,
+  "preprocessing_mismatch_n": 0,
+  "validation_count": 1812
+}

@@ -1,0 +1,22 @@
+{
+  "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2/seed_42/metrics.json",
+  "sha256": "d51810d435d7c2c7cd1173c1b12135b8dc723364a82ef6f7c61662bd82acb83c",
+  "top_level_keys": [
+    "best",
+    "hgt_layers",
+    "hidden_dim",
+    "hypothesis",
+    "mlp_layers",
+    "paths",
+    "resume_mode",
+    "resume_version",
+    "run_version",
+    "runtime_mode",
+    "seed",
+    "selection_mode",
+    "test",
+    "val",
+    "variant_name"
+  ],
+  "type": "dict"
+}

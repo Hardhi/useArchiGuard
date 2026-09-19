@@ -1,0 +1,1724 @@
+{
+  "checkpoint": {
+    "metadata": {
+      "epoch": 18,
+      "hgt_layers": 2,
+      "hidden_dim": 128,
+      "run_version": "step5s_c_clean_masked_runtime_hgt_trainer",
+      "seed": 42,
+      "threshold": 0.57,
+      "val_score": 0.8537332684758019,
+      "variant_name": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+    },
+    "path": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/checkpoints/wrsg_hgt_v76_seed42.pt",
+    "sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+    "size_bytes": 20586307
+  },
+  "critical_parameters": {
+    "add_reverse_edges": {
+      "status": "v76_artifact_confirmed",
+      "value": true
+    },
+    "add_self_loops_as_self_linear": {
+      "status": "trainer_default_only",
+      "value": true
+    },
+    "batch_size": {
+      "status": "v76_artifact_confirmed",
+      "value": 32
+    },
+    "contrastive_loss_weight": {
+      "status": "v76_artifact_confirmed",
+      "value": 0.0
+    },
+    "drop_patch_presence": {
+      "status": "v76_artifact_confirmed",
+      "value": true
+    },
+    "drop_suspicious_node_keys": {
+      "status": "v76_artifact_confirmed",
+      "value": true
+    },
+    "dropout": {
+      "status": "v76_artifact_confirmed",
+      "value": 0.2
+    },
+    "hgt_layers": {
+      "status": "checkpoint_confirmed",
+      "value": 2
+    },
+    "hidden_dim": {
+      "status": "checkpoint_confirmed",
+      "value": 128
+    },
+    "learning_rate": {
+      "status": "run_artifact_confirmed",
+      "value": 0.0007
+    },
+    "max_epochs": {
+      "status": "v76_artifact_confirmed",
+      "value": 50
+    },
+    "mlp_layers": {
+      "status": "run_artifact_confirmed",
+      "value": 2
+    },
+    "patience": {
+      "status": "v76_artifact_confirmed",
+      "value": 8
+    },
+    "profile_mode": {
+      "status": "checkpoint_confirmed",
+      "value": "profile"
+    },
+    "robustness_loss_weight": {
+      "status": "v76_artifact_confirmed",
+      "value": 0.2
+    },
+    "runtime_mode": {
+      "status": "checkpoint_confirmed",
+      "value": "full"
+    },
+    "seed": {
+      "status": "checkpoint_confirmed",
+      "value": 42
+    },
+    "selection_mode": {
+      "status": "checkpoint_confirmed",
+      "value": "performance"
+    },
+    "threshold_max": {
+      "status": "trainer_default_only",
+      "value": 0.95
+    },
+    "threshold_min": {
+      "status": "trainer_default_only",
+      "value": 0.05
+    },
+    "threshold_step": {
+      "status": "trainer_default_only",
+      "value": 0.01
+    },
+    "weight_decay": {
+      "status": "v76_artifact_confirmed",
+      "value": 0.0001
+    }
+  },
+  "critical_parameters_not_run_confirmed": [
+    "max_epochs",
+    "patience",
+    "batch_size",
+    "dropout",
+    "weight_decay",
+    "robustness_loss_weight",
+    "contrastive_loss_weight",
+    "threshold_min",
+    "threshold_max",
+    "threshold_step",
+    "add_reverse_edges",
+    "add_self_loops_as_self_linear",
+    "drop_patch_presence",
+    "drop_suspicious_node_keys"
+  ],
+  "critical_parameters_unresolved": [],
+  "dataset_splits": {
+    "test": {
+      "exists": true,
+      "expected_count": 1790,
+      "expected_sha256": "e0a9b69ce94691dc56b9c7ab2d68b6981ca9eeae9d4125fc0eda2053d850cc51",
+      "hash_exact": true,
+      "loaded_count": null,
+      "observed_sha256": "e0a9b69ce94691dc56b9c7ab2d68b6981ca9eeae9d4125fc0eda2053d850cc51",
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_test.pt",
+      "size_bytes": 79251463,
+      "size_human": "75.58 MB"
+    },
+    "train": {
+      "exists": true,
+      "expected_count": 15688,
+      "expected_sha256": "4d47415a3636ec483db28b51040cd1d03bc642da0f1fb40cb38b5c88b0c5be5f",
+      "hash_exact": true,
+      "loaded_count": null,
+      "observed_sha256": "4d47415a3636ec483db28b51040cd1d03bc642da0f1fb40cb38b5c88b0c5be5f",
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_train.pt",
+      "size_bytes": 747165819,
+      "size_human": "712.55 MB"
+    },
+    "val": {
+      "exists": true,
+      "expected_count": 1812,
+      "expected_sha256": "7b782547684f2c4d1556a89e07c564fba32a467ddba4d6e15557728ee24ac2cd",
+      "hash_exact": true,
+      "loaded_count": null,
+      "observed_sha256": "7b782547684f2c4d1556a89e07c564fba32a467ddba4d6e15557728ee24ac2cd",
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_val.pt",
+      "size_bytes": 79801945,
+      "size_human": "76.11 MB"
+    }
+  },
+  "experiment": "V76_TRAINING_CONFIGURATION_RECOVERY",
+  "fixed_trainer_code": {
+    "optimizer": "AdamW",
+    "scheduler": {
+      "factor": 0.5,
+      "mode": "max",
+      "name": "ReduceLROnPlateau",
+      "patience": 3
+    }
+  },
+  "formal_variant_exact": true,
+  "generated_at": "2026-09-19T11:03:00.798460",
+  "resolved_parameters": {
+    "add_reverse_edges": {
+      "chosen_from": {
+        "source_kind": "global_v76_artifact",
+        "source_name": "train_summary",
+        "source_path": "preflight.graph_policy.add_reverse_edges"
+      },
+      "confidence": "medium",
+      "evidence": [
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": true,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.graph_policy.add_reverse_edges",
+          "value": true
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": true,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_227",
+          "value": true
+        }
+      ],
+      "status": "v76_artifact_confirmed",
+      "value": true
+    },
+    "add_self_loops_as_self_linear": {
+      "chosen_from": {
+        "source_kind": "trainer_default",
+        "source_name": "exact_trainer",
+        "source_path": "line_228"
+      },
+      "confidence": "default_not_run_confirmed",
+      "evidence": [
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": true,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_228",
+          "value": true
+        }
+      ],
+      "status": "trainer_default_only",
+      "value": true
+    },
+    "batch_size": {
+      "chosen_from": {
+        "source_kind": "global_v76_artifact",
+        "source_name": "train_summary",
+        "source_path": "preflight.train_config.batch_size"
+      },
+      "confidence": "medium",
+      "evidence": [
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 32,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.train_config.batch_size",
+          "value": 32
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 48,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_207",
+          "value": 48
+        }
+      ],
+      "status": "v76_artifact_confirmed",
+      "value": 32
+    },
+    "contrastive_loss_weight": {
+      "chosen_from": {
+        "source_kind": "global_v76_artifact",
+        "source_name": "train_summary",
+        "source_path": "preflight.train_config.contrastive_loss_weight"
+      },
+      "confidence": "medium",
+      "evidence": [
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 0.0,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.train_config.contrastive_loss_weight",
+          "value": 0.0
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 0.0,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_216",
+          "value": 0.0
+        }
+      ],
+      "status": "v76_artifact_confirmed",
+      "value": 0.0
+    },
+    "drop_patch_presence": {
+      "chosen_from": {
+        "source_kind": "global_v76_artifact",
+        "source_name": "train_summary",
+        "source_path": "preflight.graph_policy.drop_patch_presence"
+      },
+      "confidence": "medium",
+      "evidence": [
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": true,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.graph_policy.drop_patch_presence",
+          "value": true
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": true,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_225",
+          "value": true
+        }
+      ],
+      "status": "v76_artifact_confirmed",
+      "value": true
+    },
+    "drop_suspicious_node_keys": {
+      "chosen_from": {
+        "source_kind": "global_v76_artifact",
+        "source_name": "train_summary",
+        "source_path": "preflight.graph_policy.drop_suspicious_node_keys"
+      },
+      "confidence": "medium",
+      "evidence": [
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": true,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.graph_policy.drop_suspicious_node_keys",
+          "value": true
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": true,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_226",
+          "value": true
+        }
+      ],
+      "status": "v76_artifact_confirmed",
+      "value": true
+    },
+    "dropout": {
+      "chosen_from": {
+        "source_kind": "global_v76_artifact",
+        "source_name": "train_summary",
+        "source_path": "preflight.train_config.dropout"
+      },
+      "confidence": "medium",
+      "evidence": [
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 0.2,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.train_config.dropout",
+          "value": 0.2
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 0.2,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_211",
+          "value": 0.2
+        }
+      ],
+      "status": "v76_artifact_confirmed",
+      "value": 0.2
+    },
+    "final_threshold": {
+      "chosen_from": {
+        "source_kind": "checkpoint",
+        "source_name": "frozen_checkpoint",
+        "source_path": "threshold"
+      },
+      "confidence": "exact",
+      "evidence": [
+        {
+          "note": "Frozen V76 checkpoint metadata.",
+          "priority": 100,
+          "raw_value": 0.57,
+          "source_kind": "checkpoint",
+          "source_name": "frozen_checkpoint",
+          "source_path": "threshold",
+          "value": 0.57
+        },
+        {
+          "note": "Value recorded in the first row of the formal seed-42 training log.",
+          "priority": 92,
+          "raw_value": "0.76",
+          "source_kind": "formal_training_log",
+          "source_name": "training_log",
+          "source_path": "first_row.threshold",
+          "value": 0.76
+        },
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": 0.57,
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "best.threshold",
+          "value": 0.57
+        },
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": 0.57,
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "test.threshold",
+          "value": 0.57
+        },
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": 0.57,
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "val.threshold",
+          "value": 0.57
+        }
+      ],
+      "status": "checkpoint_confirmed",
+      "value": 0.57
+    },
+    "hgt_layers": {
+      "chosen_from": {
+        "source_kind": "checkpoint",
+        "source_name": "frozen_checkpoint",
+        "source_path": "hgt_layers"
+      },
+      "confidence": "exact",
+      "evidence": [
+        {
+          "note": "Frozen V76 checkpoint metadata.",
+          "priority": 100,
+          "raw_value": 2,
+          "source_kind": "checkpoint",
+          "source_name": "frozen_checkpoint",
+          "source_path": "hgt_layers",
+          "value": 2
+        },
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": 2,
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "hgt_layers",
+          "value": 2
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 2,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.train_config.hgt_layers",
+          "value": 2
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 2,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_209",
+          "value": 2
+        }
+      ],
+      "status": "checkpoint_confirmed",
+      "value": 2
+    },
+    "hidden_dim": {
+      "chosen_from": {
+        "source_kind": "checkpoint",
+        "source_name": "frozen_checkpoint",
+        "source_path": "hidden_dim"
+      },
+      "confidence": "exact",
+      "evidence": [
+        {
+          "note": "Frozen V76 checkpoint metadata.",
+          "priority": 100,
+          "raw_value": 128,
+          "source_kind": "checkpoint",
+          "source_name": "frozen_checkpoint",
+          "source_path": "hidden_dim",
+          "value": 128
+        },
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": 128,
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "hidden_dim",
+          "value": 128
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 128,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.train_config.hidden_dim",
+          "value": 128
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 128,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_208",
+          "value": 128
+        }
+      ],
+      "status": "checkpoint_confirmed",
+      "value": 128
+    },
+    "learning_rate": {
+      "chosen_from": {
+        "source_kind": "formal_training_log",
+        "source_name": "training_log",
+        "source_path": "lr:first_recorded"
+      },
+      "confidence": "high",
+      "evidence": [
+        {
+          "note": "First learning rate recorded by the formal training run.",
+          "priority": 95,
+          "raw_value": 0.0007,
+          "source_kind": "formal_training_log",
+          "source_name": "training_log",
+          "source_path": "lr:first_recorded",
+          "value": 0.0007
+        },
+        {
+          "note": "Value recorded in the first row of the formal seed-42 training log.",
+          "priority": 92,
+          "raw_value": "0.0007",
+          "source_kind": "formal_training_log",
+          "source_name": "training_log",
+          "source_path": "first_row.lr",
+          "value": 0.0007
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 0.0007,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.train_config.lr",
+          "value": 0.0007
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 0.0007,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_212",
+          "value": 0.0007
+        }
+      ],
+      "status": "run_artifact_confirmed",
+      "value": 0.0007
+    },
+    "limit_test": {
+      "chosen_from": {
+        "source_kind": "trainer_default",
+        "source_name": "exact_trainer",
+        "source_path": "line_223"
+      },
+      "confidence": "default_not_run_confirmed",
+      "evidence": [
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 0,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_223",
+          "value": 0
+        }
+      ],
+      "status": "trainer_default_only",
+      "value": 0
+    },
+    "limit_train": {
+      "chosen_from": {
+        "source_kind": "trainer_default",
+        "source_name": "exact_trainer",
+        "source_path": "line_221"
+      },
+      "confidence": "default_not_run_confirmed",
+      "evidence": [
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 0,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_221",
+          "value": 0
+        }
+      ],
+      "status": "trainer_default_only",
+      "value": 0
+    },
+    "limit_val": {
+      "chosen_from": {
+        "source_kind": "trainer_default",
+        "source_name": "exact_trainer",
+        "source_path": "line_222"
+      },
+      "confidence": "default_not_run_confirmed",
+      "evidence": [
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 0,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_222",
+          "value": 0
+        }
+      ],
+      "status": "trainer_default_only",
+      "value": 0
+    },
+    "max_epochs": {
+      "chosen_from": {
+        "source_kind": "global_v76_artifact",
+        "source_name": "train_summary",
+        "source_path": "preflight.train_config.max_epochs"
+      },
+      "confidence": "medium",
+      "evidence": [
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 50,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.train_config.max_epochs",
+          "value": 50
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 50,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_205",
+          "value": 50
+        }
+      ],
+      "status": "v76_artifact_confirmed",
+      "value": 50
+    },
+    "mlp_layers": {
+      "chosen_from": {
+        "source_kind": "formal_run_artifact",
+        "source_name": "metrics",
+        "source_path": "mlp_layers"
+      },
+      "confidence": "high",
+      "evidence": [
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": 2,
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "mlp_layers",
+          "value": 2
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 2,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.train_config.mlp_layers",
+          "value": 2
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 2,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_210",
+          "value": 2
+        }
+      ],
+      "status": "run_artifact_confirmed",
+      "value": 2
+    },
+    "patience": {
+      "chosen_from": {
+        "source_kind": "global_v76_artifact",
+        "source_name": "train_summary",
+        "source_path": "preflight.train_config.patience"
+      },
+      "confidence": "medium",
+      "evidence": [
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 8,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.train_config.patience",
+          "value": 8
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 8,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_206",
+          "value": 8
+        }
+      ],
+      "status": "v76_artifact_confirmed",
+      "value": 8
+    },
+    "profile_mode": {
+      "chosen_from": {
+        "source_kind": "checkpoint_variant",
+        "source_name": "frozen_checkpoint",
+        "source_path": "variant.profile_mode"
+      },
+      "confidence": "exact",
+      "evidence": [
+        {
+          "note": "Formal variant stored inside frozen checkpoint.",
+          "priority": 105,
+          "raw_value": "profile",
+          "source_kind": "checkpoint_variant",
+          "source_name": "frozen_checkpoint",
+          "source_path": "variant.profile_mode",
+          "value": "profile"
+        },
+        {
+          "note": "Frozen V76 checkpoint metadata.",
+          "priority": 100,
+          "raw_value": "profile",
+          "source_kind": "checkpoint",
+          "source_name": "frozen_checkpoint",
+          "source_path": "variant.profile_mode",
+          "value": "profile"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "profile",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[0].profile_mode",
+          "value": "profile"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "profile",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[1].profile_mode",
+          "value": "profile"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "profile",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[2].profile_mode",
+          "value": "profile"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "no_profile",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[3].profile_mode",
+          "value": "no_profile"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "profile",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[0].profile_mode",
+          "value": "profile"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "profile",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[1].profile_mode",
+          "value": "profile"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "profile",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[2].profile_mode",
+          "value": "profile"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "no_profile",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[3].profile_mode",
+          "value": "no_profile"
+        }
+      ],
+      "status": "checkpoint_confirmed",
+      "value": "profile"
+    },
+    "robustness_loss_weight": {
+      "chosen_from": {
+        "source_kind": "global_v76_artifact",
+        "source_name": "train_summary",
+        "source_path": "preflight.train_config.robustness_loss_weight"
+      },
+      "confidence": "medium",
+      "evidence": [
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 0.2,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.train_config.robustness_loss_weight",
+          "value": 0.2
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 0.2,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_215",
+          "value": 0.2
+        }
+      ],
+      "status": "v76_artifact_confirmed",
+      "value": 0.2
+    },
+    "runtime_mode": {
+      "chosen_from": {
+        "source_kind": "checkpoint_variant",
+        "source_name": "frozen_checkpoint",
+        "source_path": "variant.runtime_mode"
+      },
+      "confidence": "exact",
+      "evidence": [
+        {
+          "note": "Formal variant stored inside frozen checkpoint.",
+          "priority": 105,
+          "raw_value": "full",
+          "source_kind": "checkpoint_variant",
+          "source_name": "frozen_checkpoint",
+          "source_path": "variant.runtime_mode",
+          "value": "full"
+        },
+        {
+          "note": "Frozen V76 checkpoint metadata.",
+          "priority": 100,
+          "raw_value": "full",
+          "source_kind": "checkpoint",
+          "source_name": "frozen_checkpoint",
+          "source_path": "variant.runtime_mode",
+          "value": "full"
+        },
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": "full",
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "runtime_mode",
+          "value": "full"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "full",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[0].runtime_mode",
+          "value": "full"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "strong_only",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[1].runtime_mode",
+          "value": "strong_only"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "none",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[2].runtime_mode",
+          "value": "none"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "none",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[3].runtime_mode",
+          "value": "none"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "full",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[0].runtime_mode",
+          "value": "full"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "strong_only",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[1].runtime_mode",
+          "value": "strong_only"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "none",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[2].runtime_mode",
+          "value": "none"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "none",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[3].runtime_mode",
+          "value": "none"
+        }
+      ],
+      "status": "checkpoint_confirmed",
+      "value": "full"
+    },
+    "seed": {
+      "chosen_from": {
+        "source_kind": "checkpoint",
+        "source_name": "frozen_checkpoint",
+        "source_path": "seed"
+      },
+      "confidence": "exact",
+      "evidence": [
+        {
+          "note": "Frozen V76 checkpoint metadata.",
+          "priority": 100,
+          "raw_value": 42,
+          "source_kind": "checkpoint",
+          "source_name": "frozen_checkpoint",
+          "source_path": "seed",
+          "value": 42
+        },
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": 42,
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "seed",
+          "value": 42
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 42,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.seeds[0]",
+          "value": 42
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": "42,43,44",
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_182",
+          "value": "42,43,44"
+        }
+      ],
+      "status": "checkpoint_confirmed",
+      "value": 42
+    },
+    "selection_mode": {
+      "chosen_from": {
+        "source_kind": "checkpoint_variant",
+        "source_name": "frozen_checkpoint",
+        "source_path": "variant.selection_mode"
+      },
+      "confidence": "exact",
+      "evidence": [
+        {
+          "note": "Formal variant stored inside frozen checkpoint.",
+          "priority": 105,
+          "raw_value": "performance",
+          "source_kind": "checkpoint_variant",
+          "source_name": "frozen_checkpoint",
+          "source_path": "variant.selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "Frozen V76 checkpoint metadata.",
+          "priority": 100,
+          "raw_value": "performance",
+          "source_kind": "checkpoint",
+          "source_name": "frozen_checkpoint",
+          "source_path": "variant.selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": "performance",
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": "performance",
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "test.selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": "performance",
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "val.selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "performance",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[0].selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "performance",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[1].selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "performance",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[2].selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "performance",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[3].selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "performance",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[0].selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "performance",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[1].selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "performance",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[2].selection_mode",
+          "value": "performance"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "performance",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[3].selection_mode",
+          "value": "performance"
+        }
+      ],
+      "status": "checkpoint_confirmed",
+      "value": "performance"
+    },
+    "threshold_max": {
+      "chosen_from": {
+        "source_kind": "trainer_default",
+        "source_name": "exact_trainer",
+        "source_path": "line_231"
+      },
+      "confidence": "default_not_run_confirmed",
+      "evidence": [
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 0.95,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_231",
+          "value": 0.95
+        }
+      ],
+      "status": "trainer_default_only",
+      "value": 0.95
+    },
+    "threshold_min": {
+      "chosen_from": {
+        "source_kind": "trainer_default",
+        "source_name": "exact_trainer",
+        "source_path": "line_230"
+      },
+      "confidence": "default_not_run_confirmed",
+      "evidence": [
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 0.05,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_230",
+          "value": 0.05
+        }
+      ],
+      "status": "trainer_default_only",
+      "value": 0.05
+    },
+    "threshold_step": {
+      "chosen_from": {
+        "source_kind": "trainer_default",
+        "source_name": "exact_trainer",
+        "source_path": "line_232"
+      },
+      "confidence": "default_not_run_confirmed",
+      "evidence": [
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 0.01,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_232",
+          "value": 0.01
+        }
+      ],
+      "status": "trainer_default_only",
+      "value": 0.01
+    },
+    "variant_name": {
+      "chosen_from": null,
+      "confidence": "unresolved",
+      "evidence": [
+        {
+          "note": "Formal variant stored inside frozen checkpoint.",
+          "priority": 105,
+          "raw_value": "hgt_full_profile_clean",
+          "source_kind": "checkpoint_variant",
+          "source_name": "frozen_checkpoint",
+          "source_path": "variant.name",
+          "value": "hgt_full_profile_clean"
+        },
+        {
+          "note": "Formal variant stored inside frozen checkpoint.",
+          "priority": 105,
+          "raw_value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
+          "source_kind": "checkpoint_variant",
+          "source_name": "frozen_checkpoint",
+          "source_path": "variant.variant_name",
+          "value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+        },
+        {
+          "note": "Frozen V76 checkpoint metadata.",
+          "priority": 100,
+          "raw_value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
+          "source_kind": "checkpoint",
+          "source_name": "frozen_checkpoint",
+          "source_path": "variant.variant_name",
+          "value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+        },
+        {
+          "note": "Frozen V76 checkpoint metadata.",
+          "priority": 100,
+          "raw_value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
+          "source_kind": "checkpoint",
+          "source_name": "frozen_checkpoint",
+          "source_path": "variant_name",
+          "value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+        },
+        {
+          "note": "Artifact belongs to the formal V76 seed-42 run.",
+          "priority": 90,
+          "raw_value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
+          "source_kind": "formal_run_artifact",
+          "source_name": "metrics",
+          "source_path": "variant_name",
+          "value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[0].variant_name",
+          "value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "hgt_strong_profile_clean__profile_profile__rt_strong_only__sel_performance__h128_l2",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[1].variant_name",
+          "value": "hgt_strong_profile_clean__profile_profile__rt_strong_only__sel_performance__h128_l2"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "hgt_no_runtime_profile_struct__profile_profile__rt_none__sel_performance__h128_l2",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[2].variant_name",
+          "value": "hgt_no_runtime_profile_struct__profile_profile__rt_none__sel_performance__h128_l2"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "hgt_no_profile_no_runtime__profile_no_profile__rt_none__sel_performance__h128_l2",
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "variant_plan[3].variant_name",
+          "value": "hgt_no_profile_no_runtime__profile_no_profile__rt_none__sel_performance__h128_l2"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[0].variant_name",
+          "value": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "hgt_strong_profile_clean__profile_profile__rt_strong_only__sel_performance__h128_l2",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[1].variant_name",
+          "value": "hgt_strong_profile_clean__profile_profile__rt_strong_only__sel_performance__h128_l2"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "hgt_no_runtime_profile_struct__profile_profile__rt_none__sel_performance__h128_l2",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[2].variant_name",
+          "value": "hgt_no_runtime_profile_struct__profile_profile__rt_none__sel_performance__h128_l2"
+        },
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": "hgt_no_profile_no_runtime__profile_no_profile__rt_none__sel_performance__h128_l2",
+          "source_kind": "global_v76_artifact",
+          "source_name": "variant_plan",
+          "source_path": "plan[3].variant_name",
+          "value": "hgt_no_profile_no_runtime__profile_no_profile__rt_none__sel_performance__h128_l2"
+        }
+      ],
+      "status": "unresolved_conflict",
+      "top_priority_conflicting_values": [
+        "hgt_full_profile_clean",
+        "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+      ],
+      "value": null
+    },
+    "weight_decay": {
+      "chosen_from": {
+        "source_kind": "global_v76_artifact",
+        "source_name": "train_summary",
+        "source_path": "preflight.train_config.weight_decay"
+      },
+      "confidence": "medium",
+      "evidence": [
+        {
+          "note": "V76-level artifact; may contain more than one variant and therefore has lower priority than formal-run artifacts.",
+          "priority": 70,
+          "raw_value": 0.0001,
+          "source_kind": "global_v76_artifact",
+          "source_name": "train_summary",
+          "source_path": "preflight.train_config.weight_decay",
+          "value": 0.0001
+        },
+        {
+          "note": "Default declared in exact historical trainer. This is not by itself proof that the formal run did not override the environment variable.",
+          "priority": 30,
+          "raw_value": 0.0001,
+          "source_kind": "trainer_default",
+          "source_name": "exact_trainer",
+          "source_path": "line_213",
+          "value": 0.0001
+        }
+      ],
+      "status": "v76_artifact_confirmed",
+      "value": 0.0001
+    }
+  },
+  "status": "PASS_WITH_DEFAULT_ONLY_VALUES",
+  "trainer": {
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5s_c_clean_masked_runtime_hgt_trainer.py",
+    "sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8"
+  },
+  "trainer_environment_defaults": {
+    "ADD_REVERSE_EDGES": {
+      "default": true,
+      "env": "ADD_REVERSE_EDGES",
+      "line_number": 227,
+      "raw_default": "true",
+      "source_line": "ADD_REVERSE_EDGES = os.environ.get(\"ADD_REVERSE_EDGES\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "ADD_SELF_LOOPS_AS_SELF_LINEAR": {
+      "default": true,
+      "env": "ADD_SELF_LOOPS_AS_SELF_LINEAR",
+      "line_number": 228,
+      "raw_default": "true",
+      "source_line": "ADD_SELF_LOOPS_AS_SELF_LINEAR = os.environ.get(\"ADD_SELF_LOOPS_AS_SELF_LINEAR\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "AGGREGATE_ONLY": {
+      "default": false,
+      "env": "AGGREGATE_ONLY",
+      "line_number": 188,
+      "raw_default": "false",
+      "source_line": "AGGREGATE_ONLY = os.environ.get(\"AGGREGATE_ONLY\", \"false\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "ALLOW_LEGACY_OUTPUT_DIR": {
+      "default": false,
+      "env": "ALLOW_LEGACY_OUTPUT_DIR",
+      "line_number": 203,
+      "raw_default": "false",
+      "source_line": "ALLOW_LEGACY_OUTPUT_DIR = os.environ.get(\"ALLOW_LEGACY_OUTPUT_DIR\", \"false\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "BATCH_SIZE": {
+      "default": 48,
+      "env": "BATCH_SIZE",
+      "line_number": 207,
+      "raw_default": "48",
+      "source_line": "BATCH_SIZE = int(os.environ.get(\"BATCH_SIZE\", \"48\"))"
+    },
+    "BOOTSTRAP_FROM_BEST_IF_NO_LATEST": {
+      "default": true,
+      "env": "BOOTSTRAP_FROM_BEST_IF_NO_LATEST",
+      "line_number": 198,
+      "raw_default": "true",
+      "source_line": "BOOTSTRAP_FROM_BEST_IF_NO_LATEST = os.environ.get(\"BOOTSTRAP_FROM_BEST_IF_NO_LATEST\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "CLEAN_INCOMPLETE_SEED_DIR": {
+      "default": true,
+      "env": "CLEAN_INCOMPLETE_SEED_DIR",
+      "line_number": 187,
+      "raw_default": "true",
+      "source_line": "CLEAN_INCOMPLETE_SEED_DIR = os.environ.get(\"CLEAN_INCOMPLETE_SEED_DIR\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "CLEAN_OUTPUT_ON_RUN": {
+      "default": false,
+      "env": "CLEAN_OUTPUT_ON_RUN",
+      "line_number": 184,
+      "raw_default": "false",
+      "source_line": "CLEAN_OUTPUT_ON_RUN = os.environ.get(\"CLEAN_OUTPUT_ON_RUN\", \"false\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "CONTRASTIVE_LOSS_WEIGHT": {
+      "default": 0.0,
+      "env": "CONTRASTIVE_LOSS_WEIGHT",
+      "line_number": 216,
+      "raw_default": "0.00",
+      "source_line": "CONTRASTIVE_LOSS_WEIGHT = float(os.environ.get(\"CONTRASTIVE_LOSS_WEIGHT\", \"0.00\"))"
+    },
+    "DROPOUT": {
+      "default": 0.2,
+      "env": "DROPOUT",
+      "line_number": 211,
+      "raw_default": "0.20",
+      "source_line": "DROPOUT = float(os.environ.get(\"DROPOUT\", \"0.20\"))"
+    },
+    "DROP_PATCH_PRESENCE": {
+      "default": true,
+      "env": "DROP_PATCH_PRESENCE",
+      "line_number": 225,
+      "raw_default": "true",
+      "source_line": "DROP_PATCH_PRESENCE = os.environ.get(\"DROP_PATCH_PRESENCE\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "DROP_SUSPICIOUS_NODE_KEYS": {
+      "default": true,
+      "env": "DROP_SUSPICIOUS_NODE_KEYS",
+      "line_number": 226,
+      "raw_default": "true",
+      "source_line": "DROP_SUSPICIOUS_NODE_KEYS = os.environ.get(\"DROP_SUSPICIOUS_NODE_KEYS\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "EVAL_BEST_ONLY_IF_NO_LATEST": {
+      "default": true,
+      "env": "EVAL_BEST_ONLY_IF_NO_LATEST",
+      "line_number": 199,
+      "raw_default": "true",
+      "source_line": "EVAL_BEST_ONLY_IF_NO_LATEST = os.environ.get(\"EVAL_BEST_ONLY_IF_NO_LATEST\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "FINALIZE_IF_TRAINING_ALREADY_DONE": {
+      "default": true,
+      "env": "FINALIZE_IF_TRAINING_ALREADY_DONE",
+      "line_number": 200,
+      "raw_default": "true",
+      "source_line": "FINALIZE_IF_TRAINING_ALREADY_DONE = os.environ.get(\"FINALIZE_IF_TRAINING_ALREADY_DONE\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "FORCE_CPU": {
+      "default": false,
+      "env": "FORCE_CPU",
+      "line_number": 218,
+      "raw_default": "false",
+      "source_line": "FORCE_CPU = os.environ.get(\"FORCE_CPU\", \"false\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "FORCE_RERUN_COMPLETED": {
+      "default": false,
+      "env": "FORCE_RERUN_COMPLETED",
+      "line_number": 186,
+      "raw_default": "false",
+      "source_line": "FORCE_RERUN_COMPLETED = os.environ.get(\"FORCE_RERUN_COMPLETED\", \"false\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "GRAD_CLIP": {
+      "default": 1.0,
+      "env": "GRAD_CLIP",
+      "line_number": 214,
+      "raw_default": "1.0",
+      "source_line": "GRAD_CLIP = float(os.environ.get(\"GRAD_CLIP\", \"1.0\"))"
+    },
+    "HGT_LAYERS": {
+      "default": 2,
+      "env": "HGT_LAYERS",
+      "line_number": 209,
+      "raw_default": "2",
+      "source_line": "HGT_LAYERS = int(os.environ.get(\"HGT_LAYERS\", \"2\"))"
+    },
+    "HIDDEN_DIM": {
+      "default": 128,
+      "env": "HIDDEN_DIM",
+      "line_number": 208,
+      "raw_default": "128",
+      "source_line": "HIDDEN_DIM = int(os.environ.get(\"HIDDEN_DIM\", \"128\"))"
+    },
+    "LIMIT_TEST": {
+      "default": 0,
+      "env": "LIMIT_TEST",
+      "line_number": 223,
+      "raw_default": "0",
+      "source_line": "LIMIT_TEST = int(os.environ.get(\"LIMIT_TEST\", \"0\"))"
+    },
+    "LIMIT_TRAIN": {
+      "default": 0,
+      "env": "LIMIT_TRAIN",
+      "line_number": 221,
+      "raw_default": "0",
+      "source_line": "LIMIT_TRAIN = int(os.environ.get(\"LIMIT_TRAIN\", \"0\"))"
+    },
+    "LIMIT_VAL": {
+      "default": 0,
+      "env": "LIMIT_VAL",
+      "line_number": 222,
+      "raw_default": "0",
+      "source_line": "LIMIT_VAL = int(os.environ.get(\"LIMIT_VAL\", \"0\"))"
+    },
+    "LR": {
+      "default": 0.0007,
+      "env": "LR",
+      "line_number": 212,
+      "raw_default": "7e-4",
+      "source_line": "LR = float(os.environ.get(\"LR\", \"7e-4\"))"
+    },
+    "MAX_EPOCHS": {
+      "default": 50,
+      "env": "MAX_EPOCHS",
+      "line_number": 205,
+      "raw_default": "50",
+      "source_line": "MAX_EPOCHS = int(os.environ.get(\"MAX_EPOCHS\", \"50\"))"
+    },
+    "MLP_LAYERS": {
+      "default": 2,
+      "env": "MLP_LAYERS",
+      "line_number": 210,
+      "raw_default": "2",
+      "source_line": "MLP_LAYERS = int(os.environ.get(\"MLP_LAYERS\", \"2\"))"
+    },
+    "MODE": {
+      "default": "all",
+      "env": "MODE",
+      "line_number": 167,
+      "raw_default": "all",
+      "source_line": "MODE = os.environ.get(\"MODE\", \"all\").strip().lower()"
+    },
+    "PATIENCE": {
+      "default": 8,
+      "env": "PATIENCE",
+      "line_number": 206,
+      "raw_default": "8",
+      "source_line": "PATIENCE = int(os.environ.get(\"PATIENCE\", \"8\"))"
+    },
+    "REQUIRE_PREDICTIONS_FOR_COMPLETE": {
+      "default": true,
+      "env": "REQUIRE_PREDICTIONS_FOR_COMPLETE",
+      "line_number": 189,
+      "raw_default": "true",
+      "source_line": "REQUIRE_PREDICTIONS_FOR_COMPLETE = os.environ.get(\"REQUIRE_PREDICTIONS_FOR_COMPLETE\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "RESUME_COMPLETED": {
+      "default": true,
+      "env": "RESUME_COMPLETED",
+      "line_number": 185,
+      "raw_default": "true",
+      "source_line": "RESUME_COMPLETED = os.environ.get(\"RESUME_COMPLETED\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "RESUME_EPOCH_CHECKPOINT": {
+      "default": true,
+      "env": "RESUME_EPOCH_CHECKPOINT",
+      "line_number": 196,
+      "raw_default": "true",
+      "source_line": "RESUME_EPOCH_CHECKPOINT = os.environ.get(\"RESUME_EPOCH_CHECKPOINT\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "ROBUSTNESS_LOSS_WEIGHT": {
+      "default": 0.2,
+      "env": "ROBUSTNESS_LOSS_WEIGHT",
+      "line_number": 215,
+      "raw_default": "0.20",
+      "source_line": "ROBUSTNESS_LOSS_WEIGHT = float(os.environ.get(\"ROBUSTNESS_LOSS_WEIGHT\", \"0.20\"))"
+    },
+    "SAVE_LATEST_EVERY_EPOCH": {
+      "default": true,
+      "env": "SAVE_LATEST_EVERY_EPOCH",
+      "line_number": 197,
+      "raw_default": "true",
+      "source_line": "SAVE_LATEST_EVERY_EPOCH = os.environ.get(\"SAVE_LATEST_EVERY_EPOCH\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "SEEDS": {
+      "default": "42,43,44",
+      "env": "SEEDS",
+      "line_number": 182,
+      "raw_default": "42,43,44",
+      "source_line": "SEEDS = [int(x.strip()) for x in os.environ.get(\"SEEDS\", \"42,43,44\").split(\",\") if x.strip()]"
+    },
+    "STRICT_NO_CODECRITIC": {
+      "default": true,
+      "env": "STRICT_NO_CODECRITIC",
+      "line_number": 202,
+      "raw_default": "true",
+      "source_line": "STRICT_NO_CODECRITIC = os.environ.get(\"STRICT_NO_CODECRITIC\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+    },
+    "THRESHOLD_MAX": {
+      "default": 0.95,
+      "env": "THRESHOLD_MAX",
+      "line_number": 231,
+      "raw_default": "0.95",
+      "source_line": "THRESHOLD_MAX = float(os.environ.get(\"THRESHOLD_MAX\", \"0.95\"))"
+    },
+    "THRESHOLD_MIN": {
+      "default": 0.05,
+      "env": "THRESHOLD_MIN",
+      "line_number": 230,
+      "raw_default": "0.05",
+      "source_line": "THRESHOLD_MIN = float(os.environ.get(\"THRESHOLD_MIN\", \"0.05\"))"
+    },
+    "THRESHOLD_STEP": {
+      "default": 0.01,
+      "env": "THRESHOLD_STEP",
+      "line_number": 232,
+      "raw_default": "0.01",
+      "source_line": "THRESHOLD_STEP = float(os.environ.get(\"THRESHOLD_STEP\", \"0.01\"))"
+    },
+    "VARIANT_SET": {
+      "default": "core",
+      "env": "VARIANT_SET",
+      "line_number": 168,
+      "raw_default": "core",
+      "source_line": "VARIANT_SET = os.environ.get(\"VARIANT_SET\", \"core\").strip().lower()"
+    },
+    "WEIGHT_DECAY": {
+      "default": 0.0001,
+      "env": "WEIGHT_DECAY",
+      "line_number": 213,
+      "raw_default": "1e-4",
+      "source_line": "WEIGHT_DECAY = float(os.environ.get(\"WEIGHT_DECAY\", \"1e-4\"))"
+    }
+  },
+  "training_log": {
+    "checkpoint_best_epoch": 18,
+    "columns": [
+      "epoch",
+      "train_loss",
+      "train_loss_binary",
+      "val_loss",
+      "threshold",
+      "val_score",
+      "val_macro_f1",
+      "val_acc",
+      "val_false_high",
+      "val_false_low",
+      "val_recall_low",
+      "val_recall_high",
+      "val_codecontests_f1",
+      "lr",
+      "sec"
+    ],
+    "first_epoch": 1,
+    "first_row": {
+      "epoch": "1",
+      "lr": "0.0007",
+      "sec": "2451.9283962249756",
+      "threshold": "0.76",
+      "train_loss": "0.3189231620118963",
+      "train_loss_binary": "0.28964487231069086",
+      "val_acc": "0.826710816777042",
+      "val_codecontests_f1": "0.7146921357447673",
+      "val_false_high": "82",
+      "val_false_low": "232",
+      "val_loss": "0.5039058991099234",
+      "val_macro_f1": "0.8255151120384783",
+      "val_recall_high": "0.7439293598233996",
+      "val_recall_low": "0.9094922737306843",
+      "val_score": "0.8258738234600473"
+    },
+    "last_epoch": 26,
+    "last_row": {
+      "epoch": "26",
+      "lr": "4.375e-05",
+      "sec": "1875.926911830902",
+      "threshold": "0.51",
+      "train_loss": "0.05865648867861783",
+      "train_loss_binary": "0.05745934236547522",
+      "val_acc": "0.8421633554083885",
+      "val_codecontests_f1": "0.7200739675364701",
+      "val_false_high": "135",
+      "val_false_low": "151",
+      "val_loss": "1.774698156944183",
+      "val_macro_f1": "0.8421510480377011",
+      "val_recall_high": "0.8333333333333334",
+      "val_recall_low": "0.8509933774834437",
+      "val_score": "0.8421547402489074"
+    },
+    "rows": 26
+  },
+  "warm_start_dependency": {
+    "exists": false,
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v50_step5h_full_only_finegrained_seed42/hgt_full_runtime__rt_full__sel_performance__h128_l2/seed_42/best_model.pt",
+    "sha256": null,
+    "size_bytes": null,
+    "size_human": null,
+    "status": "historical_dependency_missing_at_expected_path"
+  }
+}

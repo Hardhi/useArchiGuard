@@ -1,0 +1,206 @@
+{
+  "ast_extraction": {
+    "dataset_candidates": [
+      "HGTGraphDataset"
+    ],
+    "dependency_symbol_count": 47,
+    "dependency_symbols": [
+      "ADD_REVERSE_EDGES",
+      "DROP_PATCH_PRESENCE",
+      "DROP_SUSPICIOUS_NODE_KEYS",
+      "GraphSpec",
+      "STEP5SC_PROFILE_FEATURE_NAMES",
+      "STEP5SC_PROFILE_INDEX",
+      "STEP5SC_PROFILE_NODE",
+      "STEP5SC_RUNTIME_SIGNAL_COLS",
+      "STEP5SC_SKIP_PROFILE_EDGES_WHEN_NO_PROFILE",
+      "STEP5SC_SOURCE_SHORTCUT_COLS",
+      "STEP5SC_STRONG_FLAG_COL",
+      "STEP5SC_WEIGHT_COL",
+      "SUSPICIOUS_SUBSTRINGS",
+      "THRESHOLD_MAX",
+      "THRESHOLD_MIN",
+      "THRESHOLD_STEP",
+      "align_node_tensor",
+      "as_edge_index",
+      "as_tensor",
+      "basic_metrics",
+      "edge_key_to_str",
+      "edge_module_name",
+      "extract_edge_index",
+      "extract_node_features",
+      "get_correctness_label",
+      "get_labels",
+      "get_meta",
+      "get_robustness_label",
+      "label_to_int",
+      "metrics_from_rows",
+      "parse_edge_key",
+      "predict_labels_from_probs",
+      "reverse_edge_type",
+      "runtime_evidence_class",
+      "safe_float",
+      "safe_graph_numeric_features",
+      "sanitize_name",
+      "selection_score",
+      "should_keep_runtime",
+      "step5sc_edge_touches_profile",
+      "step5sc_mask_runtime_profile_features",
+      "step5sc_zero_cols",
+      "subset_metrics",
+      "suspicious_key",
+      "threshold_candidates",
+      "tune_threshold",
+      "y_binary_from_label"
+    ],
+    "evaluation_candidates": [
+      "threshold_candidates",
+      "selection_score",
+      "tune_threshold"
+    ],
+    "missing_optional_roots": [],
+    "preprocessing_roots": [
+      "GraphSpec",
+      "extract_node_features",
+      "extract_edge_index",
+      "safe_graph_numeric_features",
+      "step5sc_mask_runtime_profile_features",
+      "get_meta",
+      "get_labels",
+      "get_correctness_label",
+      "get_robustness_label",
+      "y_binary_from_label",
+      "runtime_evidence_class",
+      "should_keep_runtime"
+    ],
+    "selected_import_count": 5,
+    "training_core_sha256": "714156aba1ddc811e4184b9c538843e4b6764dc2ed82a3bd33f5c0daccbd4663"
+  },
+  "canonical_config": {
+    "artifact_identity": {
+      "checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+      "trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+      "variant_name": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+    },
+    "data": {
+      "test": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_test.pt",
+      "test_count": 1790,
+      "train": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_train.pt",
+      "train_count": 15688,
+      "val": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_val.pt",
+      "val_count": 1812
+    },
+    "graph_policy": {
+      "add_reverse_edges": true,
+      "add_self_loops_as_self_linear": true,
+      "drop_patch_presence": true,
+      "drop_suspicious_node_keys": true
+    },
+    "loss": {
+      "contrastive_loss_weight": 0.0,
+      "robustness_loss_weight": 0.2
+    },
+    "model": {
+      "class": "HGTClassifier",
+      "dropout": 0.2,
+      "edge_type_count": 114,
+      "hgt_layers": 2,
+      "hidden_dim": 128,
+      "mlp_layers": 2,
+      "node_type_count": 18,
+      "parameter_count": 5074323
+    },
+    "provenance_notes": {
+      "batch_size": "32 is taken from the V76 recovery artifact. The exact trainer default is 48.",
+      "v50_warm_start": "Historical warm-start dependency is currently unavailable. Full exact historical training replay must not silently replace it with random initialization.",
+      "variant_name": "Canonicalized directly from the frozen checkpoint. This overrides the generic resolver conflict."
+    },
+    "threshold_search": {
+      "max": 0.95,
+      "min": 0.05,
+      "search_range_provenance": "exact_trainer_default",
+      "selected_checkpoint_threshold": 0.57,
+      "selected_threshold_provenance": "frozen_checkpoint",
+      "step": 0.01
+    },
+    "training": {
+      "batch_size": 32,
+      "learning_rate": 0.0007,
+      "max_epochs": 50,
+      "optimizer": "AdamW",
+      "patience": 8,
+      "scheduler": {
+        "factor": 0.5,
+        "mode": "max",
+        "name": "ReduceLROnPlateau",
+        "patience": 3
+      },
+      "seed": 42,
+      "weight_decay": 0.0001
+    },
+    "variant": {
+      "profile_mode": "profile",
+      "runtime_mode": "full",
+      "selection_mode": "performance",
+      "variant_name": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+    },
+    "version": "archiguard_v76_canonical_v1"
+  },
+  "checkpoint": {
+    "best_epoch": 18,
+    "path": "/home/user50101/jh/results/build/releases/ArchiGuard_HGT_V76_release/checkpoints/wrsg_hgt_v76_seed42.pt",
+    "sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+    "threshold": 0.57,
+    "variant": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2"
+  },
+  "experiment": "V76_PUBLIC_TRAINING_IMPLEMENTATION_STAGE1",
+  "generated_at": "2026-09-19T11:39:45.059114",
+  "historical_replay_policy": {
+    "available": false,
+    "expected_path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v50_step5h_full_only_finegrained_seed42/hgt_full_runtime__rt_full__sel_performance__h128_l2/seed_42/best_model.pt",
+    "full_exact_historical_replay_allowed": false,
+    "random_initialization_may_be_called_exact_replay": false,
+    "sha256": null
+  },
+  "loss_source_evidence": {
+    "adamw_found": true,
+    "binary_cross_entropy_found": true,
+    "contrastive_weight_found": true,
+    "plateau_scheduler_found": true,
+    "robustness_weight_found": true
+  },
+  "next_stage": "Frozen-checkpoint full validation replay and final training CLI construction.",
+  "one_step_training_equivalence": "PASS",
+  "preprocessing_equivalence": "PASS",
+  "split_identity": {
+    "test": {
+      "expected": "e0a9b69ce94691dc56b9c7ab2d68b6981ca9eeae9d4125fc0eda2053d850cc51",
+      "expected_count": 1790,
+      "passed": true,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_test.pt",
+      "sha256": "e0a9b69ce94691dc56b9c7ab2d68b6981ca9eeae9d4125fc0eda2053d850cc51",
+      "size_bytes": 79251463
+    },
+    "train": {
+      "expected": "4d47415a3636ec483db28b51040cd1d03bc642da0f1fb40cb38b5c88b0c5be5f",
+      "expected_count": 15688,
+      "passed": true,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_train.pt",
+      "sha256": "4d47415a3636ec483db28b51040cd1d03bc642da0f1fb40cb38b5c88b0c5be5f",
+      "size_bytes": 747165819
+    },
+    "val": {
+      "expected": "7b782547684f2c4d1556a89e07c564fba32a467ddba4d6e15557728ee24ac2cd",
+      "expected_count": 1812,
+      "passed": true,
+      "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_val.pt",
+      "sha256": "7b782547684f2c4d1556a89e07c564fba32a467ddba4d6e15557728ee24ac2cd",
+      "size_bytes": 79801945
+    }
+  },
+  "status": "PASS",
+  "trainer": {
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5s_c_clean_masked_runtime_hgt_trainer.py",
+    "sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8"
+  }
+}

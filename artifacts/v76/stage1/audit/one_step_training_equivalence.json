@@ -1,0 +1,44 @@
+{
+  "forward": {
+    "binary_logits": {
+      "allclose": true,
+      "max_abs_diff": 0.0
+    },
+    "embedding": {
+      "allclose": true,
+      "max_abs_diff": 0.0
+    },
+    "robustness_logits": {
+      "allclose": true,
+      "max_abs_diff": 0.0
+    }
+  },
+  "gradient": {
+    "failures": [],
+    "max_abs_diff": 0.0,
+    "passed": true,
+    "worst_parameter": null
+  },
+  "labels": {
+    "binary": 0,
+    "correctness": 0,
+    "robustness": 1
+  },
+  "loss": {
+    "abs_diff": 0.0,
+    "allclose": true,
+    "historical": 1.8572651242720895e-05,
+    "public": 1.8572651242720895e-05
+  },
+  "passed": true,
+  "post_optimizer_parameters": {
+    "failures": [],
+    "learning_rate": 0.0007,
+    "max_abs_diff": 0.0,
+    "optimizer": "AdamW",
+    "passed": true,
+    "weight_decay": 0.0001,
+    "worst_parameter": null
+  },
+  "seed": 760042
+}

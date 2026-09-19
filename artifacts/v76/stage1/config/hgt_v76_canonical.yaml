@@ -1,0 +1,58 @@
+version: archiguard_v76_canonical_v1
+artifact_identity:
+  trainer_sha256: d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8
+  checkpoint_sha256: 15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459
+  variant_name: hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2
+model:
+  class: HGTClassifier
+  hidden_dim: 128
+  hgt_layers: 2
+  mlp_layers: 2
+  dropout: 0.2
+  parameter_count: 5074323
+  node_type_count: 18
+  edge_type_count: 114
+training:
+  seed: 42
+  max_epochs: 50
+  patience: 8
+  batch_size: 32
+  learning_rate: 0.0007
+  weight_decay: 0.0001
+  optimizer: AdamW
+  scheduler:
+    name: ReduceLROnPlateau
+    mode: max
+    factor: 0.5
+    patience: 3
+loss:
+  robustness_loss_weight: 0.2
+  contrastive_loss_weight: 0.0
+threshold_search:
+  min: 0.05
+  max: 0.95
+  step: 0.01
+  selected_checkpoint_threshold: 0.57
+  search_range_provenance: exact_trainer_default
+  selected_threshold_provenance: frozen_checkpoint
+variant:
+  profile_mode: profile
+  runtime_mode: full
+  selection_mode: performance
+  variant_name: hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2
+graph_policy:
+  add_reverse_edges: true
+  add_self_loops_as_self_linear: true
+  drop_patch_presence: true
+  drop_suspicious_node_keys: true
+data:
+  train: null
+  val: null
+  test: null
+  train_count: 15688
+  val_count: 1812
+  test_count: 1790
+provenance_notes:
+  batch_size: "32 is taken from the V76 recovery artifact. The exact trainer default is 48."
+  variant_name: "Canonicalized directly from the frozen checkpoint. This overrides the generic resolver conflict."
+  v50_warm_start: "Historical warm-start dependency is currently unavailable. Full exact historical training replay must not silently replace it with random initialization."

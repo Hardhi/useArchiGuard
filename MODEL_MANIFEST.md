@@ -36,6 +36,6 @@ fault-location oracle and does not directly determine the final ArchiGuard score
 
 The full original trainer is preserved under:
 
-`artifacts/v76/original/step5s_c_clean_masked_runtime_hgt_trainer.py`
+`artifacts/v76/stage1/original/step5s_c_clean_masked_runtime_hgt_trainer.py`
 
-See `RELEASE_MANIFEST.json` for complete source paths and checksums.
+See artifacts/v76/stage1/release/INITIAL_RELEASE_MANIFEST.json for the original V76 release provenance.

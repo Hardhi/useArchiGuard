@@ -1,0 +1,51 @@
+{
+  "classification": "PASS_NUMERICALLY_EQUIVALENT_DECISION_PRESERVING",
+  "empirical_cuda_tolerance": {
+    "binary": 1e-05,
+    "embedding": 3.0517578125e-05,
+    "probability": 2e-06,
+    "robustness": 0.00018310546875
+  },
+  "full_validation_correctness_decision_mismatch_n": 0,
+  "full_validation_max_abs_diff": {
+    "binary_logits": 7.62939453125e-06,
+    "embedding": 1.52587890625e-05,
+    "p_correctness_high": 8.344650268554688e-07,
+    "robustness_logits": 6.103515625e-05
+  },
+  "full_validation_numerical_checks": {
+    "binary": true,
+    "embedding": true,
+    "probability": true,
+    "robustness": true
+  },
+  "full_validation_robustness_decision_mismatch_n": 0,
+  "legacy_strict_forward_mismatch_n": 569,
+  "numerical_out_of_tolerance_n": 0,
+  "passed": true,
+  "preprocessing_mismatch_n": 0,
+  "probe_correctness_decision_mismatch_n": 0,
+  "probe_robustness_decision_mismatch_n": 0,
+  "repeatability_probe": {
+    "correctness_decision_mismatch_n": 0,
+    "cross_implementation": {
+      "binary": 3.814697265625e-06,
+      "embedding": 1.52587890625e-05,
+      "probability": 2.682209014892578e-07,
+      "robustness": 9.1552734375e-05
+    },
+    "historical_self_repeatability": {
+      "binary": 3.814697265625e-06,
+      "embedding": 1.52587890625e-05,
+      "probability": 2.086162567138672e-07,
+      "robustness": 6.103515625e-05
+    },
+    "public_self_repeatability": {
+      "binary": 3.814697265625e-06,
+      "embedding": 1.52587890625e-05,
+      "probability": 2.682209014892578e-07,
+      "robustness": 9.1552734375e-05
+    },
+    "robustness_decision_mismatch_n": 0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "graph_spec": {
+    "exists": true,
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5g_b_hgt_graph_spec.json",
+    "sha256": "3935376d5e70fdacb83f126537c347cb5b87e9014245800f57119ce90eee849c",
+    "size_bytes": 19202,
+    "size_human": "18.75 KB"
+  },
+  "hgt_sanity": {
+    "exists": true,
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5g_b_hgt_sanity.json",
+    "sha256": "268412418b12d0f5cd51fb263ce9041b837b3be6f0622a3dbf30e16930e8fa9d",
+    "size_bytes": 11527,
+    "size_human": "11.26 KB"
+  },
+  "metrics": {
+    "exists": true,
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2/seed_42/metrics.json",
+    "sha256": "d51810d435d7c2c7cd1173c1b12135b8dc723364a82ef6f7c61662bd82acb83c",
+    "size_bytes": 11207,
+    "size_human": "10.94 KB"
+  },
+  "patch_report": {
+    "exists": true,
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5s_c_patch_report.json",
+    "sha256": "d0c78adf250bf7321336f6e89e1f459ec601fd15f847bc9ba997b3f9c2d12d8d",
+    "size_bytes": 787,
+    "size_human": "787.00 B"
+  },
+  "resume_status": {
+    "exists": true,
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2/seed_42/resume_status.json",
+    "sha256": "a0106aefd2e1c500ad0f45f83c9ec87f58b28e47802abf5f28f928c8fc0d7b33",
+    "size_bytes": 538,
+    "size_human": "538.00 B"
+  },
+  "train_summary": {
+    "exists": true,
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5g_b_hgt_train_summary.json",
+    "sha256": "e659c91148ead349b777e965bc6802f58fd591308ba0d40ad72e4d2485902bbc",
+    "size_bytes": 35498,
+    "size_human": "34.67 KB"
+  },
+  "variant_plan": {
+    "exists": true,
+    "path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5g_b_hgt_variant_plan.json",
+    "sha256": "868870d87699fab4e339ca6a0105290dacbe039f15bdba1387c1ded9494bb139",
+    "size_bytes": 1581,
+    "size_human": "1.54 KB"
+  }
+}

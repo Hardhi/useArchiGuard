@@ -1,0 +1,16 @@
+{
+  "historical_candidates": [
+    "HGTGraphDataset"
+  ],
+  "prepared_keys": [
+    "node_features",
+    "edge_index",
+    "numeric_features",
+    "y_binary",
+    "y_correctness",
+    "y_robustness",
+    "meta"
+  ],
+  "preprocessing_equivalence": "PASS",
+  "public_dataset": "V76GraphDataset"
+}

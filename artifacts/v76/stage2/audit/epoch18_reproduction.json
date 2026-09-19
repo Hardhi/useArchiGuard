@@ -1,0 +1,89 @@
+{
+  "best_epoch": 18,
+  "comparison": {
+    "acc": {
+      "absolute_difference": 0.0,
+      "historical_log": 0.8537527593818984,
+      "historical_log_raw": "0.8537527593818984",
+      "matched": true,
+      "replay": 0.8537527593818984,
+      "tolerance": 1e-12
+    },
+    "false_high": {
+      "absolute_difference": 0.0,
+      "historical_log": 120.0,
+      "historical_log_raw": "120",
+      "matched": true,
+      "replay": 120.0,
+      "tolerance": 0.5
+    },
+    "false_low": {
+      "absolute_difference": 0.0,
+      "historical_log": 145.0,
+      "historical_log_raw": "145",
+      "matched": true,
+      "replay": 145.0,
+      "tolerance": 0.5
+    },
+    "macro_f1": {
+      "absolute_difference": 0.0,
+      "historical_log": 0.853724915230332,
+      "historical_log_raw": "0.853724915230332",
+      "matched": true,
+      "replay": 0.853724915230332,
+      "tolerance": 1e-12
+    },
+    "recall_high": {
+      "absolute_difference": 0.0,
+      "historical_log": 0.8399558498896247,
+      "historical_log_raw": "0.8399558498896247",
+      "matched": true,
+      "replay": 0.8399558498896247,
+      "tolerance": 1e-12
+    },
+    "recall_low": {
+      "absolute_difference": 0.0,
+      "historical_log": 0.8675496688741722,
+      "historical_log_raw": "0.8675496688741722",
+      "matched": true,
+      "replay": 0.8675496688741722,
+      "tolerance": 1e-12
+    },
+    "threshold": {
+      "absolute_difference": 0.0,
+      "historical_log": 0.57,
+      "historical_log_raw": "0.57",
+      "matched": true,
+      "replay": 0.57,
+      "tolerance": 0.005
+    },
+    "val_codecontests_f1": {
+      "absolute_difference": 0.0,
+      "historical_log": 0.7521322253675462,
+      "historical_log_raw": "0.7521322253675462",
+      "matched": true,
+      "metric_path": "subset_code_contests.macro_f1",
+      "public_on_historical": 0.7521322253675462,
+      "public_replay": 0.7521322253675462,
+      "replay": 0.7521322253675462,
+      "tolerance": 1e-12
+    },
+    "val_loss": {
+      "absolute_difference": 1.70579081970601e-08,
+      "historical_log": 1.5623770160116437,
+      "historical_log_raw": "1.5623770160116437",
+      "matched": true,
+      "replay": 1.5623769989537355,
+      "tolerance": 1e-06
+    },
+    "val_score": {
+      "absolute_difference": 0.0,
+      "historical_log": 0.8537332684758019,
+      "historical_log_raw": "0.8537332684758019",
+      "matched": true,
+      "replay": 0.8537332684758019,
+      "tolerance": 1e-12
+    }
+  },
+  "passed": true
+}

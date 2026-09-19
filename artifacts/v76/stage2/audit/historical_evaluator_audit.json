@@ -1,0 +1,51 @@
+{
+  "collate_function": "collate_graphs",
+  "collate_signature": "(batch: 'List[Dict[str, Any]]') -> 'List[Dict[str, Any]]'",
+  "dataset_class": "HGTGraphDataset",
+  "dataset_signature": "(graphs: 'List[Dict[str, Any]]', spec: 'GraphSpec', runtime_mode: 'str', profile_mode: 'str' = 'profile')",
+  "evaluation_function": "predict_rows",
+  "evaluation_signature": "(model: 'nn.Module', loader: 'DataLoader', bw: 'torch.Tensor', rw: 'torch.Tensor') -> 'Tuple[List[Dict[str, Any]], float]'",
+  "loader_contract": {
+    "batch_size": 32,
+    "collate_fn": "collate_graphs",
+    "num_workers": 0,
+    "shuffle": false
+  },
+  "reference_row_count": 1812,
+  "reference_row_keys": [
+    "candidate_dataset",
+    "candidate_role",
+    "failure_type",
+    "p_correctness_high",
+    "p_correctness_low",
+    "pair_source",
+    "profile_mode",
+    "reference_sample_id",
+    "runtime_candidate_language",
+    "runtime_evidence_class",
+    "runtime_evidence_weight",
+    "runtime_mode",
+    "runtime_patch_present",
+    "runtime_probe_signal",
+    "sample_id",
+    "sample_key",
+    "split",
+    "y_pred_robustness",
+    "y_true_correctness",
+    "y_true_robustness"
+  ],
+  "returned_scalars": [
+    [
+      "tuple_1",
+      1.5623769989537355
+    ]
+  ],
+  "row_schema": {
+    "correctness_ground_truth": "y_true_correctness",
+    "probability_high": "p_correctness_high",
+    "probability_low": "p_correctness_low",
+    "robustness_ground_truth": "y_true_robustness",
+    "robustness_prediction": "y_pred_robustness"
+  },
+  "validation_loss": 1.5623769989537355
+}

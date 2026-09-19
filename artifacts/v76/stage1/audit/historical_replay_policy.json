@@ -1,0 +1,7 @@
+{
+  "available": false,
+  "expected_path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v50_step5h_full_only_finegrained_seed42/hgt_full_runtime__rt_full__sel_performance__h128_l2/seed_42/best_model.pt",
+  "full_exact_historical_replay_allowed": false,
+  "random_initialization_may_be_called_exact_replay": false,
+  "sha256": null
+}

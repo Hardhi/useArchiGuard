@@ -1,0 +1,275 @@
+{
+  "ADD_REVERSE_EDGES": {
+    "default": true,
+    "env": "ADD_REVERSE_EDGES",
+    "line_number": 227,
+    "raw_default": "true",
+    "source_line": "ADD_REVERSE_EDGES = os.environ.get(\"ADD_REVERSE_EDGES\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "ADD_SELF_LOOPS_AS_SELF_LINEAR": {
+    "default": true,
+    "env": "ADD_SELF_LOOPS_AS_SELF_LINEAR",
+    "line_number": 228,
+    "raw_default": "true",
+    "source_line": "ADD_SELF_LOOPS_AS_SELF_LINEAR = os.environ.get(\"ADD_SELF_LOOPS_AS_SELF_LINEAR\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "AGGREGATE_ONLY": {
+    "default": false,
+    "env": "AGGREGATE_ONLY",
+    "line_number": 188,
+    "raw_default": "false",
+    "source_line": "AGGREGATE_ONLY = os.environ.get(\"AGGREGATE_ONLY\", \"false\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "ALLOW_LEGACY_OUTPUT_DIR": {
+    "default": false,
+    "env": "ALLOW_LEGACY_OUTPUT_DIR",
+    "line_number": 203,
+    "raw_default": "false",
+    "source_line": "ALLOW_LEGACY_OUTPUT_DIR = os.environ.get(\"ALLOW_LEGACY_OUTPUT_DIR\", \"false\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "BATCH_SIZE": {
+    "default": 48,
+    "env": "BATCH_SIZE",
+    "line_number": 207,
+    "raw_default": "48",
+    "source_line": "BATCH_SIZE = int(os.environ.get(\"BATCH_SIZE\", \"48\"))"
+  },
+  "BOOTSTRAP_FROM_BEST_IF_NO_LATEST": {
+    "default": true,
+    "env": "BOOTSTRAP_FROM_BEST_IF_NO_LATEST",
+    "line_number": 198,
+    "raw_default": "true",
+    "source_line": "BOOTSTRAP_FROM_BEST_IF_NO_LATEST = os.environ.get(\"BOOTSTRAP_FROM_BEST_IF_NO_LATEST\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "CLEAN_INCOMPLETE_SEED_DIR": {
+    "default": true,
+    "env": "CLEAN_INCOMPLETE_SEED_DIR",
+    "line_number": 187,
+    "raw_default": "true",
+    "source_line": "CLEAN_INCOMPLETE_SEED_DIR = os.environ.get(\"CLEAN_INCOMPLETE_SEED_DIR\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "CLEAN_OUTPUT_ON_RUN": {
+    "default": false,
+    "env": "CLEAN_OUTPUT_ON_RUN",
+    "line_number": 184,
+    "raw_default": "false",
+    "source_line": "CLEAN_OUTPUT_ON_RUN = os.environ.get(\"CLEAN_OUTPUT_ON_RUN\", \"false\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "CONTRASTIVE_LOSS_WEIGHT": {
+    "default": 0.0,
+    "env": "CONTRASTIVE_LOSS_WEIGHT",
+    "line_number": 216,
+    "raw_default": "0.00",
+    "source_line": "CONTRASTIVE_LOSS_WEIGHT = float(os.environ.get(\"CONTRASTIVE_LOSS_WEIGHT\", \"0.00\"))"
+  },
+  "DROPOUT": {
+    "default": 0.2,
+    "env": "DROPOUT",
+    "line_number": 211,
+    "raw_default": "0.20",
+    "source_line": "DROPOUT = float(os.environ.get(\"DROPOUT\", \"0.20\"))"
+  },
+  "DROP_PATCH_PRESENCE": {
+    "default": true,
+    "env": "DROP_PATCH_PRESENCE",
+    "line_number": 225,
+    "raw_default": "true",
+    "source_line": "DROP_PATCH_PRESENCE = os.environ.get(\"DROP_PATCH_PRESENCE\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "DROP_SUSPICIOUS_NODE_KEYS": {
+    "default": true,
+    "env": "DROP_SUSPICIOUS_NODE_KEYS",
+    "line_number": 226,
+    "raw_default": "true",
+    "source_line": "DROP_SUSPICIOUS_NODE_KEYS = os.environ.get(\"DROP_SUSPICIOUS_NODE_KEYS\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "EVAL_BEST_ONLY_IF_NO_LATEST": {
+    "default": true,
+    "env": "EVAL_BEST_ONLY_IF_NO_LATEST",
+    "line_number": 199,
+    "raw_default": "true",
+    "source_line": "EVAL_BEST_ONLY_IF_NO_LATEST = os.environ.get(\"EVAL_BEST_ONLY_IF_NO_LATEST\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "FINALIZE_IF_TRAINING_ALREADY_DONE": {
+    "default": true,
+    "env": "FINALIZE_IF_TRAINING_ALREADY_DONE",
+    "line_number": 200,
+    "raw_default": "true",
+    "source_line": "FINALIZE_IF_TRAINING_ALREADY_DONE = os.environ.get(\"FINALIZE_IF_TRAINING_ALREADY_DONE\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "FORCE_CPU": {
+    "default": false,
+    "env": "FORCE_CPU",
+    "line_number": 218,
+    "raw_default": "false",
+    "source_line": "FORCE_CPU = os.environ.get(\"FORCE_CPU\", \"false\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "FORCE_RERUN_COMPLETED": {
+    "default": false,
+    "env": "FORCE_RERUN_COMPLETED",
+    "line_number": 186,
+    "raw_default": "false",
+    "source_line": "FORCE_RERUN_COMPLETED = os.environ.get(\"FORCE_RERUN_COMPLETED\", \"false\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "GRAD_CLIP": {
+    "default": 1.0,
+    "env": "GRAD_CLIP",
+    "line_number": 214,
+    "raw_default": "1.0",
+    "source_line": "GRAD_CLIP = float(os.environ.get(\"GRAD_CLIP\", \"1.0\"))"
+  },
+  "HGT_LAYERS": {
+    "default": 2,
+    "env": "HGT_LAYERS",
+    "line_number": 209,
+    "raw_default": "2",
+    "source_line": "HGT_LAYERS = int(os.environ.get(\"HGT_LAYERS\", \"2\"))"
+  },
+  "HIDDEN_DIM": {
+    "default": 128,
+    "env": "HIDDEN_DIM",
+    "line_number": 208,
+    "raw_default": "128",
+    "source_line": "HIDDEN_DIM = int(os.environ.get(\"HIDDEN_DIM\", \"128\"))"
+  },
+  "LIMIT_TEST": {
+    "default": 0,
+    "env": "LIMIT_TEST",
+    "line_number": 223,
+    "raw_default": "0",
+    "source_line": "LIMIT_TEST = int(os.environ.get(\"LIMIT_TEST\", \"0\"))"
+  },
+  "LIMIT_TRAIN": {
+    "default": 0,
+    "env": "LIMIT_TRAIN",
+    "line_number": 221,
+    "raw_default": "0",
+    "source_line": "LIMIT_TRAIN = int(os.environ.get(\"LIMIT_TRAIN\", \"0\"))"
+  },
+  "LIMIT_VAL": {
+    "default": 0,
+    "env": "LIMIT_VAL",
+    "line_number": 222,
+    "raw_default": "0",
+    "source_line": "LIMIT_VAL = int(os.environ.get(\"LIMIT_VAL\", \"0\"))"
+  },
+  "LR": {
+    "default": 0.0007,
+    "env": "LR",
+    "line_number": 212,
+    "raw_default": "7e-4",
+    "source_line": "LR = float(os.environ.get(\"LR\", \"7e-4\"))"
+  },
+  "MAX_EPOCHS": {
+    "default": 50,
+    "env": "MAX_EPOCHS",
+    "line_number": 205,
+    "raw_default": "50",
+    "source_line": "MAX_EPOCHS = int(os.environ.get(\"MAX_EPOCHS\", \"50\"))"
+  },
+  "MLP_LAYERS": {
+    "default": 2,
+    "env": "MLP_LAYERS",
+    "line_number": 210,
+    "raw_default": "2",
+    "source_line": "MLP_LAYERS = int(os.environ.get(\"MLP_LAYERS\", \"2\"))"
+  },
+  "MODE": {
+    "default": "all",
+    "env": "MODE",
+    "line_number": 167,
+    "raw_default": "all",
+    "source_line": "MODE = os.environ.get(\"MODE\", \"all\").strip().lower()"
+  },
+  "PATIENCE": {
+    "default": 8,
+    "env": "PATIENCE",
+    "line_number": 206,
+    "raw_default": "8",
+    "source_line": "PATIENCE = int(os.environ.get(\"PATIENCE\", \"8\"))"
+  },
+  "REQUIRE_PREDICTIONS_FOR_COMPLETE": {
+    "default": true,
+    "env": "REQUIRE_PREDICTIONS_FOR_COMPLETE",
+    "line_number": 189,
+    "raw_default": "true",
+    "source_line": "REQUIRE_PREDICTIONS_FOR_COMPLETE = os.environ.get(\"REQUIRE_PREDICTIONS_FOR_COMPLETE\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "RESUME_COMPLETED": {
+    "default": true,
+    "env": "RESUME_COMPLETED",
+    "line_number": 185,
+    "raw_default": "true",
+    "source_line": "RESUME_COMPLETED = os.environ.get(\"RESUME_COMPLETED\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "RESUME_EPOCH_CHECKPOINT": {
+    "default": true,
+    "env": "RESUME_EPOCH_CHECKPOINT",
+    "line_number": 196,
+    "raw_default": "true",
+    "source_line": "RESUME_EPOCH_CHECKPOINT = os.environ.get(\"RESUME_EPOCH_CHECKPOINT\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "ROBUSTNESS_LOSS_WEIGHT": {
+    "default": 0.2,
+    "env": "ROBUSTNESS_LOSS_WEIGHT",
+    "line_number": 215,
+    "raw_default": "0.20",
+    "source_line": "ROBUSTNESS_LOSS_WEIGHT = float(os.environ.get(\"ROBUSTNESS_LOSS_WEIGHT\", \"0.20\"))"
+  },
+  "SAVE_LATEST_EVERY_EPOCH": {
+    "default": true,
+    "env": "SAVE_LATEST_EVERY_EPOCH",
+    "line_number": 197,
+    "raw_default": "true",
+    "source_line": "SAVE_LATEST_EVERY_EPOCH = os.environ.get(\"SAVE_LATEST_EVERY_EPOCH\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "SEEDS": {
+    "default": "42,43,44",
+    "env": "SEEDS",
+    "line_number": 182,
+    "raw_default": "42,43,44",
+    "source_line": "SEEDS = [int(x.strip()) for x in os.environ.get(\"SEEDS\", \"42,43,44\").split(\",\") if x.strip()]"
+  },
+  "STRICT_NO_CODECRITIC": {
+    "default": true,
+    "env": "STRICT_NO_CODECRITIC",
+    "line_number": 202,
+    "raw_default": "true",
+    "source_line": "STRICT_NO_CODECRITIC = os.environ.get(\"STRICT_NO_CODECRITIC\", \"true\").lower() in {\"1\", \"true\", \"yes\", \"y\"}"
+  },
+  "THRESHOLD_MAX": {
+    "default": 0.95,
+    "env": "THRESHOLD_MAX",
+    "line_number": 231,
+    "raw_default": "0.95",
+    "source_line": "THRESHOLD_MAX = float(os.environ.get(\"THRESHOLD_MAX\", \"0.95\"))"
+  },
+  "THRESHOLD_MIN": {
+    "default": 0.05,
+    "env": "THRESHOLD_MIN",
+    "line_number": 230,
+    "raw_default": "0.05",
+    "source_line": "THRESHOLD_MIN = float(os.environ.get(\"THRESHOLD_MIN\", \"0.05\"))"
+  },
+  "THRESHOLD_STEP": {
+    "default": 0.01,
+    "env": "THRESHOLD_STEP",
+    "line_number": 232,
+    "raw_default": "0.01",
+    "source_line": "THRESHOLD_STEP = float(os.environ.get(\"THRESHOLD_STEP\", \"0.01\"))"
+  },
+  "VARIANT_SET": {
+    "default": "core",
+    "env": "VARIANT_SET",
+    "line_number": 168,
+    "raw_default": "core",
+    "source_line": "VARIANT_SET = os.environ.get(\"VARIANT_SET\", \"core\").strip().lower()"
+  },
+  "WEIGHT_DECAY": {
+    "default": 0.0001,
+    "env": "WEIGHT_DECAY",
+    "line_number": 213,
+    "raw_default": "1e-4",
+    "source_line": "WEIGHT_DECAY = float(os.environ.get(\"WEIGHT_DECAY\", \"1e-4\"))"
+  }
+}

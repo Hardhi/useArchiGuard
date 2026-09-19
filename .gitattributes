@@ -1,0 +1,10 @@
+*.pt -text
+*.zip -text
+
+artifacts/v76/stage1/**/*.json -text
+artifacts/v76/stage1/**/*.csv -text
+artifacts/v76/stage1/**/*.txt -text
+
+artifacts/v76/stage2/**/*.json -text
+artifacts/v76/stage2/**/*.csv -text
+artifacts/v76/stage2/**/*.txt -text
