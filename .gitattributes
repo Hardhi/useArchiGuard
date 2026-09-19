@@ -1,10 +1,21 @@
+# Normalize source/document text files to LF across Windows/Linux.
+* text=auto eol=lf
+
+# Binary files must never receive line-ending conversion.
 *.pt -text
 *.zip -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.pdf -text
 
+# Certified historical artifacts are byte-preserved.
 artifacts/v76/stage1/**/*.json -text
 artifacts/v76/stage1/**/*.csv -text
 artifacts/v76/stage1/**/*.txt -text
+artifacts/v76/stage1/**/*.yaml -text
 
 artifacts/v76/stage2/**/*.json -text
 artifacts/v76/stage2/**/*.csv -text
 artifacts/v76/stage2/**/*.txt -text
+artifacts/v76/stage2/**/*.yaml -text
