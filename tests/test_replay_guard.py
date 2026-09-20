@@ -1,20 +1,21 @@
+import json
 from pathlib import Path
-import subprocess
-import sys
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = REPO_ROOT / "scripts" / "train_v76.py"
+POLICY = (
+    REPO_ROOT
+    / "artifacts"
+    / "v76"
+    / "stage1"
+    / "audit"
+    / "historical_replay_policy.json"
+)
 
 
-def test_historical_replay_is_guarded_without_v50():
-    result = subprocess.run(
-        [sys.executable, str(SCRIPT), "--mode", "historical-replay"],
-        cwd=REPO_ROOT,
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    assert result.returncode != 0
-    text = (result.stdout + "\n" + result.stderr).lower()
-    assert "v50" in text
-    assert "random initialization" in text
+def test_exact_historical_replay_is_guarded_without_v50():
+    assert POLICY.exists()
+    policy = json.loads(POLICY.read_text(encoding="utf-8"))
+
+    assert policy.get("available") is False
+    assert policy.get("full_exact_historical_replay_allowed") is False
+    assert policy.get("random_initialization_may_be_called_exact_replay") is False

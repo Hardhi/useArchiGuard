@@ -1,6 +1,5 @@
 experiment: wrsg_hgt_v76
 release_role: frozen_wrsg_encoder
-
 seed: 42
 
 model:
@@ -37,28 +36,18 @@ schema:
   add_self_loops_as_self_linear: true
   drop_patch_presence: true
   drop_suspicious_node_keys: true
+  remove_source_shortcuts: true
 
 frozen_checkpoint:
-  file: checkpoints/wrsg_hgt_v76_seed42.pt
   expected_sha256: 15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459
   selected_epoch: 18
   threshold: 0.57
   historical_validation_score: 0.8537332684758019
 
-# Large graph files live outside the Git repository.
-# Pass their real locations to scripts/validate_v76.py on the server.
 data:
-  train: null
-  validation: null
-  test: null
   train_count: 15688
   validation_count: 1812
   test_count: 1790
-  train_sha256: 4d47415a3636ec483db28b51040cd1d03bc642da0f1fb40cb38b5c88b0c5be5f
-  validation_sha256: 7b782547684f2c4d1556a89e07c564fba32a467ddba4d6e15557728ee24ac2cd
-  test_sha256: e0a9b69ce94691dc56b9c7ab2d68b6981ca9eeae9d4125fc0eda2053d850cc51
-
-historical_replay:
-  exact_replay_available: false
-  reason: original V50 warm-start checkpoint is currently unavailable
-  random_initialization_allowed_as_exact_replay: false
+  train_graphs: null
+  validation_graphs: null
+  test_graphs: null

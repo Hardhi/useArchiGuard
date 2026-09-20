@@ -1,157 +1,204 @@
-# ArchiGuard: V76 HGT Release
+# ArchiGuard
 
-This repository currently contains the certified frozen WRSG-aware HGT component used by ArchiGuard. The remaining ArchiGuard components (WRSG construction, routing, PCR construction, constrained agents, deterministic evidence controller, and final scorer) will be added in later stages.
+This repository contains the public implementation and certified artifact for the
+WRSG-aware HGT component used by ArchiGuard.
 
-## Current release scope
+The current release scope is the frozen V76 HGT encoder and its reproducibility
+artifacts. The remaining ArchiGuard components, including WRSG construction,
+inspection routing, PCR construction, constrained agents, deterministic evidence
+admission, and final scoring, will be added in later stages.
 
-The current repository certifies the V76 HGT checkpoint and its frozen validation behavior. The HGT module is used for structured graph encoding and inspection routing. It does not directly determine the final ArchiGuard score.
+## Current certified component
 
-## Repository layout
+The frozen checkpoint is:
 
-```text
-checkpoints/
-  wrsg_hgt_v76_seed42.pt
+`checkpoints/wrsg_hgt_v76_seed42.pt`
 
-configs/
-  hgt_v76.yaml
+Certified properties:
 
-src/archiguard/hgt/
-  dataset.py
-  evaluate.py
-  exact_core.py
-  features.py
-  inference.py
-  losses.py
-  model.py
-  schema.py
-  train.py
-  training_core.py
+- seed: `42`
+- hidden dimension: `128`
+- HGT layers: `2`
+- MLP layers: `2`
+- parameters: `5,074,323`
+- node types: `18`
+- edge types: `114`
+- selected epoch: `18`
+- threshold: `0.57`
+- validation score: `0.8537332684758019`
+- checkpoint SHA256: `15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459`
 
-scripts/
-  verify_v76_checkpoint.py
-  inspect_v76_model.py
-  validate_v76.py
-  train_v76.py
-  build_release_manifest.py
+The HGT is used for structured graph encoding and inspection routing. It does not
+directly determine the final ArchiGuard code-evaluation score.
 
-tests/
-  test_checkpoint.py
-  test_graph_spec.py
-  test_evaluation.py
-  test_replay_guard.py
-  test_stage2_artifact.py
+## Repository and server are separate
 
-artifacts/v76/stage1/
-  historical source and Stage-1 equivalence audits
+The Git repository can be maintained on a local computer while the large WRSG
+train/validation files remain on an experiment server.
 
-artifacts/v76/stage2/
-  full 1,812-item frozen validation replay and audit artifacts
+The public repository does not hard-code server paths such as
+`/home/user50101/...`.
 
-data/
-  manifests and documentation for the large external WRSG split files
-```
+Historical server locations are retained only inside provenance artifacts, such
+as:
 
-## Installation on the local computer
+- `data/manifests/v76_data_inventory.json`
+- `artifacts/v76/stage1/config/hgt_v76_resolved.yaml`
 
-From the repository root:
+These historical paths are records, not runtime requirements.
 
-```bash
-python -m pip install -e .
-```
+## Installation
 
-For development/tests:
+On a normal machine with package access:
 
 ```bash
 python -m pip install -e ".[dev]"
 ```
 
-## Verify the frozen checkpoint locally
+On an offline experiment server where PyTorch and pytest are already installed,
+you can either run the repository scripts directly or use:
 
-The checkpoint is kept in Git and can be verified without the large server datasets:
+```bash
+python -m pip install -e . --no-build-isolation --no-deps
+```
+
+The scripts also add `src/` to `sys.path`, so checkpoint verification does not
+require installation.
+
+## Verify the frozen checkpoint
 
 ```bash
 python scripts/verify_v76_checkpoint.py
+```
+
+Expected final line:
+
+```text
+V76 CHECKPOINT VERIFICATION: PASS
+```
+
+## Inspect the model
+
+```bash
 python scripts/inspect_v76_model.py
+```
+
+## Run unit tests
+
+```bash
 pytest -q
 ```
 
-Expected core identity:
+These tests do not require the large WRSG train/validation files.
 
-- seed: 42
-- hidden dimension: 128
-- HGT layers: 2
-- parameters: 5,074,323
-- node types: 18
-- edge types: 114
-- selected epoch: 18
-- threshold: 0.57
-- validation score: 0.8537332684758019
-- checkpoint SHA256: `15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459`
+## Run the full frozen validation replay on the server
 
-## Local repository vs experiment server
+The public validation command requires the frozen V76 train split only to
+recover the historical class weights. It does not train the model and it does
+not access the test split.
 
-Do not put server-specific absolute paths in the Git configuration.
-
-The local/Git repository contains:
-
-- source code
-- frozen V76 checkpoint
-- Stage-1 and Stage-2 audit artifacts
-- tests and scripts
-- configuration and manifests
-
-The experiment server contains the large WRSG graph splits. After pulling/copying this repository to the server, pass those paths at runtime:
+Example:
 
 ```bash
 python scripts/validate_v76.py \
-  --train-graphs /SERVER/PATH/step5d_patch_merged_graphs_train.pt \
-  --val-graphs /SERVER/PATH/step5d_patch_merged_graphs_val.pt \
-  --device cuda:0 \
-  --output results/v76_validation_replay.json
+  --train-graphs /path/on/server/to/step5d_patch_merged_graphs_train.pt \
+  --val-graphs /path/on/server/to/step5d_patch_merged_graphs_val.pt \
+  --device cuda:0
 ```
 
-The certified validation script never opens the test split.
+The certified split identities are documented in `data/README.md`.
 
-## Stage 1
+Expected values include:
 
-`artifacts/v76/stage1/` preserves the historical V76 trainer, recovered configuration, preprocessing equivalence, and one-step training equivalence evidence.
+- validation items: `1812`
+- threshold: `0.57`
+- validation score: `0.8537332684758019`
+- macro-F1: `0.853724915230332`
+- accuracy: `0.8537527593818984`
+- false-high: `120`
+- false-low: `145`
+- recall-low: `0.8675496688741722`
+- recall-high: `0.8399558498896247`
+- CodeContests macro-F1: `0.7521322253675462`
 
-## Stage 2
+The test split is not read by this command.
 
-`artifacts/v76/stage2/` preserves the complete 1,812-item frozen validation replay. The certified result includes:
+## Public V76 entry point
 
-- preprocessing mismatches: 0
-- CUDA numerical out-of-tolerance: 0
-- correctness decision mismatches: 0
-- robustness decision mismatches: 0
-- threshold: 0.57
-- macro-F1: 0.853724915230332
-- validation score: 0.8537332684758019
-- CodeContests macro-F1: 0.7521322253675462
+Frozen validation can also be invoked through:
 
-The Stage-2 audit also retains the strict CUDA numerical mismatch count for transparency. It is not treated as a semantic failure because repeated-forward attribution showed decision-preserving CUDA numerical variation.
+```bash
+python scripts/train_v76.py \
+  --mode validate-frozen \
+  --train-graphs /path/on/server/to/train.pt \
+  --val-graphs /path/on/server/to/val.pt \
+  --device cuda:0
+```
 
-## Historical training replay
+Exact historical training replay is deliberately guarded:
 
-Exact historical optimization replay is currently disabled because the original V50 warm-start checkpoint has not been recovered. Random initialization is not accepted as an exact historical replay substitute.
+```bash
+python scripts/train_v76.py --mode historical-replay
+```
 
-The frozen V76 checkpoint and full validation behavior are certified independently of that missing historical predecessor.
+The original V50 warm-start checkpoint has not been recovered. Random
+initialization is therefore not permitted to be described as exact historical
+V76 replay.
+
+## Reproducibility artifacts
+
+Stage 1 is stored under:
+
+`artifacts/v76/stage1/`
+
+It contains the original V76 trainer, recovered configuration, preprocessing
+equivalence audit, one-step training equivalence audit, and original release
+provenance.
+
+Stage 2 is stored under:
+
+`artifacts/v76/stage2/`
+
+It contains the complete 1,812-item frozen validation replay, CUDA numerical
+repeatability audit, threshold and metric reproduction, and per-item prediction
+equivalence records.
+
+Stage 2 reports:
+
+- preprocessing mismatches: `0`
+- legacy strict CUDA numerical mismatches: `569`
+- CUDA numerical out-of-tolerance cases: `0`
+- full correctness-decision mismatches: `0`
+- full robustness-decision mismatches: `0`
+
+The strict CUDA mismatch count is retained for audit transparency. The certified
+criterion is numerical equivalence within the independently measured CUDA
+repeatability envelope together with exact decision and metric equivalence.
 
 ## Data
 
-See `data/README.md` and `data/manifests/v76_data_inventory.json`.
+Large graph splits are not committed to this repository. See:
 
-## Next ArchiGuard implementation stage
+- `data/README.md`
+- `data/manifests/v76_data_inventory.json`
 
-After this HGT release is finalized, development should proceed to the next method component in this order:
+## Historical replay limitation
 
-```text
-source program/repository
-  -> WRSG construction
-  -> frozen HGT routing
-  -> PCR construction
-  -> Lead / Observer observations
-  -> deterministic evidence admission controller
-  -> admitted evidence
-  -> final scorer
-```
+Frozen-checkpoint loading and full validation behavior are certified.
+
+Exact historical optimization replay additionally requires the original V50
+warm-start checkpoint. Until that artifact is recovered and verified, the
+public historical-replay mode remains disabled.
+
+## Next development stage
+
+After the V76 HGT release is finalized, the repository will be extended in this
+order:
+
+1. WRSG construction from source/repository inputs.
+2. HGT-based inspection routing.
+3. PCR construction and freezing.
+4. Lead and Observer Agent observation generation.
+5. Deterministic evidence admission and selective interaction.
+6. Evidence-grounded final scoring.
+7. End-to-end CodeCriticBench reproduction.

@@ -15,13 +15,15 @@ def test_checkpoint_identity_and_load():
     assert sha256_file(CHECKPOINT) == EXPECTED_V76_CHECKPOINT_SHA256
 
     loaded = load_v76_checkpoint(CHECKPOINT, device="cpu", strict=True)
+    checkpoint = loaded["checkpoint"]
     model = loaded["model"]
-    ckpt = loaded["checkpoint"]
 
+    assert checkpoint.get("seed") == 42
+    assert checkpoint.get("hidden_dim") == 128
+    assert checkpoint.get("hgt_layers") == 2
+    assert checkpoint.get("epoch") == 18
+    assert float(checkpoint.get("threshold")) == 0.57
+    assert abs(float(checkpoint.get("val_score")) - 0.8537332684758019) < 1e-15
+    assert sum(p.numel() for p in model.parameters()) == 5_074_323
     assert loaded["missing_keys"] == []
     assert loaded["unexpected_keys"] == []
-    assert sum(p.numel() for p in model.parameters()) == 5_074_323
-    assert int(ckpt["seed"]) == 42
-    assert int(ckpt["epoch"]) == 18
-    assert float(ckpt["threshold"]) == 0.57
-    assert float(ckpt["val_score"]) == 0.8537332684758019

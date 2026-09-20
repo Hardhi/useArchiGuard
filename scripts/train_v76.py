@@ -1,92 +1,74 @@
 #!/usr/bin/env python3
-"""
-V76 public entry point.
-
-Modes
------
-validate-frozen
-    Re-run the certified frozen-checkpoint validation. This performs no training.
-
-historical-replay
-    Reserved for exact historical optimization replay. It is intentionally
-    blocked until the original V50 warm-start checkpoint is recovered and its
-    lineage is certified. Random initialization must never be presented as an
-    exact historical replay.
-"""
 
 from __future__ import annotations
 
 import argparse
+import subprocess
 import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-SCRIPTS = REPO_ROOT / "scripts"
-if str(SCRIPTS) not in sys.path:
-    sys.path.insert(0, str(SCRIPTS))
+DEFAULT_CHECKPOINT = REPO_ROOT / "checkpoints" / "wrsg_hgt_v76_seed42.pt"
 
 
-def build_parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser()
-    p.add_argument("--mode", choices=["validate-frozen", "historical-replay"], required=True)
-    p.add_argument("--train-graphs", type=Path)
-    p.add_argument("--val-graphs", type=Path)
-    p.add_argument(
-        "--checkpoint",
-        type=Path,
-        default=REPO_ROOT / "checkpoints" / "wrsg_hgt_v76_seed42.pt",
+def main() -> None:
+    parser = argparse.ArgumentParser(description="ArchiGuard V76 training/replay entry point.")
+    parser.add_argument(
+        "--mode",
+        required=True,
+        choices=["validate-frozen", "historical-replay"],
     )
-    p.add_argument("--device", default=None)
-    p.add_argument("--batch-size", type=int, default=32)
-    p.add_argument("--output", type=Path, default=None)
-    p.add_argument("--v50-checkpoint", type=Path, default=None)
-    return p
+    parser.add_argument("--train-graphs", type=Path, default=None)
+    parser.add_argument("--val-graphs", type=Path, default=None)
+    parser.add_argument("--checkpoint", type=Path, default=DEFAULT_CHECKPOINT)
+    parser.add_argument("--device", default=None)
+    parser.add_argument("--output", type=Path, default=None)
+    parser.add_argument("--v50-warm-start", type=Path, default=None)
+    args = parser.parse_args()
 
+    if args.mode == "validate-frozen":
+        if args.train_graphs is None or args.val_graphs is None:
+            parser.error("--mode validate-frozen requires --train-graphs and --val-graphs")
+        command = [
+            sys.executable,
+            str(REPO_ROOT / "scripts" / "validate_v76.py"),
+            "--train-graphs",
+            str(args.train_graphs),
+            "--val-graphs",
+            str(args.val_graphs),
+            "--checkpoint",
+            str(args.checkpoint),
+        ]
+        if args.device:
+            command.extend(["--device", args.device])
+        if args.output:
+            command.extend(["--output", str(args.output)])
+        raise SystemExit(subprocess.call(command, cwd=REPO_ROOT))
 
-def main() -> int:
-    args = build_parser().parse_args()
-
-    if args.mode == "historical-replay":
-        if args.v50_checkpoint is None or not args.v50_checkpoint.exists():
-            print(
-                "ERROR: exact historical V76 training replay is disabled because the original "
-                "V50 warm-start checkpoint is unavailable.",
-                file=sys.stderr,
-            )
-            print(
-                "Random initialization is NOT permitted as a substitute for exact historical replay.",
-                file=sys.stderr,
-            )
-            return 2
-
-        print(
-            "ERROR: a V50 checkpoint path was supplied, but exact historical replay remains guarded "
-            "until the V50 artifact identity and lineage are separately certified.",
-            file=sys.stderr,
+    if args.v50_warm_start is None:
+        raise RuntimeError(
+            "Exact historical V76 training replay is disabled because "
+            "the original V50 warm-start checkpoint is unavailable.\n"
+            "If the verified V50 checkpoint is recovered, provide it with "
+            "--v50-warm-start PATH.\n"
+            "Random initialization must NOT be used or described as "
+            "exact historical replay."
         )
-        return 3
 
-    if args.train_graphs is None or args.val_graphs is None:
-        print("ERROR: --train-graphs and --val-graphs are required for validate-frozen.", file=sys.stderr)
-        return 2
+    if not args.v50_warm_start.exists():
+        raise RuntimeError(
+            "The supplied V50 warm-start checkpoint does not exist:\n"
+            f"{args.v50_warm_start}\n"
+            "Random initialization must NOT be used or described as "
+            "exact historical replay."
+        )
 
-    from validate_v76 import build_parser as build_validation_parser, run_validation
-
-    argv = [
-        "--train-graphs", str(args.train_graphs),
-        "--val-graphs", str(args.val_graphs),
-        "--checkpoint", str(args.checkpoint),
-        "--batch-size", str(args.batch_size),
-    ]
-    if args.device:
-        argv += ["--device", args.device]
-    if args.output:
-        argv += ["--output", str(args.output)]
-
-    validation_args = build_validation_parser().parse_args(argv)
-    run_validation(validation_args)
-    return 0
+    raise RuntimeError(
+        "The V50 warm-start dependency exists, but exact historical training replay has not "
+        "yet been certified in the public CLI. Run a separate lineage-certification stage "
+        "before enabling this mode."
+    )
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    main()
