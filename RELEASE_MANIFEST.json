@@ -1,0 +1,456 @@
+{
+  "exact_v76_checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+  "exact_v76_trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+  "file_count": 87,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "c1a590bb93c99de1947a9eafa5782bc869d297996b6c54c6de3d5bd0deb6aac0",
+      "size_bytes": 583
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "bfe5ec469145eacbccbb26e76fb8f39e25b95cb52f3bdd3e24f4016aa5c63ad7",
+      "size_bytes": 219
+    },
+    {
+      "path": "MODEL_MANIFEST.md",
+      "sha256": "5bb20a403798803dbb85f095782a0eb0f4744ea948773b1408210e1355feed51",
+      "size_bytes": 1705
+    },
+    {
+      "path": "README.md",
+      "sha256": "fb7a6a0e4e6e97f7f78e02e142ad56f89d345af15d2ba841729f4cf4d9514d71",
+      "size_bytes": 5530
+    },
+    {
+      "path": "artifacts/v76/public_validation/README.md",
+      "sha256": "b02517699b66ba28b52805e95202d1966a4d064b969d69afa24c3e8373c7d019",
+      "size_bytes": 962
+    },
+    {
+      "path": "artifacts/v76/public_validation/environment.json",
+      "sha256": "10052e5a376d4d248178fe2588b7a8d92d6528b1d5de57dd02f75254f5bd65d2",
+      "size_bytes": 284
+    },
+    {
+      "path": "artifacts/v76/public_validation/v76_public_validation.json",
+      "sha256": "82a543f967839b547181f27f765416f994918faea96e27ca4bef58eb49df064b",
+      "size_bytes": 6673
+    },
+    {
+      "path": "artifacts/v76/public_validation/v76_public_validation_environment.txt",
+      "sha256": "bfabe2619ac13878d3622889115b58b508fb8f760add3d5e1ee7be2a54d48387",
+      "size_bytes": 8872
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/artifact_inventory.json",
+      "sha256": "b9d8ba7583435e352ca6511ab410c1a4905497e80d1c4b4cf6a31de3da140ff9",
+      "size_bytes": 2515
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/ast_extraction_audit.json",
+      "sha256": "00939ca69d12d4910f07c78a3bf9a4b56e0a76e9c9ed4d8927eddcca18f1acb2",
+      "size_bytes": 1988
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/clean_hgt_extraction_manifest.json",
+      "sha256": "732f8e029e104c799d371bde3967ba4863ef4f0f92bb86346fefb7a826161819",
+      "size_bytes": 1303
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/clean_hgt_verification_report.json",
+      "sha256": "03c7944486775b86b5f95de29ed5e3b14bd8fb66b3d1e26d2643bd0e14d49468",
+      "size_bytes": 966
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/dataset_contract.json",
+      "sha256": "52c9b4e08f9dd2dbfbe8304b9598b044a51255ddd5ab5e4e1579d0187a27dca8",
+      "size_bytes": 293
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/dataset_split_audit.json",
+      "sha256": "3ba1f86b417aaabbd984120c1562c031bf34d3bf44caab1c1ed755f975a8fec5",
+      "size_bytes": 1619
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/hgt_sanity.json",
+      "sha256": "268412418b12d0f5cd51fb263ce9041b837b3be6f0622a3dbf30e16930e8fa9d",
+      "size_bytes": 11527
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/historical_replay_policy.json",
+      "sha256": "48961cb786cee520d543e9034da0a2baec9b97b5351cd23c9aa0e9b84666d55c",
+      "size_bytes": 358
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/lineage_hash_audit.json",
+      "sha256": "c1dc0340ec9ede13ae2cd95e1a6919aa11a2374ac67e490e1ee1850182770616",
+      "size_bytes": 1628
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/one_step_training_equivalence.json",
+      "sha256": "0b0f2cac6dad127e19cbbe5972e78317b7a52421a868adae4ed5ab87ce801c5c",
+      "size_bytes": 842
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/parameter_evidence_table.csv",
+      "sha256": "5c762984220536caee591afe4247e8bf36237032ca53d654f8f99fa1777d5cff",
+      "size_bytes": 21569
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/patch_report.json",
+      "sha256": "d0c78adf250bf7321336f6e89e1f459ec601fd15f847bc9ba997b3f9c2d12d8d",
+      "size_bytes": 787
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/preprocessing_equivalence.json",
+      "sha256": "0e4d9ca3cb854afc64a0f7777ba2f223f10a4640bbea92deff9670957f05e4a5",
+      "size_bytes": 212540
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/stage1_summary.json",
+      "sha256": "26982ead6b05deae5e0640052f62bdb550e6bf3e2478159f40f44315221c4ed3",
+      "size_bytes": 7938
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/trainer_env_defaults.json",
+      "sha256": "1964d7883b9058fefb548a7dc0cfe9be2bd14add40074a0fa9b80fa0261e588f",
+      "size_bytes": 9528
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/trainer_hyperparameter_scan.txt",
+      "sha256": "ff2db9f67fb92ab18af1a51b6229acf441df17a3a602c060ca240bdf495bb9ff",
+      "size_bytes": 9839
+    },
+    {
+      "path": "artifacts/v76/stage1/audit/training_config_recovery.json",
+      "sha256": "16043b355ab27ca28a56e2c22761382732064f868570299ac2416a81fc13422c",
+      "size_bytes": 63271
+    },
+    {
+      "path": "artifacts/v76/stage1/config/graph_spec.json",
+      "sha256": "3935376d5e70fdacb83f126537c347cb5b87e9014245800f57119ce90eee849c",
+      "size_bytes": 19202
+    },
+    {
+      "path": "artifacts/v76/stage1/config/hgt_v76_canonical.yaml",
+      "sha256": "943fa5943d6b69f2f7b934eae991d27235f76da4d107909024546d85db309ab6",
+      "size_bytes": 1783
+    },
+    {
+      "path": "artifacts/v76/stage1/config/hgt_v76_resolved.yaml",
+      "sha256": "34e363ee866fb6ade763a60b586d2ee3d6e3072f632d51bf3007eec973460632",
+      "size_bytes": 2539
+    },
+    {
+      "path": "artifacts/v76/stage1/config/variant_plan.json",
+      "sha256": "868870d87699fab4e339ca6a0105290dacbe039f15bdba1387c1ded9494bb139",
+      "size_bytes": 1581
+    },
+    {
+      "path": "artifacts/v76/stage1/original/step5s_c_clean_masked_runtime_hgt_trainer.py",
+      "sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+      "size_bytes": 92537
+    },
+    {
+      "path": "artifacts/v76/stage1/release/INITIAL_RELEASE_AUDIT.json",
+      "sha256": "18e0f31c38308783a4734150b77f12aec96c21f6acc4fd4ea20c0f6185b55ea0",
+      "size_bytes": 1321
+    },
+    {
+      "path": "artifacts/v76/stage1/release/INITIAL_RELEASE_MANIFEST.json",
+      "sha256": "ddbe2f2d524e60fa6c810434f735214d5109f8917bf836c764369c92826316ba",
+      "size_bytes": 10392
+    },
+    {
+      "path": "artifacts/v76/stage1/release/INITIAL_SHA256SUMS.txt",
+      "sha256": "47a5d2757b76504551147f0b4e912e4006a4da1ad6b3f591fd024ff9c31b6db6",
+      "size_bytes": 1926
+    },
+    {
+      "path": "artifacts/v76/stage1/results/metrics.json",
+      "sha256": "d51810d435d7c2c7cd1173c1b12135b8dc723364a82ef6f7c61662bd82acb83c",
+      "size_bytes": 11207
+    },
+    {
+      "path": "artifacts/v76/stage1/results/resume_status.json",
+      "sha256": "a0106aefd2e1c500ad0f45f83c9ec87f58b28e47802abf5f28f928c8fc0d7b33",
+      "size_bytes": 538
+    },
+    {
+      "path": "artifacts/v76/stage1/results/train_summary.json",
+      "sha256": "e659c91148ead349b777e965bc6802f58fd591308ba0d40ad72e4d2485902bbc",
+      "size_bytes": 35498
+    },
+    {
+      "path": "artifacts/v76/stage1/results/training_log.csv",
+      "sha256": "2dae7489bc32331cda7c41683cdd13695334340c36ed49c4911da8bf9ff91052",
+      "size_bytes": 5782
+    },
+    {
+      "path": "artifacts/v76/stage2/README.md",
+      "sha256": "8560b58966e299090c4b114fd27ee40906efd17fa1ab61819124571610ea0d02",
+      "size_bytes": 1699
+    },
+    {
+      "path": "artifacts/v76/stage2/SHA256SUMS.txt",
+      "sha256": "85d5634cf28d0a838bb2bfafe7f1e5925ff836a768e57cf5fcff374b3f3f3de9",
+      "size_bytes": 1018
+    },
+    {
+      "path": "artifacts/v76/stage2/audit/cuda_numerical_equivalence.json",
+      "sha256": "bbb726493d3085938145fb12e43734a918de09a3dae0c3ca35a1fa9c53a182a7",
+      "size_bytes": 1606
+    },
+    {
+      "path": "artifacts/v76/stage2/audit/epoch18_reproduction.json",
+      "sha256": "738a18210633f2786c0e42c33c1b3575eae0df9eaa594843a63a9e3110fd3285",
+      "size_bytes": 2481
+    },
+    {
+      "path": "artifacts/v76/stage2/audit/formal_metrics_artifact_audit.json",
+      "sha256": "dac759700c595424c13a3ba7fac50d2cc5c4973fd0a55a41fc16329b15eb997f",
+      "size_bytes": 605
+    },
+    {
+      "path": "artifacts/v76/stage2/audit/full_validation_forward_equivalence.json",
+      "sha256": "6159562cf62a27999561978e1dcc1d092b0545809c2a695c45e2dd086251394f",
+      "size_bytes": 891
+    },
+    {
+      "path": "artifacts/v76/stage2/audit/historical_evaluator_audit.json",
+      "sha256": "c4e271cb5c3da499add2a1e392a8fc66fa0b6b9f692463beea2fd2bc51f8de06",
+      "size_bytes": 1551
+    },
+    {
+      "path": "artifacts/v76/stage2/audit/stage2_summary.json",
+      "sha256": "17a4c4d9c75b7af793cb8d530d9cbcd15f96cda995e4adba40626559694b21b7",
+      "size_bytes": 25426
+    },
+    {
+      "path": "artifacts/v76/stage2/audit/validation_metric_equivalence.json",
+      "sha256": "02afbddc554713fba6f976a4609198dfbbe89b539a62710dd1b81835a5fbc206",
+      "size_bytes": 16756
+    },
+    {
+      "path": "artifacts/v76/stage2/historical_predict_rows_source.txt",
+      "sha256": "b7b22433646fb5a605d35130c6e9d297c145e2dd6e16938516eb5989fd7473a1",
+      "size_bytes": 915
+    },
+    {
+      "path": "artifacts/v76/stage2/predictions/validation_prediction_equivalence.csv",
+      "sha256": "be5075748e435a0db319084b58b8ba0e91e380f8e3b515941caaa62cc516e698",
+      "size_bytes": 1102708
+    },
+    {
+      "path": "checkpoints/wrsg_hgt_v76_seed42.manifest.json",
+      "sha256": "47ce1accbdc28567940022c8e1ebae9ac2deac44b1564ccd6cd6374e4955104c",
+      "size_bytes": 4125
+    },
+    {
+      "path": "checkpoints/wrsg_hgt_v76_seed42.pt",
+      "sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+      "size_bytes": 20586307
+    },
+    {
+      "path": "configs/hgt_v76.yaml",
+      "sha256": "778fe7fed00a1d65a41f04927ff5ffe216211ff1ed7534f63120bab4844a634f",
+      "size_bytes": 1070
+    },
+    {
+      "path": "data/README.md",
+      "sha256": "1dbf19a1517c926d369830766c5c8973d33832e4cb6f85b34dd69014d6509def",
+      "size_bytes": 1169
+    },
+    {
+      "path": "data/manifests/v76_data_inventory.json",
+      "sha256": "0e67137cb56457625fe2dd9228c89fc4651b2f5e455b8d8c85f71acab346e9be",
+      "size_bytes": 1610
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "4ef92197b5315c7d596926187666224c5ffe863ccd4b8c2ecc37f0968d19c274",
+      "size_bytes": 503
+    },
+    {
+      "path": "scripts/build_release_artifacts.py",
+      "sha256": "8fdd6df8391675cdc59422a86342d9babda3087ff66881ed0bd33848fb036a81",
+      "size_bytes": 24680
+    },
+    {
+      "path": "scripts/build_release_manifest.py",
+      "sha256": "b4ec789812e6161db92dc2195a26b12c3fcec48fa72a0b58d398cdfbdae34ed9",
+      "size_bytes": 783
+    },
+    {
+      "path": "scripts/build_server_bundle.py",
+      "sha256": "b69291dede904b1773a328945659714c84fd525989757d1f84fc000bc75cff22",
+      "size_bytes": 7557
+    },
+    {
+      "path": "scripts/certify_release.py",
+      "sha256": "c9dd24bb4a51018f14042c1f714c4ae5eb7cb4aebbae4d5a77c49d07bda1b782",
+      "size_bytes": 10326
+    },
+    {
+      "path": "scripts/certify_v76_release.py",
+      "sha256": "b17a43e156c54c08878d5eb0e69bea1c0afc00c00f11faabe9f23450b6578a63",
+      "size_bytes": 13913
+    },
+    {
+      "path": "scripts/inspect_v76_model.py",
+      "sha256": "2d9c3c42ac3a63399633204bce1430fbbfbeeabc278d6bedf344b6d3ebc3230f",
+      "size_bytes": 1723
+    },
+    {
+      "path": "scripts/refresh_release_integrity.py",
+      "sha256": "99979aff8f2426d68b3bad98a48e4184655605e715e1616e66ec50506bebe1cf",
+      "size_bytes": 23022
+    },
+    {
+      "path": "scripts/train_v76.py",
+      "sha256": "2e2f2590fac28dec183b960f4599579cff6edf9fb599d23b341f30b52b21067f",
+      "size_bytes": 2690
+    },
+    {
+      "path": "scripts/validate_v76.py",
+      "sha256": "faf2dbba8cf4607d32aefaa752f9c970a023906d55389783cbff669e6487cf51",
+      "size_bytes": 15888
+    },
+    {
+      "path": "scripts/verify_release.py",
+      "sha256": "623b2737b4da3179fcbb41fc7a6921ad5c7c55dd51ab43306b699f17d94fed89",
+      "size_bytes": 14370
+    },
+    {
+      "path": "scripts/verify_v76_checkpoint.py",
+      "sha256": "03c4c8ac071989d0c5c521d73fa2e4c5de6278e657afc657af2007b9def2814d",
+      "size_bytes": 1275
+    },
+    {
+      "path": "scripts/verify_v76_data.py",
+      "sha256": "26c0dbd815fd588a6ad8ba1eb216ca8860bd0dd287a5cc8b7069399e4b9a8978",
+      "size_bytes": 6614
+    },
+    {
+      "path": "src/archiguard/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/archiguard/hgt/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/archiguard/hgt/dataset.py",
+      "sha256": "9c2d1911aabbb50574c4562fa2bb26df8177f9d612ecf40fcd0cd6477f1eb9a8",
+      "size_bytes": 4267
+    },
+    {
+      "path": "src/archiguard/hgt/evaluate.py",
+      "sha256": "1a0643b1a9b76745c55ab3d72896cf5fd9fac0f699edc5305dfb545fed9b9cf3",
+      "size_bytes": 2699
+    },
+    {
+      "path": "src/archiguard/hgt/exact_core.py",
+      "sha256": "66e1806cf91b26d085cc45c36c2e87dd2de1cc07a3b6e82c1ce769400694f537",
+      "size_bytes": 12248
+    },
+    {
+      "path": "src/archiguard/hgt/features.py",
+      "sha256": "911bf1ae5f1a991f32d4cb8d2a878f00547aa3f00cba24f5e836c8572a5bab21",
+      "size_bytes": 1096
+    },
+    {
+      "path": "src/archiguard/hgt/inference.py",
+      "sha256": "23c83d8909724c2aa11b0fc0addea0a392953094130d2f8b0bd558ff22495cb1",
+      "size_bytes": 8025
+    },
+    {
+      "path": "src/archiguard/hgt/losses.py",
+      "sha256": "89f7df2dcc19b707be53f644c39f102d2aed1fe06d4a80d2b380c360ae58b719",
+      "size_bytes": 3901
+    },
+    {
+      "path": "src/archiguard/hgt/model.py",
+      "sha256": "788e3b5b0b8097ec250db1bbac3cdd0e6c418f6e261f6ee795aa710509b57989",
+      "size_bytes": 390
+    },
+    {
+      "path": "src/archiguard/hgt/schema.py",
+      "sha256": "b1aeeef90f7c660472b6a4828080e0a3d37234931471ae1971ad6f14933298a1",
+      "size_bytes": 230
+    },
+    {
+      "path": "src/archiguard/hgt/train.py",
+      "sha256": "fe7932bbd207a2406319403ba41a03d96f2249f6f2b9d67bae4ef43322067e30",
+      "size_bytes": 1288
+    },
+    {
+      "path": "src/archiguard/hgt/training_core.py",
+      "sha256": "714156aba1ddc811e4184b9c538843e4b6764dc2ed82a3bd33f5c0daccbd4663",
+      "size_bytes": 21171
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "b7edbbb1a45c48b6e8f151676a3c61d27e70d5c956f9bb81107006239d03d1d4",
+      "size_bytes": 171
+    },
+    {
+      "path": "tests/test_checkpoint.py",
+      "sha256": "559de9243c54290cc43ec7b7abadc9e9ea0266a6dfed5e2eb46067953b288250",
+      "size_bytes": 1000
+    },
+    {
+      "path": "tests/test_data_manifest.py",
+      "sha256": "44604c8bd8cdf64e10b62ea3cb64aa91ba81dfe9de232b6ea02f444fe4815b93",
+      "size_bytes": 1841
+    },
+    {
+      "path": "tests/test_evaluation.py",
+      "sha256": "0f6a7a9cd9c9137d32bbd061e8adecd9d2b4be9744c3455f434c05c48407d777",
+      "size_bytes": 749
+    },
+    {
+      "path": "tests/test_graph_spec.py",
+      "sha256": "bbee1f21587501667e95bc379609f50f1c7dffcd1029f5fe4b41ac8d8415f477",
+      "size_bytes": 1035
+    },
+    {
+      "path": "tests/test_public_validation_artifact.py",
+      "sha256": "a47e99708baae434a11a34eb996e6b8ee79e0156d4e6859751d83cd2eac011c5",
+      "size_bytes": 2296
+    },
+    {
+      "path": "tests/test_release_artifacts.py",
+      "sha256": "18eb77426c5163d4935261b5bc85e5942324e828f4f18076559329a1ff411328",
+      "size_bytes": 4123
+    },
+    {
+      "path": "tests/test_replay_guard.py",
+      "sha256": "382d3f03e32aa38617063214ffc6e8402360b0ecfbabf07656c80c34c75b8e07",
+      "size_bytes": 557
+    },
+    {
+      "path": "tests/test_stage2_artifact.py",
+      "sha256": "bc211f3f6de688a72655902646b3b79291202ee505af7d7ac0df15d3e8f9dfe2",
+      "size_bytes": 956
+    }
+  ],
+  "formal_seed": 42,
+  "formal_variant": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
+  "generated_at": "2026-09-20T08:17:56.767673+00:00",
+  "policy": {
+    "checkpoint_reserialized": false,
+    "exact_historical_training_replay_certified": false,
+    "formal_checkpoint_byte_exact": true,
+    "random_initialization_may_be_called_exact_replay": false,
+    "stage2_validation_replay_certified": true,
+    "test_split_accessed_by_stage2": false
+  },
+  "purpose": "Certified public ArchiGuard V76 HGT implementation and frozen validation-replay artifacts.",
+  "release_name": "useArchiGuard",
+  "release_version": "0.1.0"
+}

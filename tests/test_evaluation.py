@@ -6,21 +6,24 @@ from archiguard.hgt.training_core import (
 
 
 def test_threshold_candidates():
-    xs = threshold_candidates()
-    assert len(xs) == 91
-    assert xs[0] == 0.05
-    assert xs[-1] == 0.95
-    assert xs[1] == 0.06
+    values = threshold_candidates()
+    assert len(values) == 91
+    assert values[0] == 0.05
+    assert values[-1] == 0.95
+    assert values[52] == 0.57
 
 
 def test_prediction_threshold_semantics():
-    assert predict_labels_from_probs([0.56, 0.57, 0.58], 0.57) == [0, 2, 2]
+    probs = [0.0, 0.569999, 0.57, 0.9]
+    assert predict_labels_from_probs(probs, 0.57) == [0, 0, 2, 2]
 
 
 def test_performance_selection_score():
-    m = {
-        "macro_f1": 0.853724915230332,
-        "balanced_acc": 0.8537527593818984,
+    metrics = {
+        "macro_f1": 0.8,
+        "balanced_acc": 0.6,
+        "recall_low": 0.7,
+        "recall_high": 0.9,
     }
-    score = selection_score(m, "performance")
-    assert abs(score - 0.8537332684758019) < 1e-15
+    expected = 0.70 * 0.8 + 0.30 * 0.6
+    assert abs(selection_score(metrics, "performance") - expected) < 1e-15

@@ -1,39 +1,26 @@
-# Python bytecode
 __pycache__/
-*.py[cod]
-*$py.class
+*.pyc
+*.pyo
+*.pyd
 
-# Python packaging
-*.egg-info/
-build/
-dist/
-.eggs/
-
-# Pytest
+.ipynb_checkpoints/
 .pytest_cache/
 
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# IDE / OS
-.vscode/
-.idea/
 .DS_Store
 Thumbs.db
 
-# Temporary files
 *.tmp
 *.log.tmp
 
-# Local runtime outputs
-/results/
-/runs/
+.venv/
+venv/
 
-# Local large data should never be committed
-/data/raw/
-/data/cache/
+build/
+dist/
+*.egg-info/
+
+runs/
+server_runs/
+
+archiguard_*_patch.zip
+archiguard_*_server_bundle.zip

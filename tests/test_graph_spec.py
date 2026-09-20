@@ -35,3 +35,4 @@ def test_frozen_graph_spec():
     assert len(spec.edge_types) == 114
     assert spec.num_edge_types == 114
     assert spec.node_dims == EXPECTED_NODE_DIMS
+    assert set(spec.node_types) == set(EXPECTED_NODE_DIMS)

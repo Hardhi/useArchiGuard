@@ -1,8 +1,7 @@
-"""
-Verified V76 public training primitives.
+"""Verified V76 public training primitives.
 
-This is not yet the final full historical replay command because the original
-V50 warm-start artifact is currently unavailable.
+Exact historical replay is intentionally not exposed here because the original
+V50 warm-start checkpoint is currently unavailable.
 """
 
 from __future__ import annotations
@@ -11,14 +10,11 @@ import torch
 
 from .losses import compute_v76_loss
 
-
 LEARNING_RATE = 0.0007
 WEIGHT_DECAY = 0.0001
 
 
-def build_v76_optimizer(
-    model,
-):
+def build_v76_optimizer(model):
     return torch.optim.AdamW(
         model.parameters(),
         lr=LEARNING_RATE,
@@ -26,9 +22,7 @@ def build_v76_optimizer(
     )
 
 
-def build_v76_scheduler(
-    optimizer,
-):
+def build_v76_scheduler(optimizer):
     return torch.optim.lr_scheduler.ReduceLROnPlateau(
         optimizer,
         mode="max",
@@ -41,32 +35,27 @@ def one_training_step(
     model,
     optimizer,
     prepared_batch,
-    y_binary,
-    y_robustness,
+    binary_weights,
+    robustness_weights,
 ):
     model.train()
+    optimizer.zero_grad(set_to_none=True)
 
-    optimizer.zero_grad(
-        set_to_none=True
-    )
-
-    outputs = model(
-        prepared_batch
-    )
-
-    losses = compute_v76_loss(
+    outputs = model(prepared_batch)
+    loss, loss_parts = compute_v76_loss(
         outputs,
-        y_binary,
-        y_robustness,
+        prepared_batch,
+        binary_weights,
+        robustness_weights,
     )
 
-    losses["loss"].backward()
-
+    loss.backward()
     optimizer.step()
 
     return {
         "outputs": outputs,
-        "losses": losses,
+        "loss": loss,
+        "loss_parts": loss_parts,
     }
 
 
