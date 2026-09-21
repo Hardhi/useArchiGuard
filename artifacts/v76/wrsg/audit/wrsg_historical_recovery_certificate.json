@@ -1,0 +1,100 @@
+{
+  "certificate_version": "archiguard_wrsg_historical_recovery_v1",
+  "generated_at_utc": "2026-09-20T15:41:39.375961+00:00",
+  "historical_pipeline": [
+    "APPS/CodeContests/FixEval/CodeHacks",
+    "Step2B unified supervised manifest",
+    "Step2C FixEval/CodeHacks patch",
+    "Step5A Pair-Contrast Eval-WRSG",
+    "Step5A-FIX group-disjoint resplit",
+    "runtime augmentation",
+    "fine-grained augmentation",
+    "V62 weighting-only preparation",
+    "V75 runtime-profile augmentation",
+    "V76 frozen HGT"
+  ],
+  "recovered_sources": {
+    "step2b_manifest_builder": {
+      "path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_recovery/step2b_build_balanced_eval_wrsg_manifest_recovered.py",
+      "exists": true,
+      "sha256": "182370d28f03e9801e607a1fad6f4ce1d056ec24d0c7d761918e14923ccd4eea",
+      "expected_sha256": "182370d28f03e9801e607a1fad6f4ce1d056ec24d0c7d761918e14923ccd4eea",
+      "hash_match": true,
+      "size_bytes": 51330
+    },
+    "step2c_manifest_patch": {
+      "path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_recovery/step2c_patch_fixeval_codehacks_manifest_recovered.py",
+      "exists": true,
+      "sha256": "746f3929bc5e6868b91aebb613b48e7b29c52154902926de9161fab81b9d4c46",
+      "expected_sha256": "746f3929bc5e6868b91aebb613b48e7b29c52154902926de9161fab81b9d4c46",
+      "hash_match": true,
+      "size_bytes": 36151
+    },
+    "step5a_pair_contrast_wrsg": {
+      "path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_recovery/step5a_build_pair_contrast_eval_wrsg_recovered.py",
+      "exists": true,
+      "sha256": "47de0d0ae5c4e12e060d66e0082a90c386db8cf921d2588fa55ccc0208f6369c",
+      "expected_sha256": "47de0d0ae5c4e12e060d66e0082a90c386db8cf921d2588fa55ccc0208f6369c",
+      "hash_match": true,
+      "size_bytes": 57888
+    },
+    "step5a_group_split": {
+      "path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_recovery/step5a_fix_group_split_resave_recovered.py",
+      "exists": true,
+      "sha256": "6c2024455531ff05b74297eb77ff18b86bea6fa906b0817bf625520623e01b29",
+      "expected_sha256": "6c2024455531ff05b74297eb77ff18b86bea6fa906b0817bf625520623e01b29",
+      "hash_match": true,
+      "size_bytes": 13831
+    }
+  },
+  "fixeval_source_contract": {
+    "source_files": [
+      {
+        "language": "python",
+        "historical_path": "/home/user50101/jh/results/data/eval_wrsg_sources/fixeval/python/data/python/processed/train.jsonl",
+        "sha256": "2736ae77b800033211a9719f321f5d6b4251c9fb44e367d4dacf85f1702ae696",
+        "historical_size_bytes": 1433575001,
+        "currently_retained": false
+      },
+      {
+        "language": "java",
+        "historical_path": "/home/user50101/jh/results/data/eval_wrsg_sources/fixeval/java/data/java/processed_with_verdict/train.jsonl",
+        "sha256": "5b07aacd3acde45aaebd42aeb0a263564386e28fc8781805c09cddb0aa75176b",
+        "historical_size_bytes": 710918277,
+        "currently_retained": false
+      },
+      {
+        "language": "java",
+        "historical_path": "/home/user50101/jh/results/data/eval_wrsg_sources/fixeval/java/data/java/processed/train.jsonl",
+        "sha256": "f99394a94cf0d02b84f2c5ee3b2814b519fdfd9c7ffb5c621774085f1f7bf8f5",
+        "historical_size_bytes": 711228158,
+        "currently_retained": false
+      }
+    ],
+    "v102_cache": {
+      "accepted_code_n": 271658,
+      "accepted_problem_n": 2479,
+      "total_records_seen": 856226,
+      "pair_match_record_n": 383,
+      "cache_sha256": "15c7efe1254451aed0f48e69038885bc5be46e72494092bcd2d6ca9a8907b264",
+      "contract_sha256": "eac76fb94f091181c9dd2ff4d24cacb44054b910fe649548697d6523b32b54c9",
+      "target_hash_set_sha256": "17bb1a527043c3a18bf9245bed7b5e81d12194ad3bfe6247ff512f87584acb23"
+    },
+    "v97c_hydration": {
+      "wanted_pair_n": 1025,
+      "hydrated_entry_n": 1025,
+      "hydrate_failure_n": 0
+    }
+  },
+  "certification": {
+    "historical_builder_source_recovered": true,
+    "historical_builder_source_hash_fixed": true,
+    "historical_fixeval_source_identity_recovered": true,
+    "historical_fixeval_original_bytes_retained": false,
+    "historical_v2_manifest_retained": false,
+    "historical_v3_manifest_retained": false,
+    "byte_exact_raw_to_v7_replay_certified": false,
+    "public_reconstruction_policy": "historically_grounded_deterministic_reconstruction"
+  },
+  "important_scope_note": "Recovered historical source establishes construction provenance. Because the original FixEval direct Step2 inputs and historical V2/V3 manifests are not retained, raw-to-V7 byte-exact replay is not claimed."
+}

@@ -1,7 +1,7 @@
 {
   "exact_v76_checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
   "exact_v76_trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
-  "file_count": 87,
+  "file_count": 96,
   "files": [
     {
       "path": ".gitattributes",
@@ -194,11 +194,6 @@
       "size_bytes": 1699
     },
     {
-      "path": "artifacts/v76/stage2/SHA256SUMS.txt",
-      "sha256": "85d5634cf28d0a838bb2bfafe7f1e5925ff836a768e57cf5fcff374b3f3f3de9",
-      "size_bytes": 1018
-    },
-    {
       "path": "artifacts/v76/stage2/audit/cuda_numerical_equivalence.json",
       "sha256": "bbb726493d3085938145fb12e43734a918de09a3dae0c3ca35a1fa9c53a182a7",
       "size_bytes": 1606
@@ -242,6 +237,41 @@
       "path": "artifacts/v76/stage2/predictions/validation_prediction_equivalence.csv",
       "sha256": "be5075748e435a0db319084b58b8ba0e91e380f8e3b515941caaa62cc516e698",
       "size_bytes": 1102708
+    },
+    {
+      "path": "artifacts/v76/wrsg/README.md",
+      "sha256": "b32db77976cf44784f6d892b3a7d0d9b8d0e7f46fc656e8fee5b906f098433d2",
+      "size_bytes": 1713
+    },
+    {
+      "path": "artifacts/v76/wrsg/audit/historical_reference_inventory.json",
+      "sha256": "8cf73aeb427ac0e4a68fad2fde1d8d7f0926a70fb148278cfcf28a5339a840f5",
+      "size_bytes": 4709
+    },
+    {
+      "path": "artifacts/v76/wrsg/audit/preprocessing_equivalence_report.json",
+      "sha256": "be7b17bfbdb1d1712f82ca24aeabf6136c386bf666cc280d4ac0bad22dd54e6b",
+      "size_bytes": 2284
+    },
+    {
+      "path": "artifacts/v76/wrsg/audit/v75_raw_corpus_contract.json",
+      "sha256": "0997f8ac4b32881ea499c23e43a2e2161cde02cab470d9f7a63e2fdbce654ab2",
+      "size_bytes": 38869
+    },
+    {
+      "path": "artifacts/v76/wrsg/audit/v76_historical_graph_spec.json",
+      "sha256": "3935376d5e70fdacb83f126537c347cb5b87e9014245800f57119ce90eee849c",
+      "size_bytes": 19202
+    },
+    {
+      "path": "artifacts/v76/wrsg/audit/wrsg_historical_recovery_certificate.json",
+      "sha256": "997a745cee0865950efdd56761f03b427b78e229668c5e41b1a8a67a9fbfaeff",
+      "size_bytes": 4577
+    },
+    {
+      "path": "artifacts/v76/wrsg/reference/v76_preprocessing_reference.txt",
+      "sha256": "564ceb9de587a9a2b49b1122670c5cb3d4c5ebbd40116b8e33d90f914d3ea85b",
+      "size_bytes": 15576
     },
     {
       "path": "checkpoints/wrsg_hgt_v76_seed42.manifest.json",
@@ -394,6 +424,21 @@
       "size_bytes": 21171
     },
     {
+      "path": "src/archiguard/wrsg/__init__.py",
+      "sha256": "910deddc4ae91e3835ec06cca5e92d68dedae69f2172058ffe78981a2e1a8e6f",
+      "size_bytes": 173
+    },
+    {
+      "path": "src/archiguard/wrsg/preprocessing.py",
+      "sha256": "c33c15bc607e5b05b7bcb8016bab9c322424b05198072c9e3f08b3092c557b0d",
+      "size_bytes": 22476
+    },
+    {
+      "path": "src/archiguard/wrsg/schema.py",
+      "sha256": "0f20beb529add20665b892f4719bdc47cd64dc9a2ac0997b80023751a416a12d",
+      "size_bytes": 18707
+    },
+    {
       "path": "tests/conftest.py",
       "sha256": "b7edbbb1a45c48b6e8f151676a3c61d27e70d5c956f9bb81107006239d03d1d4",
       "size_bytes": 171
@@ -441,7 +486,7 @@
   ],
   "formal_seed": 42,
   "formal_variant": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
-  "generated_at": "2026-09-20T08:17:56.767673+00:00",
+  "generated_at": "2026-09-21T05:58:07.464336+00:00",
   "policy": {
     "checkpoint_reserialized": false,
     "exact_historical_training_replay_certified": false,
