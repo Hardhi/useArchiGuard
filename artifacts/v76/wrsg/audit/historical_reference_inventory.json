@@ -1,0 +1,75 @@
+{
+  "version": "archiguard_wrsg_public_reference_inventory_v1",
+  "references": {
+    "step2b_manifest_builder": {
+      "original_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_recovery/step2b_build_balanced_eval_wrsg_manifest_recovered.py",
+      "exists": true,
+      "frozen_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_public_v1/historical_reference/step2b_build_balanced_eval_wrsg_manifest_recovered.py",
+      "sha256": "182370d28f03e9801e607a1fad6f4ce1d056ec24d0c7d761918e14923ccd4eea",
+      "size_bytes": 51330
+    },
+    "step2c_manifest_patch": {
+      "original_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_recovery/step2c_patch_fixeval_codehacks_manifest_recovered.py",
+      "exists": true,
+      "frozen_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_public_v1/historical_reference/step2c_patch_fixeval_codehacks_manifest_recovered.py",
+      "sha256": "746f3929bc5e6868b91aebb613b48e7b29c52154902926de9161fab81b9d4c46",
+      "size_bytes": 36151
+    },
+    "step5a_pair_contrast_builder": {
+      "original_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_recovery/step5a_build_pair_contrast_eval_wrsg_recovered.py",
+      "exists": true,
+      "frozen_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_public_v1/historical_reference/step5a_build_pair_contrast_eval_wrsg_recovered.py",
+      "sha256": "47de0d0ae5c4e12e060d66e0082a90c386db8cf921d2588fa55ccc0208f6369c",
+      "size_bytes": 57888
+    },
+    "step5a_group_split": {
+      "original_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_recovery/step5a_fix_group_split_resave_recovered.py",
+      "exists": true,
+      "frozen_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_public_v1/historical_reference/step5a_fix_group_split_resave_recovered.py",
+      "sha256": "6c2024455531ff05b74297eb77ff18b86bea6fa906b0817bf625520623e01b29",
+      "size_bytes": 13831
+    },
+    "recovery_certificate": {
+      "original_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_recovery/wrsg_historical_recovery_certificate.json",
+      "exists": true,
+      "frozen_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_public_v1/historical_reference/wrsg_historical_recovery_certificate.json",
+      "sha256": "997a745cee0865950efdd56761f03b427b78e229668c5e41b1a8a67a9fbfaeff",
+      "size_bytes": 4577
+    },
+    "runtime_augmentation": {
+      "original_path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/step5c_v4d_safe_multilang_runtime_expansion.py",
+      "exists": true,
+      "frozen_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_public_v1/historical_reference/step5c_v4d_safe_multilang_runtime_expansion.py",
+      "sha256": "cb227fc77e34ea178e7b10199b5c3e61e8aee7fca75d0b02d145c8cf8ada1f37",
+      "size_bytes": 59581
+    },
+    "finegrained_augmentation": {
+      "original_path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/step5h_finegrained_full_optimization.py",
+      "exists": true,
+      "frozen_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_public_v1/historical_reference/step5h_finegrained_full_optimization.py",
+      "sha256": "89ea2b0f1e981ab89359c1c5cef9d0a2dfa4b13c37b46d9da3bc4552a413fd05",
+      "size_bytes": 47696
+    },
+    "v75_trainer": {
+      "original_path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/step5s_b_patched_full_only_hgt_trainer.py",
+      "exists": true,
+      "frozen_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_public_v1/historical_reference/step5s_b_patched_full_only_hgt_trainer.py",
+      "sha256": "bf127b3e06351ad17d74e43a755b04c71b23cfebd75e6be9f55e828478f8cf00",
+      "size_bytes": 84583
+    },
+    "v76_trainer": {
+      "original_path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5s_c_clean_masked_runtime_hgt_trainer.py",
+      "exists": true,
+      "frozen_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_public_v1/historical_reference/step5s_c_clean_masked_runtime_hgt_trainer.py",
+      "sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+      "size_bytes": 92537
+    },
+    "v95i_clean_builder": {
+      "original_path": "/home/user50101/jh/results/build/v95i_d_clean_label_free_graph_builder_certification.py",
+      "exists": true,
+      "frozen_path": "/home/user50101/jh/results/build/ArchiGuard_WRSG_public_v1/historical_reference/v95i_d_clean_label_free_graph_builder_certification.py",
+      "sha256": "8afa90b3e9b068cf5916bc12d61914d84d3b348e86b7cf4d3c331c3bb41cae80",
+      "size_bytes": 123784
+    }
+  }
+}

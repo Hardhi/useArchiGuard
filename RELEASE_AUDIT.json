@@ -1,32 +1,41 @@
 {
   "checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
   "checks": {
-    "checkpoint_exists": true,
     "checkpoint_not_lfs_pointer": true,
     "checkpoint_sha256_exact": true,
-    "manifest_generated": true,
+    "graph_spec_present": true,
+    "manifest_present": true,
+    "manifest_self_verification": true,
+    "metrics_present": true,
+    "model_manifest_present": true,
+    "pyproject_present": true,
+    "readme_present": true,
+    "release_checkpoint_exists": true,
     "release_root_exists": true,
-    "sha256sums_generated": true,
-    "stage1_present": true,
+    "sha256sums_present": true,
+    "stage1_certified": true,
     "stage2_all_passed": true,
-    "stage2_present": true,
-    "stage2_status_pass": true,
+    "stage2_certified": true,
     "trainer_exists": true,
-    "trainer_sha256_exact": true
+    "trainer_sha256_exact": true,
+    "training_log_present": true,
+    "variant_plan_present": true
   },
-  "file_count": 87,
-  "formal_seed": 42,
   "formal_variant": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
-  "generated_at": "2026-09-20T08:17:56.767673+00:00",
-  "release_name": "useArchiGuard",
+  "generated_at": "2026-09-21T05:58:07.603561+00:00",
+  "root_manifest": {
+    "file_count": 96,
+    "verification_failures": 0
+  },
+  "stage1": {
+    "status": "PASS",
+    "summary_path": "artifacts/v76/stage1/audit/stage1_summary.json"
+  },
   "stage2": {
     "all_passed": true,
     "status": "PASS",
     "summary_path": "artifacts/v76/stage2/audit/stage2_summary.json"
   },
-  "stage2_threshold": 0.57,
-  "stage2_val_score": 0.8537332684758019,
-  "stage2_validation_count": 1812,
   "status": "PASS",
   "trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
   "v76_checkpoint": {

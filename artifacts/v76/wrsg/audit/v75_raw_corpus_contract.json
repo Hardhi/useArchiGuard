@@ -1,0 +1,2032 @@
+{
+  "version": "archiguard_v75_raw_corpus_contract_v1",
+  "total_graph_n": 19290,
+  "expected_node_dims": {
+    "spec": 32,
+    "candidate_code": 64,
+    "reference_code": 64,
+    "diff_hunk": 48,
+    "semantic_delta": 48,
+    "test": 24,
+    "evidence": 24,
+    "dimension": 16,
+    "runtime_patch": 25,
+    "step5s_runtime_profile": 48,
+    "fg_candidate_stmt": 48,
+    "fg_reference_stmt": 48,
+    "fg_candidate_token": 32,
+    "fg_reference_token": 32,
+    "fg_candidate_var": 24,
+    "fg_reference_var": 24,
+    "fg_diff_token": 32,
+    "fg_control": 24
+  },
+  "observed_node_types": [
+    "candidate_code",
+    "diff_hunk",
+    "dimension",
+    "evidence",
+    "fg_candidate_stmt",
+    "fg_candidate_token",
+    "fg_candidate_var",
+    "fg_control",
+    "fg_diff_token",
+    "fg_reference_stmt",
+    "fg_reference_token",
+    "fg_reference_var",
+    "reference_code",
+    "runtime_patch",
+    "semantic_delta",
+    "spec",
+    "step5s_runtime_profile",
+    "test"
+  ],
+  "node_presence": {
+    "candidate_code": 19290,
+    "diff_hunk": 19290,
+    "dimension": 19290,
+    "evidence": 19290,
+    "fg_candidate_stmt": 19290,
+    "fg_candidate_token": 19290,
+    "fg_candidate_var": 19290,
+    "fg_control": 19290,
+    "fg_diff_token": 19290,
+    "fg_reference_stmt": 19290,
+    "fg_reference_token": 19290,
+    "fg_reference_var": 19290,
+    "reference_code": 19290,
+    "runtime_patch": 19290,
+    "semantic_delta": 19290,
+    "spec": 19290,
+    "step5s_runtime_profile": 19290,
+    "test": 19290
+  },
+  "node_feature_dims": {
+    "candidate_code": [
+      64
+    ],
+    "diff_hunk": [
+      48
+    ],
+    "dimension": [
+      16
+    ],
+    "evidence": [
+      24
+    ],
+    "fg_candidate_stmt": [
+      48
+    ],
+    "fg_candidate_token": [
+      32
+    ],
+    "fg_candidate_var": [
+      24
+    ],
+    "fg_control": [
+      24
+    ],
+    "fg_diff_token": [
+      32
+    ],
+    "fg_reference_stmt": [
+      48
+    ],
+    "fg_reference_token": [
+      32
+    ],
+    "fg_reference_var": [
+      24
+    ],
+    "reference_code": [
+      64
+    ],
+    "runtime_patch": [
+      20,
+      25
+    ],
+    "semantic_delta": [
+      48
+    ],
+    "spec": [
+      32
+    ],
+    "step5s_runtime_profile": [
+      48
+    ],
+    "test": [
+      24
+    ]
+  },
+  "node_dtypes": {
+    "candidate_code": [
+      "torch.float32"
+    ],
+    "diff_hunk": [
+      "torch.float32"
+    ],
+    "dimension": [
+      "torch.float32"
+    ],
+    "evidence": [
+      "torch.float32"
+    ],
+    "fg_candidate_stmt": [
+      "torch.float32"
+    ],
+    "fg_candidate_token": [
+      "torch.float32"
+    ],
+    "fg_candidate_var": [
+      "torch.float32"
+    ],
+    "fg_control": [
+      "torch.float32"
+    ],
+    "fg_diff_token": [
+      "torch.float32"
+    ],
+    "fg_reference_stmt": [
+      "torch.float32"
+    ],
+    "fg_reference_token": [
+      "torch.float32"
+    ],
+    "fg_reference_var": [
+      "torch.float32"
+    ],
+    "reference_code": [
+      "torch.float32"
+    ],
+    "runtime_patch": [
+      "torch.float32"
+    ],
+    "semantic_delta": [
+      "torch.float32"
+    ],
+    "spec": [
+      "torch.float32"
+    ],
+    "step5s_runtime_profile": [
+      "torch.float32"
+    ],
+    "test": [
+      "torch.float32"
+    ]
+  },
+  "forward_edge_union_n": 57,
+  "forward_edge_union": [
+    [
+      "candidate_code",
+      "candidate_code_to_profile",
+      "step5s_runtime_profile"
+    ],
+    [
+      "candidate_code",
+      "contrasts_with",
+      "reference_code"
+    ],
+    [
+      "candidate_code",
+      "fg_has_control",
+      "fg_control"
+    ],
+    [
+      "candidate_code",
+      "fg_has_stmt",
+      "fg_candidate_stmt"
+    ],
+    [
+      "candidate_code",
+      "has_diff",
+      "diff_hunk"
+    ],
+    [
+      "candidate_code",
+      "has_evidence",
+      "evidence"
+    ],
+    [
+      "candidate_code",
+      "has_runtime",
+      "runtime_patch"
+    ],
+    [
+      "candidate_code",
+      "implements",
+      "spec"
+    ],
+    [
+      "candidate_code",
+      "tested_by",
+      "test"
+    ],
+    [
+      "diff_hunk",
+      "diff_hunk_to_profile",
+      "step5s_runtime_profile"
+    ],
+    [
+      "diff_hunk",
+      "has_evidence",
+      "evidence"
+    ],
+    [
+      "diff_hunk",
+      "induces",
+      "semantic_delta"
+    ],
+    [
+      "dimension",
+      "constrains",
+      "candidate_code"
+    ],
+    [
+      "dimension",
+      "dimension_to_profile",
+      "step5s_runtime_profile"
+    ],
+    [
+      "evidence",
+      "evidence_for",
+      "dimension"
+    ],
+    [
+      "fg_candidate_stmt",
+      "fg_next_stmt",
+      "fg_candidate_stmt"
+    ],
+    [
+      "fg_candidate_stmt",
+      "fg_uses_token",
+      "fg_candidate_token"
+    ],
+    [
+      "fg_candidate_stmt",
+      "fg_uses_var",
+      "fg_candidate_var"
+    ],
+    [
+      "fg_candidate_token",
+      "fg_matches_diff",
+      "fg_diff_token"
+    ],
+    [
+      "fg_control",
+      "fg_control_to_profile",
+      "step5s_runtime_profile"
+    ],
+    [
+      "fg_control",
+      "fg_controls_candidate_stmt",
+      "fg_candidate_stmt"
+    ],
+    [
+      "fg_control",
+      "fg_controls_reference_stmt",
+      "fg_reference_stmt"
+    ],
+    [
+      "fg_diff_token",
+      "fg_refines_delta",
+      "semantic_delta"
+    ],
+    [
+      "fg_reference_stmt",
+      "fg_next_stmt",
+      "fg_reference_stmt"
+    ],
+    [
+      "fg_reference_stmt",
+      "fg_uses_token",
+      "fg_reference_token"
+    ],
+    [
+      "fg_reference_stmt",
+      "fg_uses_var",
+      "fg_reference_var"
+    ],
+    [
+      "fg_reference_token",
+      "fg_matches_diff",
+      "fg_diff_token"
+    ],
+    [
+      "reference_code",
+      "contrasts_with",
+      "candidate_code"
+    ],
+    [
+      "reference_code",
+      "fg_has_control",
+      "fg_control"
+    ],
+    [
+      "reference_code",
+      "fg_has_stmt",
+      "fg_reference_stmt"
+    ],
+    [
+      "reference_code",
+      "has_diff",
+      "diff_hunk"
+    ],
+    [
+      "reference_code",
+      "has_evidence",
+      "evidence"
+    ],
+    [
+      "reference_code",
+      "reference_code_to_profile",
+      "step5s_runtime_profile"
+    ],
+    [
+      "reference_code",
+      "reference_for",
+      "spec"
+    ],
+    [
+      "runtime_patch",
+      "fg_contextualizes_stmt",
+      "fg_candidate_stmt"
+    ],
+    [
+      "runtime_patch",
+      "observes",
+      "candidate_code"
+    ],
+    [
+      "runtime_patch",
+      "runs_on",
+      "test"
+    ],
+    [
+      "runtime_patch",
+      "runtime_patch_to_profile",
+      "step5s_runtime_profile"
+    ],
+    [
+      "semantic_delta",
+      "evidence_for",
+      "dimension"
+    ],
+    [
+      "semantic_delta",
+      "semantic_delta_to_profile",
+      "step5s_runtime_profile"
+    ],
+    [
+      "semantic_delta",
+      "summarizes",
+      "diff_hunk"
+    ],
+    [
+      "spec",
+      "has_test",
+      "test"
+    ],
+    [
+      "spec",
+      "specifies",
+      "candidate_code"
+    ],
+    [
+      "spec",
+      "specifies_reference",
+      "reference_code"
+    ],
+    [
+      "step5s_runtime_profile",
+      "profile_self",
+      "step5s_runtime_profile"
+    ],
+    [
+      "step5s_runtime_profile",
+      "profile_to_candidate_code",
+      "candidate_code"
+    ],
+    [
+      "step5s_runtime_profile",
+      "profile_to_diff_hunk",
+      "diff_hunk"
+    ],
+    [
+      "step5s_runtime_profile",
+      "profile_to_dimension",
+      "dimension"
+    ],
+    [
+      "step5s_runtime_profile",
+      "profile_to_fg_control",
+      "fg_control"
+    ],
+    [
+      "step5s_runtime_profile",
+      "profile_to_reference_code",
+      "reference_code"
+    ],
+    [
+      "step5s_runtime_profile",
+      "profile_to_runtime_patch",
+      "runtime_patch"
+    ],
+    [
+      "step5s_runtime_profile",
+      "profile_to_semantic_delta",
+      "semantic_delta"
+    ],
+    [
+      "step5s_runtime_profile",
+      "profile_to_test",
+      "test"
+    ],
+    [
+      "test",
+      "has_runtime_result",
+      "runtime_patch"
+    ],
+    [
+      "test",
+      "test_to_profile",
+      "step5s_runtime_profile"
+    ],
+    [
+      "test",
+      "tests_candidate",
+      "candidate_code"
+    ],
+    [
+      "test",
+      "tests_reference",
+      "reference_code"
+    ]
+  ],
+  "edge_presence": [
+    {
+      "edge_type": [
+        "candidate_code",
+        "candidate_code_to_profile",
+        "step5s_runtime_profile"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "candidate_code",
+        "contrasts_with",
+        "reference_code"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "candidate_code",
+        "fg_has_control",
+        "fg_control"
+      ],
+      "graph_n": 9207
+    },
+    {
+      "edge_type": [
+        "candidate_code",
+        "fg_has_stmt",
+        "fg_candidate_stmt"
+      ],
+      "graph_n": 9207
+    },
+    {
+      "edge_type": [
+        "candidate_code",
+        "has_diff",
+        "diff_hunk"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "candidate_code",
+        "has_evidence",
+        "evidence"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "candidate_code",
+        "has_runtime",
+        "runtime_patch"
+      ],
+      "graph_n": 5918
+    },
+    {
+      "edge_type": [
+        "candidate_code",
+        "implements",
+        "spec"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "candidate_code",
+        "tested_by",
+        "test"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "diff_hunk",
+        "diff_hunk_to_profile",
+        "step5s_runtime_profile"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "diff_hunk",
+        "has_evidence",
+        "evidence"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "diff_hunk",
+        "induces",
+        "semantic_delta"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "dimension",
+        "constrains",
+        "candidate_code"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "dimension",
+        "dimension_to_profile",
+        "step5s_runtime_profile"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "evidence",
+        "evidence_for",
+        "dimension"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "fg_candidate_stmt",
+        "fg_next_stmt",
+        "fg_candidate_stmt"
+      ],
+      "graph_n": 9197
+    },
+    {
+      "edge_type": [
+        "fg_candidate_stmt",
+        "fg_uses_token",
+        "fg_candidate_token"
+      ],
+      "graph_n": 9207
+    },
+    {
+      "edge_type": [
+        "fg_candidate_stmt",
+        "fg_uses_var",
+        "fg_candidate_var"
+      ],
+      "graph_n": 9205
+    },
+    {
+      "edge_type": [
+        "fg_candidate_token",
+        "fg_matches_diff",
+        "fg_diff_token"
+      ],
+      "graph_n": 9151
+    },
+    {
+      "edge_type": [
+        "fg_control",
+        "fg_control_to_profile",
+        "step5s_runtime_profile"
+      ],
+      "graph_n": 9207
+    },
+    {
+      "edge_type": [
+        "fg_control",
+        "fg_controls_candidate_stmt",
+        "fg_candidate_stmt"
+      ],
+      "graph_n": 9207
+    },
+    {
+      "edge_type": [
+        "fg_control",
+        "fg_controls_reference_stmt",
+        "fg_reference_stmt"
+      ],
+      "graph_n": 9205
+    },
+    {
+      "edge_type": [
+        "fg_diff_token",
+        "fg_refines_delta",
+        "semantic_delta"
+      ],
+      "graph_n": 9151
+    },
+    {
+      "edge_type": [
+        "fg_reference_stmt",
+        "fg_next_stmt",
+        "fg_reference_stmt"
+      ],
+      "graph_n": 9190
+    },
+    {
+      "edge_type": [
+        "fg_reference_stmt",
+        "fg_uses_token",
+        "fg_reference_token"
+      ],
+      "graph_n": 9207
+    },
+    {
+      "edge_type": [
+        "fg_reference_stmt",
+        "fg_uses_var",
+        "fg_reference_var"
+      ],
+      "graph_n": 9206
+    },
+    {
+      "edge_type": [
+        "fg_reference_token",
+        "fg_matches_diff",
+        "fg_diff_token"
+      ],
+      "graph_n": 9151
+    },
+    {
+      "edge_type": [
+        "reference_code",
+        "contrasts_with",
+        "candidate_code"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "reference_code",
+        "fg_has_control",
+        "fg_control"
+      ],
+      "graph_n": 9207
+    },
+    {
+      "edge_type": [
+        "reference_code",
+        "fg_has_stmt",
+        "fg_reference_stmt"
+      ],
+      "graph_n": 9207
+    },
+    {
+      "edge_type": [
+        "reference_code",
+        "has_diff",
+        "diff_hunk"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "reference_code",
+        "has_evidence",
+        "evidence"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "reference_code",
+        "reference_code_to_profile",
+        "step5s_runtime_profile"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "reference_code",
+        "reference_for",
+        "spec"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "runtime_patch",
+        "fg_contextualizes_stmt",
+        "fg_candidate_stmt"
+      ],
+      "graph_n": 5796
+    },
+    {
+      "edge_type": [
+        "runtime_patch",
+        "observes",
+        "candidate_code"
+      ],
+      "graph_n": 5918
+    },
+    {
+      "edge_type": [
+        "runtime_patch",
+        "runs_on",
+        "test"
+      ],
+      "graph_n": 5918
+    },
+    {
+      "edge_type": [
+        "runtime_patch",
+        "runtime_patch_to_profile",
+        "step5s_runtime_profile"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "semantic_delta",
+        "evidence_for",
+        "dimension"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "semantic_delta",
+        "semantic_delta_to_profile",
+        "step5s_runtime_profile"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "semantic_delta",
+        "summarizes",
+        "diff_hunk"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "spec",
+        "has_test",
+        "test"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "spec",
+        "specifies",
+        "candidate_code"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "spec",
+        "specifies_reference",
+        "reference_code"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "step5s_runtime_profile",
+        "profile_self",
+        "step5s_runtime_profile"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "step5s_runtime_profile",
+        "profile_to_candidate_code",
+        "candidate_code"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "step5s_runtime_profile",
+        "profile_to_diff_hunk",
+        "diff_hunk"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "step5s_runtime_profile",
+        "profile_to_dimension",
+        "dimension"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "step5s_runtime_profile",
+        "profile_to_fg_control",
+        "fg_control"
+      ],
+      "graph_n": 9207
+    },
+    {
+      "edge_type": [
+        "step5s_runtime_profile",
+        "profile_to_reference_code",
+        "reference_code"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "step5s_runtime_profile",
+        "profile_to_runtime_patch",
+        "runtime_patch"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "step5s_runtime_profile",
+        "profile_to_semantic_delta",
+        "semantic_delta"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "step5s_runtime_profile",
+        "profile_to_test",
+        "test"
+      ],
+      "graph_n": 9222
+    },
+    {
+      "edge_type": [
+        "test",
+        "has_runtime_result",
+        "runtime_patch"
+      ],
+      "graph_n": 5918
+    },
+    {
+      "edge_type": [
+        "test",
+        "test_to_profile",
+        "step5s_runtime_profile"
+      ],
+      "graph_n": 9222
+    },
+    {
+      "edge_type": [
+        "test",
+        "tests_candidate",
+        "candidate_code"
+      ],
+      "graph_n": 19290
+    },
+    {
+      "edge_type": [
+        "test",
+        "tests_reference",
+        "reference_code"
+      ],
+      "graph_n": 19290
+    }
+  ],
+  "numeric_features": {
+    "present_graph_n": 0,
+    "shapes": {},
+    "dtypes": {}
+  },
+  "node_missing_examples": [],
+  "dimension_mismatch_examples": [
+    {
+      "split": "train",
+      "graph_index": 2714,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2715,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2716,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2717,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2718,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2719,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2720,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2721,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2722,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2723,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2724,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2725,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2726,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2727,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2728,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2729,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2730,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2731,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2732,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    },
+    {
+      "split": "train",
+      "graph_index": 2733,
+      "node_type": "runtime_patch",
+      "actual_dim": 20,
+      "expected_dim": 25,
+      "shape": [
+        1,
+        20
+      ]
+    }
+  ],
+  "splits": {
+    "train": {
+      "graph_n": 15688,
+      "forward_edge_union_n": 57,
+      "forward_edge_intersection_n": 33,
+      "forward_edge_union": [
+        [
+          "candidate_code",
+          "candidate_code_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "candidate_code",
+          "contrasts_with",
+          "reference_code"
+        ],
+        [
+          "candidate_code",
+          "fg_has_control",
+          "fg_control"
+        ],
+        [
+          "candidate_code",
+          "fg_has_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "candidate_code",
+          "has_diff",
+          "diff_hunk"
+        ],
+        [
+          "candidate_code",
+          "has_evidence",
+          "evidence"
+        ],
+        [
+          "candidate_code",
+          "has_runtime",
+          "runtime_patch"
+        ],
+        [
+          "candidate_code",
+          "implements",
+          "spec"
+        ],
+        [
+          "candidate_code",
+          "tested_by",
+          "test"
+        ],
+        [
+          "diff_hunk",
+          "diff_hunk_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "diff_hunk",
+          "has_evidence",
+          "evidence"
+        ],
+        [
+          "diff_hunk",
+          "induces",
+          "semantic_delta"
+        ],
+        [
+          "dimension",
+          "constrains",
+          "candidate_code"
+        ],
+        [
+          "dimension",
+          "dimension_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "evidence",
+          "evidence_for",
+          "dimension"
+        ],
+        [
+          "fg_candidate_stmt",
+          "fg_next_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "fg_candidate_stmt",
+          "fg_uses_token",
+          "fg_candidate_token"
+        ],
+        [
+          "fg_candidate_stmt",
+          "fg_uses_var",
+          "fg_candidate_var"
+        ],
+        [
+          "fg_candidate_token",
+          "fg_matches_diff",
+          "fg_diff_token"
+        ],
+        [
+          "fg_control",
+          "fg_control_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "fg_control",
+          "fg_controls_candidate_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "fg_control",
+          "fg_controls_reference_stmt",
+          "fg_reference_stmt"
+        ],
+        [
+          "fg_diff_token",
+          "fg_refines_delta",
+          "semantic_delta"
+        ],
+        [
+          "fg_reference_stmt",
+          "fg_next_stmt",
+          "fg_reference_stmt"
+        ],
+        [
+          "fg_reference_stmt",
+          "fg_uses_token",
+          "fg_reference_token"
+        ],
+        [
+          "fg_reference_stmt",
+          "fg_uses_var",
+          "fg_reference_var"
+        ],
+        [
+          "fg_reference_token",
+          "fg_matches_diff",
+          "fg_diff_token"
+        ],
+        [
+          "reference_code",
+          "contrasts_with",
+          "candidate_code"
+        ],
+        [
+          "reference_code",
+          "fg_has_control",
+          "fg_control"
+        ],
+        [
+          "reference_code",
+          "fg_has_stmt",
+          "fg_reference_stmt"
+        ],
+        [
+          "reference_code",
+          "has_diff",
+          "diff_hunk"
+        ],
+        [
+          "reference_code",
+          "has_evidence",
+          "evidence"
+        ],
+        [
+          "reference_code",
+          "reference_code_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "reference_code",
+          "reference_for",
+          "spec"
+        ],
+        [
+          "runtime_patch",
+          "fg_contextualizes_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "runtime_patch",
+          "observes",
+          "candidate_code"
+        ],
+        [
+          "runtime_patch",
+          "runs_on",
+          "test"
+        ],
+        [
+          "runtime_patch",
+          "runtime_patch_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "semantic_delta",
+          "evidence_for",
+          "dimension"
+        ],
+        [
+          "semantic_delta",
+          "semantic_delta_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "semantic_delta",
+          "summarizes",
+          "diff_hunk"
+        ],
+        [
+          "spec",
+          "has_test",
+          "test"
+        ],
+        [
+          "spec",
+          "specifies",
+          "candidate_code"
+        ],
+        [
+          "spec",
+          "specifies_reference",
+          "reference_code"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_self",
+          "step5s_runtime_profile"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_candidate_code",
+          "candidate_code"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_diff_hunk",
+          "diff_hunk"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_dimension",
+          "dimension"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_fg_control",
+          "fg_control"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_reference_code",
+          "reference_code"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_runtime_patch",
+          "runtime_patch"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_semantic_delta",
+          "semantic_delta"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_test",
+          "test"
+        ],
+        [
+          "test",
+          "has_runtime_result",
+          "runtime_patch"
+        ],
+        [
+          "test",
+          "test_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "test",
+          "tests_candidate",
+          "candidate_code"
+        ],
+        [
+          "test",
+          "tests_reference",
+          "reference_code"
+        ]
+      ],
+      "numeric_features_present_n": 0
+    },
+    "val": {
+      "graph_n": 1812,
+      "forward_edge_union_n": 57,
+      "forward_edge_intersection_n": 33,
+      "forward_edge_union": [
+        [
+          "candidate_code",
+          "candidate_code_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "candidate_code",
+          "contrasts_with",
+          "reference_code"
+        ],
+        [
+          "candidate_code",
+          "fg_has_control",
+          "fg_control"
+        ],
+        [
+          "candidate_code",
+          "fg_has_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "candidate_code",
+          "has_diff",
+          "diff_hunk"
+        ],
+        [
+          "candidate_code",
+          "has_evidence",
+          "evidence"
+        ],
+        [
+          "candidate_code",
+          "has_runtime",
+          "runtime_patch"
+        ],
+        [
+          "candidate_code",
+          "implements",
+          "spec"
+        ],
+        [
+          "candidate_code",
+          "tested_by",
+          "test"
+        ],
+        [
+          "diff_hunk",
+          "diff_hunk_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "diff_hunk",
+          "has_evidence",
+          "evidence"
+        ],
+        [
+          "diff_hunk",
+          "induces",
+          "semantic_delta"
+        ],
+        [
+          "dimension",
+          "constrains",
+          "candidate_code"
+        ],
+        [
+          "dimension",
+          "dimension_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "evidence",
+          "evidence_for",
+          "dimension"
+        ],
+        [
+          "fg_candidate_stmt",
+          "fg_next_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "fg_candidate_stmt",
+          "fg_uses_token",
+          "fg_candidate_token"
+        ],
+        [
+          "fg_candidate_stmt",
+          "fg_uses_var",
+          "fg_candidate_var"
+        ],
+        [
+          "fg_candidate_token",
+          "fg_matches_diff",
+          "fg_diff_token"
+        ],
+        [
+          "fg_control",
+          "fg_control_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "fg_control",
+          "fg_controls_candidate_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "fg_control",
+          "fg_controls_reference_stmt",
+          "fg_reference_stmt"
+        ],
+        [
+          "fg_diff_token",
+          "fg_refines_delta",
+          "semantic_delta"
+        ],
+        [
+          "fg_reference_stmt",
+          "fg_next_stmt",
+          "fg_reference_stmt"
+        ],
+        [
+          "fg_reference_stmt",
+          "fg_uses_token",
+          "fg_reference_token"
+        ],
+        [
+          "fg_reference_stmt",
+          "fg_uses_var",
+          "fg_reference_var"
+        ],
+        [
+          "fg_reference_token",
+          "fg_matches_diff",
+          "fg_diff_token"
+        ],
+        [
+          "reference_code",
+          "contrasts_with",
+          "candidate_code"
+        ],
+        [
+          "reference_code",
+          "fg_has_control",
+          "fg_control"
+        ],
+        [
+          "reference_code",
+          "fg_has_stmt",
+          "fg_reference_stmt"
+        ],
+        [
+          "reference_code",
+          "has_diff",
+          "diff_hunk"
+        ],
+        [
+          "reference_code",
+          "has_evidence",
+          "evidence"
+        ],
+        [
+          "reference_code",
+          "reference_code_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "reference_code",
+          "reference_for",
+          "spec"
+        ],
+        [
+          "runtime_patch",
+          "fg_contextualizes_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "runtime_patch",
+          "observes",
+          "candidate_code"
+        ],
+        [
+          "runtime_patch",
+          "runs_on",
+          "test"
+        ],
+        [
+          "runtime_patch",
+          "runtime_patch_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "semantic_delta",
+          "evidence_for",
+          "dimension"
+        ],
+        [
+          "semantic_delta",
+          "semantic_delta_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "semantic_delta",
+          "summarizes",
+          "diff_hunk"
+        ],
+        [
+          "spec",
+          "has_test",
+          "test"
+        ],
+        [
+          "spec",
+          "specifies",
+          "candidate_code"
+        ],
+        [
+          "spec",
+          "specifies_reference",
+          "reference_code"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_self",
+          "step5s_runtime_profile"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_candidate_code",
+          "candidate_code"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_diff_hunk",
+          "diff_hunk"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_dimension",
+          "dimension"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_fg_control",
+          "fg_control"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_reference_code",
+          "reference_code"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_runtime_patch",
+          "runtime_patch"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_semantic_delta",
+          "semantic_delta"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_test",
+          "test"
+        ],
+        [
+          "test",
+          "has_runtime_result",
+          "runtime_patch"
+        ],
+        [
+          "test",
+          "test_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "test",
+          "tests_candidate",
+          "candidate_code"
+        ],
+        [
+          "test",
+          "tests_reference",
+          "reference_code"
+        ]
+      ],
+      "numeric_features_present_n": 0
+    },
+    "test": {
+      "graph_n": 1790,
+      "forward_edge_union_n": 57,
+      "forward_edge_intersection_n": 33,
+      "forward_edge_union": [
+        [
+          "candidate_code",
+          "candidate_code_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "candidate_code",
+          "contrasts_with",
+          "reference_code"
+        ],
+        [
+          "candidate_code",
+          "fg_has_control",
+          "fg_control"
+        ],
+        [
+          "candidate_code",
+          "fg_has_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "candidate_code",
+          "has_diff",
+          "diff_hunk"
+        ],
+        [
+          "candidate_code",
+          "has_evidence",
+          "evidence"
+        ],
+        [
+          "candidate_code",
+          "has_runtime",
+          "runtime_patch"
+        ],
+        [
+          "candidate_code",
+          "implements",
+          "spec"
+        ],
+        [
+          "candidate_code",
+          "tested_by",
+          "test"
+        ],
+        [
+          "diff_hunk",
+          "diff_hunk_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "diff_hunk",
+          "has_evidence",
+          "evidence"
+        ],
+        [
+          "diff_hunk",
+          "induces",
+          "semantic_delta"
+        ],
+        [
+          "dimension",
+          "constrains",
+          "candidate_code"
+        ],
+        [
+          "dimension",
+          "dimension_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "evidence",
+          "evidence_for",
+          "dimension"
+        ],
+        [
+          "fg_candidate_stmt",
+          "fg_next_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "fg_candidate_stmt",
+          "fg_uses_token",
+          "fg_candidate_token"
+        ],
+        [
+          "fg_candidate_stmt",
+          "fg_uses_var",
+          "fg_candidate_var"
+        ],
+        [
+          "fg_candidate_token",
+          "fg_matches_diff",
+          "fg_diff_token"
+        ],
+        [
+          "fg_control",
+          "fg_control_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "fg_control",
+          "fg_controls_candidate_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "fg_control",
+          "fg_controls_reference_stmt",
+          "fg_reference_stmt"
+        ],
+        [
+          "fg_diff_token",
+          "fg_refines_delta",
+          "semantic_delta"
+        ],
+        [
+          "fg_reference_stmt",
+          "fg_next_stmt",
+          "fg_reference_stmt"
+        ],
+        [
+          "fg_reference_stmt",
+          "fg_uses_token",
+          "fg_reference_token"
+        ],
+        [
+          "fg_reference_stmt",
+          "fg_uses_var",
+          "fg_reference_var"
+        ],
+        [
+          "fg_reference_token",
+          "fg_matches_diff",
+          "fg_diff_token"
+        ],
+        [
+          "reference_code",
+          "contrasts_with",
+          "candidate_code"
+        ],
+        [
+          "reference_code",
+          "fg_has_control",
+          "fg_control"
+        ],
+        [
+          "reference_code",
+          "fg_has_stmt",
+          "fg_reference_stmt"
+        ],
+        [
+          "reference_code",
+          "has_diff",
+          "diff_hunk"
+        ],
+        [
+          "reference_code",
+          "has_evidence",
+          "evidence"
+        ],
+        [
+          "reference_code",
+          "reference_code_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "reference_code",
+          "reference_for",
+          "spec"
+        ],
+        [
+          "runtime_patch",
+          "fg_contextualizes_stmt",
+          "fg_candidate_stmt"
+        ],
+        [
+          "runtime_patch",
+          "observes",
+          "candidate_code"
+        ],
+        [
+          "runtime_patch",
+          "runs_on",
+          "test"
+        ],
+        [
+          "runtime_patch",
+          "runtime_patch_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "semantic_delta",
+          "evidence_for",
+          "dimension"
+        ],
+        [
+          "semantic_delta",
+          "semantic_delta_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "semantic_delta",
+          "summarizes",
+          "diff_hunk"
+        ],
+        [
+          "spec",
+          "has_test",
+          "test"
+        ],
+        [
+          "spec",
+          "specifies",
+          "candidate_code"
+        ],
+        [
+          "spec",
+          "specifies_reference",
+          "reference_code"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_self",
+          "step5s_runtime_profile"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_candidate_code",
+          "candidate_code"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_diff_hunk",
+          "diff_hunk"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_dimension",
+          "dimension"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_fg_control",
+          "fg_control"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_reference_code",
+          "reference_code"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_runtime_patch",
+          "runtime_patch"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_semantic_delta",
+          "semantic_delta"
+        ],
+        [
+          "step5s_runtime_profile",
+          "profile_to_test",
+          "test"
+        ],
+        [
+          "test",
+          "has_runtime_result",
+          "runtime_patch"
+        ],
+        [
+          "test",
+          "test_to_profile",
+          "step5s_runtime_profile"
+        ],
+        [
+          "test",
+          "tests_candidate",
+          "candidate_code"
+        ],
+        [
+          "test",
+          "tests_reference",
+          "reference_code"
+        ]
+      ],
+      "numeric_features_present_n": 0
+    }
+  }
+}
