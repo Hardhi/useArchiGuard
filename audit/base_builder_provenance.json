@@ -1,0 +1,12 @@
+{
+  "version": "archiguard_public_base_builder_provenance_v1",
+  "historical_source": "historical_reference/step5a_build_pair_contrast_eval_wrsg_recovered.py",
+  "historical_source_sha256": "47de0d0ae5c4e12e060d66e0082a90c386db8cf921d2588fa55ccc0208f6369c",
+  "generator": "scripts/build_public_base_builder.py",
+  "public_builder": "src/archiguard/wrsg/base_builder.py",
+  "public_builder_sha256": "1fab9013a84833918c77f04dead4adbfe6b30cdd565d383835d8e5a789a58ba4",
+  "equivalence_report": "audit/base_builder_equivalence_report.json",
+  "generation_policy": "deterministic_ast_dependency_closure",
+  "newline": "LF",
+  "status": "PASS"
+}

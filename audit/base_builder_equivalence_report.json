@@ -1,0 +1,46 @@
+{
+  "version": "archiguard_public_base_builder_equivalence_v1",
+  "historical_source": "historical_reference/step5a_build_pair_contrast_eval_wrsg_recovered.py",
+  "public_builder": "src/archiguard/wrsg/base_builder.py",
+  "case_n": 4,
+  "cases": [
+    {
+      "case_index": 0,
+      "pair_source": "apps_mutant_vs_reference",
+      "node_equivalent": true,
+      "edge_equivalent": true,
+      "node_detail": {},
+      "edge_detail": {},
+      "passed": true
+    },
+    {
+      "case_index": 1,
+      "pair_source": "fixeval_buggy_fixed",
+      "node_equivalent": true,
+      "edge_equivalent": true,
+      "node_detail": {},
+      "edge_detail": {},
+      "passed": true
+    },
+    {
+      "case_index": 2,
+      "pair_source": "code_contests_incorrect_correct",
+      "node_equivalent": true,
+      "edge_equivalent": true,
+      "node_detail": {},
+      "edge_detail": {},
+      "passed": true
+    },
+    {
+      "case_index": 3,
+      "pair_source": "apps_mutant_vs_reference",
+      "node_equivalent": true,
+      "edge_equivalent": true,
+      "node_detail": {},
+      "edge_detail": {},
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "status": "PASS"
+}
