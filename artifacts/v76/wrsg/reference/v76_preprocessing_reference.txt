@@ -1,0 +1,479 @@
+    return out
+
+
+
+# =============================================================================
+# STEP 5S-C clean runtime-profile feature policy
+# =============================================================================
+
+STEP5SC_PROFILE_NODE = "step5s_runtime_profile"
+
+STEP5SC_PROFILE_FEATURE_NAMES = [
+    "src_code_contests",
+    "src_apps",
+    "src_apps_mutant",
+    "src_fixeval",
+    "src_unknown",
+    "runtime_present",
+    "ev_weak_public_pass",
+    "ev_strong_negative",
+    "ev_no_patch",
+    "backend_cpp",
+    "backend_java",
+    "backend_python",
+    "backend_unknown",
+    "compile_ok",
+    "compile_error",
+    "compile_timeout",
+    "syntax_error",
+    "python2_unsupported",
+    "unknown_language",
+    "runtime_patch_present",
+    "runtime_evidence_weight",
+    "has_runtime_patch_vector",
+    "num_tests_log",
+    "candidate_code_chars_log",
+    "reference_code_chars_log",
+    "n_spec_log",
+    "n_candidate_code_log",
+    "n_reference_code_log",
+    "n_diff_hunk_log",
+    "n_semantic_delta_log",
+    "n_test_log",
+    "n_evidence_log",
+    "n_dimension_log",
+    "n_runtime_patch_log",
+    "n_fg_candidate_stmt_log",
+    "n_fg_reference_stmt_log",
+    "n_fg_candidate_token_log",
+    "n_fg_reference_token_log",
+    "n_fg_candidate_var_log",
+    "n_fg_reference_var_log",
+    "n_fg_diff_token_log",
+    "n_fg_control_log",
+    "n_total_nodes_log",
+    "has_runtime_patch_node",
+    "has_fg_nodes",
+    "has_diff_or_delta",
+    "has_tests",
+    "bias_one",
+]
+
+STEP5SC_PROFILE_INDEX = {name: i for i, name in enumerate(STEP5SC_PROFILE_FEATURE_NAMES)}
+
+# These are source/dataset shortcut columns. They are never allowed as HGT input.
+STEP5SC_SOURCE_SHORTCUT_COLS = [
+    STEP5SC_PROFILE_INDEX[x]
+    for x in [
+        "src_code_contests",
+        "src_apps",
+        "src_apps_mutant",
+        "src_fixeval",
+        "src_unknown",
+    ]
+]
+
+# Runtime/evidence/compile/backend columns. These are controlled by runtime_mode.
+STEP5SC_RUNTIME_SIGNAL_COLS = [
+    STEP5SC_PROFILE_INDEX[x]
+    for x in [
+        "runtime_present",
+        "ev_weak_public_pass",
+        "ev_strong_negative",
+        "ev_no_patch",
+        "backend_cpp",
+        "backend_java",
+        "backend_python",
+        "backend_unknown",
+        "compile_ok",
+        "compile_error",
+        "compile_timeout",
+        "syntax_error",
+        "python2_unsupported",
+        "unknown_language",
+        "runtime_patch_present",
+        "runtime_evidence_weight",
+        "has_runtime_patch_vector",
+        "has_runtime_patch_node",
+    ]
+]
+
+STEP5SC_STRONG_FLAG_COL = STEP5SC_PROFILE_INDEX["ev_strong_negative"]
+STEP5SC_WEIGHT_COL = STEP5SC_PROFILE_INDEX["runtime_evidence_weight"]
+
+STEP5SC_SKIP_PROFILE_EDGES_WHEN_NO_PROFILE = True
+
+def step5sc_zero_cols(t, cols):
+    if t is None or t.numel() == 0:
+        return t
+    out = t.clone()
+    width = out.shape[-1]
+    for c in cols:
+        if 0 <= c < width:
+            out[:, c] = 0.0
+    return out
+
+def step5sc_mask_runtime_profile_features(t, runtime_mode: str, profile_mode: str = "profile"):
+    """
+    Clean policy:
+      - source columns are always zeroed.
+      - full:
+          keep runtime/compile/backend/evidence signals, but no source shortcut.
+      - strong_only:
+          keep only trusted strong-negative signal and its weight.
+          weak_public_pass / no_patch / runtime_present / compile/backend are removed.
+      - none:
+          remove all runtime/compile/backend/evidence columns.
+          keep only structural statistics and code/test size statistics.
+      - no_profile:
+          returns zero-node tensor; profile node has no message passing/readout signal.
+    """
+    if t is None:
+        return t
+
+    if profile_mode == "no_profile":
+        return torch.zeros(0, t.shape[-1], dtype=torch.float32)
+
+    out = t.float().clone()
+
+    # Always remove source shortcut.
+    out = step5sc_zero_cols(out, STEP5SC_SOURCE_SHORTCUT_COLS)
+
+    if runtime_mode == "full":
+        return out
+
+    if runtime_mode == "strong_only":
+        # Save strong flag and weight before zeroing runtime group.
+        width = out.shape[-1]
+        strong_flag = None
+        strong_weight = None
+        if STEP5SC_STRONG_FLAG_COL < width:
+            strong_flag = out[:, STEP5SC_STRONG_FLAG_COL].clone()
+        if STEP5SC_WEIGHT_COL < width:
+            strong_weight = out[:, STEP5SC_WEIGHT_COL].clone()
+
+        out = step5sc_zero_cols(out, STEP5SC_RUNTIME_SIGNAL_COLS)
+
+        if strong_flag is not None and STEP5SC_STRONG_FLAG_COL < width:
+            out[:, STEP5SC_STRONG_FLAG_COL] = strong_flag
+        if strong_weight is not None and STEP5SC_WEIGHT_COL < width:
+            if strong_flag is not None:
+                out[:, STEP5SC_WEIGHT_COL] = strong_weight * strong_flag
+            else:
+                out[:, STEP5SC_WEIGHT_COL] = strong_weight
+
+        return out
+
+    if runtime_mode == "none":
+        out = step5sc_zero_cols(out, STEP5SC_RUNTIME_SIGNAL_COLS)
+        return out
+
+    raise ValueError(f"unknown runtime_mode={runtime_mode}")
+
+def step5sc_edge_touches_profile(et):
+    try:
+        return et[0] == STEP5SC_PROFILE_NODE or et[2] == STEP5SC_PROFILE_NODE
+    except Exception:
+        return False
+
+
+# =============================================================================
+# Graph feature utilities
+# =============================================================================
+
+def suspicious_key(k: str) -> bool:
+    kl = str(k).lower()
+    return any(s in kl for s in SUSPICIOUS_SUBSTRINGS)
+
+
+def as_tensor(x: Any) -> Optional[torch.Tensor]:
+    try:
+        t = x if torch.is_tensor(x) else torch.tensor(x)
+        t = t.detach().cpu().float()
+        if t.numel() == 0:
+            return None
+        if t.dim() == 1:
+            t = t.view(1, -1)
+        if t.dim() > 2:
+            t = t.view(t.shape[0], -1)
+        return t
+    except Exception:
+        return None
+
+
+def as_edge_index(x: Any) -> Optional[torch.Tensor]:
+    try:
+        t = x if torch.is_tensor(x) else torch.tensor(x)
+        t = t.detach().cpu().long()
+        if t.numel() == 0:
+            return torch.zeros(2, 0, dtype=torch.long)
+        if t.dim() != 2:
+            return None
+        if t.shape[0] == 2:
+            return t
+        if t.shape[1] == 2:
+            return t.t().contiguous()
+        return None
+    except Exception:
+        return None
+
+
+def runtime_evidence_class(g: Dict[str, Any]) -> str:
+    rp = get_meta(g).get("step5d_runtime_patch", {})
+    if not isinstance(rp, dict):
+        return "no_patch"
+    return str(rp.get("evidence_class", "no_patch"))
+
+
+def should_keep_runtime(g: Dict[str, Any], runtime_mode: str) -> bool:
+    if runtime_mode == "none":
+        return False
+    if runtime_mode == "full":
+        return True
+    if runtime_mode == "strong_only":
+        return runtime_evidence_class(g) == "trusted_strong_negative"
+    raise ValueError(f"unknown runtime_mode={runtime_mode}")
+
+
+def align_node_tensor(t: torch.Tensor, dim: int) -> torch.Tensor:
+    if t.shape[-1] > dim:
+        return t[:, :dim]
+    if t.shape[-1] < dim:
+        return torch.cat([t, torch.zeros(t.shape[0], dim - t.shape[-1])], dim=-1)
+    return t
+
+
+def parse_edge_key(k: Any) -> Tuple[str, str, str]:
+    if isinstance(k, (tuple, list)) and len(k) == 3:
+        return str(k[0]), str(k[1]), str(k[2])
+    s = str(k)
+    if "|" in s:
+        parts = s.split("|")
+        if len(parts) >= 3:
+            return str(parts[0]), "|".join(parts[1:-1]), str(parts[-1])
+    if "__" in s:
+        parts = s.split("__")
+        if len(parts) >= 3:
+            return str(parts[0]), "__".join(parts[1:-1]), str(parts[-1])
+    # Unknown edge key. Keep it but it will likely be skipped if src/dst node types do not exist.
+    return "unknown_src", sanitize_name(s), "unknown_dst"
+
+
+def edge_key_to_str(et: Tuple[str, str, str]) -> str:
+    return f"{et[0]}|{et[1]}|{et[2]}"
+
+
+def reverse_edge_type(et: Tuple[str, str, str]) -> Tuple[str, str, str]:
+    return et[2], f"rev_{et[1]}", et[0]
+
+
+def edge_module_name(et: Tuple[str, str, str]) -> str:
+    return sanitize_name(edge_key_to_str(et))
+
+
+class GraphSpec:
+    def __init__(self, graphs: List[Dict[str, Any]]):
+        node_dims: Dict[str, int] = {}
+        dropped_nodes = set()
+        edge_types = set()
+
+        for g in graphs:
+            nf = g.get("node_features", {})
+            if isinstance(nf, dict):
+                for k, v in nf.items():
+                    nt = str(k)
+                    if DROP_SUSPICIOUS_NODE_KEYS and suspicious_key(nt):
+                        dropped_nodes.add(nt)
+                        continue
+                    t = as_tensor(v)
+                    if t is not None:
+                        node_dims[nt] = max(node_dims.get(nt, 0), int(t.shape[-1]))
+
+            ei = g.get("edge_index", {})
+            if isinstance(ei, dict):
+                for k, v in ei.items():
+                    et = parse_edge_key(k)
+                    t = as_edge_index(v)
+                    if t is None:
+                        continue
+                    edge_types.add(et)
+                    if ADD_REVERSE_EDGES:
+                        edge_types.add(reverse_edge_type(et))
+
+        self.node_types = sorted(node_dims.keys())
+        self.node_dims = node_dims
+        self.edge_types = sorted(edge_types, key=edge_key_to_str)
+        self.edge_to_name = {edge_key_to_str(et): edge_module_name(et) for et in self.edge_types}
+        self.dropped_suspicious_node_keys = sorted(dropped_nodes)
+
+    def to_dict(self) -> Dict[str, Any]:
+        return {
+            "node_types": self.node_types,
+            "node_dims": self.node_dims,
+            "edge_types": [edge_key_to_str(et) for et in self.edge_types],
+            "num_edge_types": len(self.edge_types),
+            "edge_to_name": self.edge_to_name,
+            "dropped_suspicious_node_keys": self.dropped_suspicious_node_keys,
+        }
+
+
+def extract_node_features(
+    g: Dict[str, Any],
+    spec: GraphSpec,
+    runtime_mode: str,
+    profile_mode: str = "profile",
+) -> Dict[str, torch.Tensor]:
+    nf = g.get("node_features", {})
+    out: Dict[str, torch.Tensor] = {}
+
+    for nt in spec.node_types:
+        if nt == "runtime_patch" and not should_keep_runtime(g, runtime_mode):
+            # Treat old runtime_patch evidence as absent.
+            out[nt] = torch.zeros(0, spec.node_dims[nt], dtype=torch.float32)
+            continue
+
+        t = None
+        if isinstance(nf, dict) and nt in nf:
+            t = as_tensor(nf.get(nt))
+
+        if t is None:
+            out[nt] = torch.zeros(0, spec.node_dims[nt], dtype=torch.float32)
+            continue
+
+        t = align_node_tensor(t, spec.node_dims[nt])
+
+        if nt == "runtime_patch":
+            if DROP_PATCH_PRESENCE and t.shape[-1] > 0:
+                t = t.clone()
+                t[:, 0] = 0.0
+
+        if nt == STEP5SC_PROFILE_NODE:
+            t = step5sc_mask_runtime_profile_features(
+                t=t,
+                runtime_mode=runtime_mode,
+                profile_mode=profile_mode,
+            )
+
+        out[nt] = t.float()
+
+    return out
+
+
+def extract_edge_index(
+    g: Dict[str, Any],
+    spec: GraphSpec,
+    profile_mode: str = "profile",
+) -> Dict[Tuple[str, str, str], torch.Tensor]:
+    raw = g.get("edge_index", {})
+    out: Dict[Tuple[str, str, str], torch.Tensor] = {}
+
+    if not isinstance(raw, dict):
+        return out
+
+    spec_set = set(spec.edge_types)
+    for k, v in raw.items():
+        et = parse_edge_key(k)
+        ei = as_edge_index(v)
+        if ei is None:
+            continue
+
+        if profile_mode == "no_profile" and STEP5SC_SKIP_PROFILE_EDGES_WHEN_NO_PROFILE and step5sc_edge_touches_profile(et):
+            continue
+
+        if et in spec_set:
+            out[et] = ei
+
+        if ADD_REVERSE_EDGES:
+            rev = reverse_edge_type(et)
+            if profile_mode == "no_profile" and STEP5SC_SKIP_PROFILE_EDGES_WHEN_NO_PROFILE and step5sc_edge_touches_profile(rev):
+                continue
+            if rev in spec_set:
+                out[rev] = ei.flip(0).contiguous()
+
+    return out
+
+
+def safe_graph_numeric_features(g: Dict[str, Any], runtime_mode: str) -> torch.Tensor:
+    md = get_meta(g)
+    rp = md.get("step5d_runtime_patch", {})
+    if not isinstance(rp, dict):
+        rp = {}
+
+    vals = [
+        safe_float(md.get("candidate_code_chars", md.get("code_chars", 0))),
+        safe_float(md.get("reference_code_chars", 0)),
+        safe_float(md.get("num_tests", md.get("num_test_nodes", 0))),
+    ]
+
+    ev = str(rp.get("evidence_class", "no_patch"))
+    if runtime_mode == "none":
+        vals += [0.0, 0.0, 0.0, 0.0]
+    elif runtime_mode == "full":
+        vals += [
+            0.0 if DROP_PATCH_PRESENCE else safe_float(rp.get("present", 0)),
+            safe_float(rp.get("evidence_weight", 0)),
+            float(ev == "trusted_strong_negative"),
+            float(ev == "trusted_weak_public_pass"),
+        ]
+    elif runtime_mode == "strong_only":
+        vals += [
+            0.0,
+            safe_float(rp.get("evidence_weight", 0)) if ev == "trusted_strong_negative" else 0.0,
+            float(ev == "trusted_strong_negative"),
+            0.0,
+        ]
+    else:
+        raise ValueError(f"unknown runtime_mode={runtime_mode}")
+
+    return torch.tensor(vals, dtype=torch.float32)
+
+
+# =============================================================================
+# Dataset
+# =============================================================================
+
+class HGTGraphDataset(Dataset):
+    def __init__(self, graphs: List[Dict[str, Any]], spec: GraphSpec, runtime_mode: str, profile_mode: str = "profile"):
+        self.graphs = graphs
+        self.spec = spec
+        self.runtime_mode = runtime_mode
+        self.profile_mode = profile_mode
+
+    def __len__(self) -> int:
+        return len(self.graphs)
+
+    def __getitem__(self, idx: int) -> Dict[str, Any]:
+        g = self.graphs[idx]
+        md = get_meta(g)
+        lab = get_labels(g)
+        rp = md.get("step5d_runtime_patch", {})
+        if not isinstance(rp, dict):
+            rp = {}
+
+        yc = get_correctness_label(g)
+        yr = get_robustness_label(g)
+
+        return {
+            "node_features": extract_node_features(g, self.spec, self.runtime_mode, self.profile_mode),
+            "edge_index": extract_edge_index(g, self.spec, self.profile_mode),
+            "numeric_features": safe_graph_numeric_features(g, self.runtime_mode),
+            "y_binary": y_binary_from_label(yc),
+            "y_correctness": yc,
+            "y_robustness": yr,
+            "meta": {
+                "sample_id": get_sample_id(g),
+                "reference_sample_id": get_reference_sample_id(g),
+                "sample_key": sample_key(g),
+                "split": g.get("split", md.get("split", "")),
+                "candidate_dataset": md.get("candidate_dataset", ""),
+                "candidate_role": md.get("candidate_role", ""),
+                "pair_source": g.get("pair_source", md.get("pair_source", "")),
+                "failure_type": lab.get("failure_type", ""),
+                "runtime_patch_present": safe_int(rp.get("present", 0)),
+                "runtime_evidence_class": rp.get("evidence_class", "no_patch"),
+                "runtime_probe_signal": rp.get("probe_signal", "no_patch"),
+                "runtime_evidence_weight": safe_float(rp.get("evidence_weight", 0)),
+                "runtime_candidate_language": rp.get("candidate_detected_language", ""),
+                "runtime_mode": self.runtime_mode,
+                "profile_mode": self.profile_mode,
+            },

@@ -1,0 +1,78 @@
+{
+  "version": "archiguard_v76_public_preprocessing_equivalence_v1",
+  "historical_trainer": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v76_step5s_c_clean_masked_runtime_single_seed/step5s_c_clean_masked_runtime_hgt_trainer.py",
+  "train_graph_path": "/home/user50101/jh/results/data/eval_wrsg_sources/eval_wrsg_processed/v75_step5s_b_runtime_profile_real_nodefeatures/augmented_graphs/step5d_patch_merged_graphs_train.pt",
+  "train_graph_n": 15688,
+  "graph_spec_exact": true,
+  "node_type_n": 18,
+  "edge_type_n": 114,
+  "node_dims": {
+    "spec": 32,
+    "candidate_code": 64,
+    "reference_code": 64,
+    "diff_hunk": 48,
+    "semantic_delta": 48,
+    "test": 24,
+    "evidence": 24,
+    "dimension": 16,
+    "runtime_patch": 25,
+    "fg_candidate_stmt": 48,
+    "fg_reference_stmt": 48,
+    "fg_candidate_token": 32,
+    "fg_reference_token": 32,
+    "fg_candidate_var": 24,
+    "fg_reference_var": 24,
+    "fg_diff_token": 32,
+    "fg_control": 24,
+    "step5s_runtime_profile": 48
+  },
+  "formal_v76_mode": {
+    "runtime_mode": "full",
+    "profile_mode": "profile",
+    "passed": true
+  },
+  "modes": {
+    "full__profile": {
+      "graph_n": 15688,
+      "node_mismatch_n": 0,
+      "edge_mismatch_n": 0,
+      "numeric_mismatch_n": 0,
+      "first_node_mismatch": null,
+      "first_edge_mismatch": null,
+      "first_numeric_mismatch": null,
+      "passed": true
+    },
+    "strong_only__profile": {
+      "graph_n": 15688,
+      "node_mismatch_n": 0,
+      "edge_mismatch_n": 0,
+      "numeric_mismatch_n": 0,
+      "first_node_mismatch": null,
+      "first_edge_mismatch": null,
+      "first_numeric_mismatch": null,
+      "passed": true
+    },
+    "none__profile": {
+      "graph_n": 15688,
+      "node_mismatch_n": 0,
+      "edge_mismatch_n": 0,
+      "numeric_mismatch_n": 0,
+      "first_node_mismatch": null,
+      "first_edge_mismatch": null,
+      "first_numeric_mismatch": null,
+      "passed": true
+    },
+    "full__no_profile": {
+      "graph_n": 15688,
+      "node_mismatch_n": 0,
+      "edge_mismatch_n": 0,
+      "numeric_mismatch_n": 0,
+      "first_node_mismatch": null,
+      "first_edge_mismatch": null,
+      "first_numeric_mismatch": null,
+      "passed": true
+    }
+  },
+  "all_modes_passed": true,
+  "status": "PASS"
+}
