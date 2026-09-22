@@ -1,0 +1,87 @@
+{
+  "version": "archiguard_public_finegrained_equivalence_v1",
+  "historical_source": "historical_reference/step5h_finegrained_full_optimization.py",
+  "historical_source_sha256": "89ea2b0f1e981ab89359c1c5cef9d0a2dfa4b13c37b46d9da3bc4552a413fd05",
+  "public_module": "src/archiguard/wrsg/finegrained.py",
+  "public_module_sha256": "f62b2113e844e3ce2fcb7fea70e767ce701b183ef7cfd4ce19e85fe983407c5b",
+  "finegrained_node_type_count": 8,
+  "historical_finegrained_edge_count": 16,
+  "profile_edges_deferred": true,
+  "cases": [
+    {
+      "name": "python_runtime_present",
+      "language": "python",
+      "runtime_present": 1,
+      "node_types": 8,
+      "edge_types": 16,
+      "node_tensors_equal": true,
+      "edge_tensors_equal": true,
+      "audit_equal": true,
+      "metadata_equal": true,
+      "dimensions_valid": true,
+      "edge_schema_valid": true,
+      "passed": true
+    },
+    {
+      "name": "cpp_no_runtime",
+      "language": "cpp",
+      "runtime_present": 0,
+      "node_types": 8,
+      "edge_types": 13,
+      "node_tensors_equal": true,
+      "edge_tensors_equal": true,
+      "audit_equal": true,
+      "metadata_equal": true,
+      "dimensions_valid": true,
+      "edge_schema_valid": true,
+      "passed": true
+    },
+    {
+      "name": "java_runtime_present",
+      "language": "java",
+      "runtime_present": 1,
+      "node_types": 8,
+      "edge_types": 14,
+      "node_tensors_equal": true,
+      "edge_tensors_equal": true,
+      "audit_equal": true,
+      "metadata_equal": true,
+      "dimensions_valid": true,
+      "edge_schema_valid": true,
+      "passed": true
+    },
+    {
+      "name": "empty_code",
+      "language": "python",
+      "runtime_present": 0,
+      "node_types": 8,
+      "edge_types": 0,
+      "node_tensors_equal": true,
+      "edge_tensors_equal": true,
+      "audit_equal": true,
+      "metadata_equal": true,
+      "dimensions_valid": true,
+      "edge_schema_valid": true,
+      "passed": true
+    }
+  ],
+  "no_pollution": {
+    "labels_changed": true,
+    "failure_type_changed": true,
+    "candidate_role_changed": true,
+    "dataset_changed": true,
+    "finegrained_output_unchanged": true,
+    "passed": true
+  },
+  "determinism": {
+    "nodes_equal": true,
+    "edges_equal": true,
+    "audit_equal": true,
+    "passed": true
+  },
+  "pytest": {
+    "returncode": 0,
+    "passed": true
+  },
+  "status": "PASS"
+}

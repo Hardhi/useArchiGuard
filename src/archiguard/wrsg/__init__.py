@@ -10,6 +10,7 @@ from .runtime import (
     build_runtime_patch,
     runtime_feature_vector,
 )
+from .finegrained import augment_finegrained_graph
 
 __all__ = [
     "preprocessing",
@@ -18,4 +19,5 @@ __all__ = [
     "apply_runtime_patch",
     "build_runtime_patch",
     "runtime_feature_vector",
+    "augment_finegrained_graph",
 ]
