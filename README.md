@@ -31,6 +31,38 @@ Certified properties:
 The HGT is used for structured graph encoding and inspection routing. It does not
 directly determine the final ArchiGuard code-evaluation score.
 
+## Complete WRSG builder
+
+The public construction API composes the certified stages in their historical
+order: base graph, runtime patch, fine-grained augmentation, runtime profile,
+and frozen V76 preprocessing.
+
+```python
+from archiguard.wrsg import prepare_complete_wrsg
+
+model_input = prepare_complete_wrsg(
+    pair,
+    runtime_mode="full",
+    profile_mode="profile",
+)
+```
+
+`pair` contains `candidate_row`, `reference_row`, and `pair_source`, matching
+the public base-builder contract. A trusted precomputed `runtime_patch` may be
+supplied to avoid executing candidate code again. The builder uses the frozen
+18-node, 114-relation V76 schema and performs the historical 20-to-25 dimension
+runtime alignment during preprocessing.
+
+Run the complete integration certification with:
+
+```bash
+PYTHONPATH=src python scripts/certify_complete_wrsg.py
+```
+
+This performs six strict frozen-checkpoint forward passes, writes the complete
+audit records, and creates `ArchiGuard_WRSG_complete_builder_certified.zip` in
+the parent directory. It does not train or modify the model.
+
 ## Repository and server are separate
 
 The Git repository can be maintained on a local computer while the large WRSG

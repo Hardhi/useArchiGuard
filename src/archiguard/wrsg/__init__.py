@@ -12,6 +12,11 @@ from .runtime import (
 )
 from .finegrained import augment_finegrained_graph
 from .profile import augment_runtime_profile, build_profile_vector
+from .builder import (
+    build_complete_wrsg,
+    build_frozen_graph_spec,
+    prepare_complete_wrsg,
+)
 
 __all__ = [
     "preprocessing",
@@ -23,4 +28,7 @@ __all__ = [
     "augment_finegrained_graph",
     "augment_runtime_profile",
     "build_profile_vector",
+    "build_complete_wrsg",
+    "build_frozen_graph_spec",
+    "prepare_complete_wrsg",
 ]
