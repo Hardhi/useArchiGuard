@@ -1,0 +1,36 @@
+{
+  "version": "archiguard_public_profile_transfer_v1",
+  "files": [
+    {
+      "path": "src/archiguard/wrsg/profile.py",
+      "sha256": "8179f305af440a53fdf52754699071ea31b12e3d2c7ad5db0b7bdc5ae6844c07",
+      "size": 12272
+    },
+    {
+      "path": "src/archiguard/wrsg/__init__.py",
+      "sha256": "69353a90825db7b24f35d354b274644d4bdb2ab48d6c965270b5c8de9aff6ef5",
+      "size": 637
+    },
+    {
+      "path": "tests/test_profile_augmentation.py",
+      "sha256": "13fa8f5dd48f15d55237c954a1dc649feb111e2e9b793d35b95492465d8c859e",
+      "size": 6653
+    },
+    {
+      "path": "scripts/certify_profile_equivalence.py",
+      "sha256": "3d19e1c5771e109804a262337976a52052055a3fae1c2c943b60142d9d204261",
+      "size": 14587
+    },
+    {
+      "path": "audit/profile_equivalence_report.json",
+      "sha256": "f006d441c65d9dc4e1630e22a95d4f88aa11c0d5130c606d5ca01b7f85dbb0d5",
+      "size": 3376
+    },
+    {
+      "path": "audit/profile_provenance.json",
+      "sha256": "b5fbe804e5129d59c94d63172fe066d0c98e4a65994bda4d33a97d953cdb0c69",
+      "size": 1045
+    }
+  ],
+  "status": "PASS"
+}

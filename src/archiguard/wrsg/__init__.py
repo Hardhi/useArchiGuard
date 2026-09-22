@@ -11,6 +11,7 @@ from .runtime import (
     runtime_feature_vector,
 )
 from .finegrained import augment_finegrained_graph
+from .profile import augment_runtime_profile, build_profile_vector
 
 __all__ = [
     "preprocessing",
@@ -20,4 +21,6 @@ __all__ = [
     "build_runtime_patch",
     "runtime_feature_vector",
     "augment_finegrained_graph",
+    "augment_runtime_profile",
+    "build_profile_vector",
 ]

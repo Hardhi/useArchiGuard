@@ -1,0 +1,18 @@
+{
+  "version": "archiguard_public_profile_provenance_v1",
+  "historical_source": "historical_reference/v95i_d_clean_label_free_graph_builder_certification.py",
+  "historical_source_sha256": "8afa90b3e9b068cf5916bc12d61914d84d3b348e86b7cf4d3c331c3bb41cae80",
+  "public_module": "src/archiguard/wrsg/profile.py",
+  "public_module_sha256": "8179f305af440a53fdf52754699071ea31b12e3d2c7ad5db0b7bdc5ae6844c07",
+  "test_suite": "tests/test_profile_augmentation.py",
+  "test_suite_sha256": "13fa8f5dd48f15d55237c954a1dc649feb111e2e9b793d35b95492465d8c859e",
+  "certifier": "scripts/certify_profile_equivalence.py",
+  "certifier_sha256": "3d19e1c5771e109804a262337976a52052055a3fae1c2c943b60142d9d204261",
+  "equivalence_report": "audit/profile_equivalence_report.json",
+  "equivalence_report_sha256": "f006d441c65d9dc4e1630e22a95d4f88aa11c0d5130c606d5ca01b7f85dbb0d5",
+  "profile_dimension": 48,
+  "historical_profile_forward_edge_count": 17,
+  "generation_policy": "sha256_certified_historical_core_extraction",
+  "newline": "LF",
+  "status": "PASS"
+}

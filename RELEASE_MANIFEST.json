@@ -1,7 +1,7 @@
 {
   "exact_v76_checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
   "exact_v76_trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
-  "file_count": 96,
+  "file_count": 121,
   "files": [
     {
       "path": ".gitattributes",
@@ -274,6 +274,61 @@
       "size_bytes": 15576
     },
     {
+      "path": "audit/base_builder_equivalence_report.json",
+      "sha256": "b3c34ed81ddd409ed02ce6ae93bcf172c4f9b8153674203a2731e0662ef50588",
+      "size_bytes": 1169
+    },
+    {
+      "path": "audit/base_builder_provenance.json",
+      "sha256": "20d8a49960166e5d37acfcd1bfb0cc33748d900ba4c1e7c12bf1ebf00e7ec2b1",
+      "size_bytes": 640
+    },
+    {
+      "path": "audit/finegrained_equivalence_report.json",
+      "sha256": "32fd643d7826a96196d1f2fd0f283bc98f52577071297bd1047347f9f569ec0b",
+      "size_bytes": 2380
+    },
+    {
+      "path": "audit/finegrained_provenance.json",
+      "sha256": "a0e5f7c2ce166fda54892b79a94f5921930c6489e38082abf1d1140b8a0fb132",
+      "size_bytes": 1089
+    },
+    {
+      "path": "audit/finegrained_transfer_manifest.json",
+      "sha256": "1e54b82aacf34345c14d9e2c4d44592e97ac53607c356a869a9530437daeb2e9",
+      "size_bytes": 1122
+    },
+    {
+      "path": "audit/profile_equivalence_report.json",
+      "sha256": "f006d441c65d9dc4e1630e22a95d4f88aa11c0d5130c606d5ca01b7f85dbb0d5",
+      "size_bytes": 3376
+    },
+    {
+      "path": "audit/profile_provenance.json",
+      "sha256": "b5fbe804e5129d59c94d63172fe066d0c98e4a65994bda4d33a97d953cdb0c69",
+      "size_bytes": 1045
+    },
+    {
+      "path": "audit/profile_transfer_manifest.json",
+      "sha256": "c308b438d548040b0fad2790fd4975ec39878307bdb528e7c67c445849a9bd41",
+      "size_bytes": 1098
+    },
+    {
+      "path": "audit/runtime_compatibility_report.json",
+      "sha256": "118c1508b3bb0fabe9076130759768c398f76227ed7a8d35a70aa4dbb4450a6f",
+      "size_bytes": 1232
+    },
+    {
+      "path": "audit/runtime_provenance.json",
+      "sha256": "48600afcdfd382b59306fba8f8a24fef90ae45561269afb449e85720797bed57",
+      "size_bytes": 639
+    },
+    {
+      "path": "audit/runtime_transfer_manifest.json",
+      "sha256": "3a94d7abb0866e7740c02de71cd273ea9257eae211575c2c02b9ec18815a4ef8",
+      "size_bytes": 1100
+    },
+    {
       "path": "checkpoints/wrsg_hgt_v76_seed42.manifest.json",
       "sha256": "47ce1accbdc28567940022c8e1ebae9ac2deac44b1564ccd6cd6374e4955104c",
       "size_bytes": 4125
@@ -299,9 +354,19 @@
       "size_bytes": 1610
     },
     {
+      "path": "historical_reference/step5a_build_pair_contrast_eval_wrsg_recovered.py",
+      "sha256": "47de0d0ae5c4e12e060d66e0082a90c386db8cf921d2588fa55ccc0208f6369c",
+      "size_bytes": 57888
+    },
+    {
       "path": "pyproject.toml",
       "sha256": "4ef92197b5315c7d596926187666224c5ffe863ccd4b8c2ecc37f0968d19c274",
       "size_bytes": 503
+    },
+    {
+      "path": "scripts/build_public_base_builder.py",
+      "sha256": "a8aa3543a79236c2aa323293805371e59e0918e35f48ef33905e369491a15718",
+      "size_bytes": 13424
     },
     {
       "path": "scripts/build_release_artifacts.py",
@@ -319,9 +384,29 @@
       "size_bytes": 7557
     },
     {
+      "path": "scripts/certify_base_builder_equivalence.py",
+      "sha256": "7703873891cc5ec93368689a429ea149a7112461370201c67c5914cf71818b96",
+      "size_bytes": 7763
+    },
+    {
+      "path": "scripts/certify_finegrained_equivalence.py",
+      "sha256": "e7bd31881a8e88bcc328c34e756d38295e602c60e3d6cdde1aa4c53052a53be7",
+      "size_bytes": 14841
+    },
+    {
+      "path": "scripts/certify_profile_equivalence.py",
+      "sha256": "3d19e1c5771e109804a262337976a52052055a3fae1c2c943b60142d9d204261",
+      "size_bytes": 14587
+    },
+    {
       "path": "scripts/certify_release.py",
       "sha256": "c9dd24bb4a51018f14042c1f714c4ae5eb7cb4aebbae4d5a77c49d07bda1b782",
       "size_bytes": 10326
+    },
+    {
+      "path": "scripts/certify_runtime_compatibility.py",
+      "sha256": "6940e7b7708ee65587ac754457d3d1dd4de2da9b78b5eaab2f99bae030b580e2",
+      "size_bytes": 6439
     },
     {
       "path": "scripts/certify_v76_release.py",
@@ -425,13 +510,33 @@
     },
     {
       "path": "src/archiguard/wrsg/__init__.py",
-      "sha256": "910deddc4ae91e3835ec06cca5e92d68dedae69f2172058ffe78981a2e1a8e6f",
-      "size_bytes": 173
+      "sha256": "69353a90825db7b24f35d354b274644d4bdb2ab48d6c965270b5c8de9aff6ef5",
+      "size_bytes": 637
+    },
+    {
+      "path": "src/archiguard/wrsg/base_builder.py",
+      "sha256": "1fab9013a84833918c77f04dead4adbfe6b30cdd565d383835d8e5a789a58ba4",
+      "size_bytes": 30564
+    },
+    {
+      "path": "src/archiguard/wrsg/finegrained.py",
+      "sha256": "f62b2113e844e3ce2fcb7fea70e767ce701b183ef7cfd4ce19e85fe983407c5b",
+      "size_bytes": 18881
     },
     {
       "path": "src/archiguard/wrsg/preprocessing.py",
       "sha256": "c33c15bc607e5b05b7bcb8016bab9c322424b05198072c9e3f08b3092c557b0d",
       "size_bytes": 22476
+    },
+    {
+      "path": "src/archiguard/wrsg/profile.py",
+      "sha256": "8179f305af440a53fdf52754699071ea31b12e3d2c7ad5db0b7bdc5ae6844c07",
+      "size_bytes": 12272
+    },
+    {
+      "path": "src/archiguard/wrsg/runtime.py",
+      "sha256": "228dafb30d5cd619d30f2f30c82a346826777cdafce46cc71c8c1a9be4fa45a8",
+      "size_bytes": 21528
     },
     {
       "path": "src/archiguard/wrsg/schema.py",
@@ -442,6 +547,11 @@
       "path": "tests/conftest.py",
       "sha256": "b7edbbb1a45c48b6e8f151676a3c61d27e70d5c956f9bb81107006239d03d1d4",
       "size_bytes": 171
+    },
+    {
+      "path": "tests/test_base_builder_smoke.py",
+      "sha256": "c54d3c877ee8034d96bdbe6dad2773540918e80a48704e16b83f64a641d58043",
+      "size_bytes": 1759
     },
     {
       "path": "tests/test_checkpoint.py",
@@ -459,9 +569,19 @@
       "size_bytes": 749
     },
     {
+      "path": "tests/test_finegrained_augmentation.py",
+      "sha256": "9349dec846ad9fbcea50accfad9600de7d16b4a0581bf42e367323b38389579b",
+      "size_bytes": 7269
+    },
+    {
       "path": "tests/test_graph_spec.py",
       "sha256": "bbee1f21587501667e95bc379609f50f1c7dffcd1029f5fe4b41ac8d8415f477",
       "size_bytes": 1035
+    },
+    {
+      "path": "tests/test_profile_augmentation.py",
+      "sha256": "13fa8f5dd48f15d55237c954a1dc649feb111e2e9b793d35b95492465d8c859e",
+      "size_bytes": 6653
     },
     {
       "path": "tests/test_public_validation_artifact.py",
@@ -479,6 +599,11 @@
       "size_bytes": 557
     },
     {
+      "path": "tests/test_runtime_augmentation.py",
+      "sha256": "73f187003728ff7057dcf072b682988a740bb5d04a771399662233ff320d801f",
+      "size_bytes": 5116
+    },
+    {
       "path": "tests/test_stage2_artifact.py",
       "sha256": "bc211f3f6de688a72655902646b3b79291202ee505af7d7ac0df15d3e8f9dfe2",
       "size_bytes": 956
@@ -486,7 +611,7 @@
   ],
   "formal_seed": 42,
   "formal_variant": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
-  "generated_at": "2026-09-21T05:58:07.464336+00:00",
+  "generated_at": "2026-09-22T07:30:08.606205+00:00",
   "policy": {
     "checkpoint_reserialized": false,
     "exact_historical_training_replay_certified": false,
