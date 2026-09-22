@@ -5,9 +5,17 @@ Weighted Repository Semantic Graph utilities used by ArchiGuard.
 from . import preprocessing
 from . import schema
 from .base_builder import build_base_graph
+from .runtime import (
+    apply_runtime_patch,
+    build_runtime_patch,
+    runtime_feature_vector,
+)
 
 __all__ = [
     "preprocessing",
     "schema",
     "build_base_graph",
+    "apply_runtime_patch",
+    "build_runtime_patch",
+    "runtime_feature_vector",
 ]

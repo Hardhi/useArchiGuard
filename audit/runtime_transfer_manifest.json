@@ -1,0 +1,36 @@
+{
+  "version": "archiguard_public_runtime_transfer_v1",
+  "files": [
+    {
+      "path": "src/archiguard/wrsg/runtime.py",
+      "sha256": "228dafb30d5cd619d30f2f30c82a346826777cdafce46cc71c8c1a9be4fa45a8",
+      "size": 21528
+    },
+    {
+      "path": "src/archiguard/wrsg/__init__.py",
+      "sha256": "11fbfea6e032da2ff5a2dc3c22f2677d6f017fbf3b5086c6312e16ec1daa30c6",
+      "size": 427
+    },
+    {
+      "path": "tests/test_runtime_augmentation.py",
+      "sha256": "73f187003728ff7057dcf072b682988a740bb5d04a771399662233ff320d801f",
+      "size": 5116
+    },
+    {
+      "path": "scripts/certify_runtime_compatibility.py",
+      "sha256": "6940e7b7708ee65587ac754457d3d1dd4de2da9b78b5eaab2f99bae030b580e2",
+      "size": 6439
+    },
+    {
+      "path": "audit/runtime_compatibility_report.json",
+      "sha256": "118c1508b3bb0fabe9076130759768c398f76227ed7a8d35a70aa4dbb4450a6f",
+      "size": 1232
+    },
+    {
+      "path": "audit/runtime_provenance.json",
+      "sha256": "48600afcdfd382b59306fba8f8a24fef90ae45561269afb449e85720797bed57",
+      "size": 639
+    }
+  ],
+  "status": "PASS"
+}
