@@ -1,0 +1,15 @@
+{
+  "version": "archiguard_public_runtime_provenance_v1",
+  "historical_source": "historical_reference/step5c_v4d_safe_multilang_runtime_expansion.py",
+  "historical_source_sha256": "cb227fc77e34ea178e7b10199b5c3e61e8aee7fca75d0b02d145c8cf8ada1f37",
+  "public_runtime": "src/archiguard/wrsg/runtime.py",
+  "public_runtime_sha256": "228dafb30d5cd619d30f2f30c82a346826777cdafce46cc71c8c1a9be4fa45a8",
+  "compatibility_report": "audit/runtime_compatibility_report.json",
+  "historical_runtime_feature_dim": 20,
+  "v76_runtime_feature_dim": 25,
+  "deterministic_hash_excludes": [
+    "elapsed_sec"
+  ],
+  "newline": "LF",
+  "status": "PASS"
+}
