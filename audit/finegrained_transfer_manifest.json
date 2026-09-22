@@ -1,0 +1,36 @@
+{
+  "version": "archiguard_public_finegrained_transfer_v1",
+  "files": [
+    {
+      "path": "src/archiguard/wrsg/finegrained.py",
+      "sha256": "f62b2113e844e3ce2fcb7fea70e767ce701b183ef7cfd4ce19e85fe983407c5b",
+      "size": 18881
+    },
+    {
+      "path": "src/archiguard/wrsg/__init__.py",
+      "sha256": "18fa05a772d94ca48dc37a1b9c7c1f4697d3feec02066a87f9975421e29b6d3e",
+      "size": 511
+    },
+    {
+      "path": "tests/test_finegrained_augmentation.py",
+      "sha256": "9349dec846ad9fbcea50accfad9600de7d16b4a0581bf42e367323b38389579b",
+      "size": 7269
+    },
+    {
+      "path": "scripts/certify_finegrained_equivalence.py",
+      "sha256": "e7bd31881a8e88bcc328c34e756d38295e602c60e3d6cdde1aa4c53052a53be7",
+      "size": 14841
+    },
+    {
+      "path": "audit/finegrained_equivalence_report.json",
+      "sha256": "32fd643d7826a96196d1f2fd0f283bc98f52577071297bd1047347f9f569ec0b",
+      "size": 2380
+    },
+    {
+      "path": "audit/finegrained_provenance.json",
+      "sha256": "a0e5f7c2ce166fda54892b79a94f5921930c6489e38082abf1d1140b8a0fb132",
+      "size": 1089
+    }
+  ],
+  "status": "PASS"
+}

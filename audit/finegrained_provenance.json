@@ -1,0 +1,19 @@
+{
+  "version": "archiguard_public_finegrained_provenance_v1",
+  "historical_source": "historical_reference/step5h_finegrained_full_optimization.py",
+  "historical_source_sha256": "89ea2b0f1e981ab89359c1c5cef9d0a2dfa4b13c37b46d9da3bc4552a413fd05",
+  "public_module": "src/archiguard/wrsg/finegrained.py",
+  "public_module_sha256": "f62b2113e844e3ce2fcb7fea70e767ce701b183ef7cfd4ce19e85fe983407c5b",
+  "test_suite": "tests/test_finegrained_augmentation.py",
+  "test_suite_sha256": "9349dec846ad9fbcea50accfad9600de7d16b4a0581bf42e367323b38389579b",
+  "certifier": "scripts/certify_finegrained_equivalence.py",
+  "certifier_sha256": "e7bd31881a8e88bcc328c34e756d38295e602c60e3d6cdde1aa4c53052a53be7",
+  "equivalence_report": "audit/finegrained_equivalence_report.json",
+  "equivalence_report_sha256": "32fd643d7826a96196d1f2fd0f283bc98f52577071297bd1047347f9f569ec0b",
+  "finegrained_node_type_count": 8,
+  "historical_finegrained_edge_count": 16,
+  "profile_edges_deferred": true,
+  "generation_policy": "sha256_certified_historical_core_extraction",
+  "newline": "LF",
+  "status": "PASS"
+}
