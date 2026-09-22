@@ -1,0 +1,47 @@
+{
+  "certified_components": {
+    "src/archiguard/wrsg/base_builder.py": "1fab9013a84833918c77f04dead4adbfe6b30cdd565d383835d8e5a789a58ba4",
+    "src/archiguard/wrsg/finegrained.py": "f62b2113e844e3ce2fcb7fea70e767ce701b183ef7cfd4ce19e85fe983407c5b",
+    "src/archiguard/wrsg/preprocessing.py": "c33c15bc607e5b05b7bcb8016bab9c322424b05198072c9e3f08b3092c557b0d",
+    "src/archiguard/wrsg/profile.py": "8179f305af440a53fdf52754699071ea31b12e3d2c7ad5db0b7bdc5ae6844c07",
+    "src/archiguard/wrsg/runtime.py": "228dafb30d5cd619d30f2f30c82a346826777cdafce46cc71c8c1a9be4fa45a8",
+    "src/archiguard/wrsg/schema.py": "0f20beb529add20665b892f4719bdc47cd64dc9a2ac0997b80023751a416a12d"
+  },
+  "checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+  "files": [
+    {
+      "path": "src/archiguard/wrsg/builder.py",
+      "sha256": "6a2b50d56e18cdea1e388529720bd983301fde6eea7dcb0b5cc429778b8b2a1a",
+      "size": 5699
+    },
+    {
+      "path": "src/archiguard/wrsg/__init__.py",
+      "sha256": "018961e9ab52bf9de04496a4a6e1d3b8ff3af3bda5b26a4c310cfeda09bdac60",
+      "size": 830
+    },
+    {
+      "path": "tests/test_complete_wrsg_builder.py",
+      "sha256": "3b0fd2e86962184944970c8b7249828642f24abe33e2eb88d856a331b087537f",
+      "size": 6387
+    },
+    {
+      "path": "scripts/certify_complete_wrsg.py",
+      "sha256": "398b18eb423d0e904db4c621a2d2912d4b268f3a4a903377b2b010a70b50ca77",
+      "size": 13096
+    },
+    {
+      "path": "README.md",
+      "sha256": "ee960840de8e438945410036c0c35b7c1fd2ce65a3ccbf63c048db93be819643",
+      "size": 6605
+    }
+  ],
+  "generation_policy": "composed_hash_certified_public_stages",
+  "report": {
+    "path": "audit/complete_wrsg_report.json",
+    "sha256": "fe636a121ca8ef2955e5109e37ec7caf03041ff8ca350d0426c6d405322e0f68",
+    "size": 3175
+  },
+  "status": "PASS",
+  "trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+  "version": "archiguard_complete_wrsg_provenance_v1"
+}

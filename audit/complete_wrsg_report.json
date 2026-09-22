@@ -1,0 +1,141 @@
+{
+  "checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+  "checks": {
+    "all_six_modes_strict_forward_finite": true,
+    "checkpoint_sha256_exact": true,
+    "checkpoint_spec_exact": true,
+    "component_hashes_exact": true,
+    "deterministic": true,
+    "frozen_114_model_edge_types": true,
+    "frozen_schema_exact": true,
+    "no_label_or_dataset_leakage": true,
+    "no_model_modification": true,
+    "no_training": true,
+    "pytest": true,
+    "raw_18_node_types": true,
+    "raw_57_forward_edge_types": true,
+    "raw_schema_exact": true,
+    "runtime_patch_20d_before_preprocessing": true,
+    "trainer_sha256_exact": true
+  },
+  "frozen_schema": {
+    "edge_set_exact": true,
+    "model_edge_types": 114,
+    "node_dims_exact": true,
+    "node_types": 18
+  },
+  "modes": [
+    {
+      "binary_logits_shape": [
+        1,
+        2
+      ],
+      "finite": true,
+      "numeric_features": 7,
+      "prepared_edge_types": 114,
+      "prepared_node_types": 18,
+      "profile_mode": "profile",
+      "robustness_logits_shape": [
+        1,
+        3
+      ],
+      "runtime_mode": "full"
+    },
+    {
+      "binary_logits_shape": [
+        1,
+        2
+      ],
+      "finite": true,
+      "numeric_features": 7,
+      "prepared_edge_types": 114,
+      "prepared_node_types": 18,
+      "profile_mode": "profile",
+      "robustness_logits_shape": [
+        1,
+        3
+      ],
+      "runtime_mode": "strong_only"
+    },
+    {
+      "binary_logits_shape": [
+        1,
+        2
+      ],
+      "finite": true,
+      "numeric_features": 7,
+      "prepared_edge_types": 114,
+      "prepared_node_types": 18,
+      "profile_mode": "profile",
+      "robustness_logits_shape": [
+        1,
+        3
+      ],
+      "runtime_mode": "none"
+    },
+    {
+      "binary_logits_shape": [
+        1,
+        2
+      ],
+      "finite": true,
+      "numeric_features": 7,
+      "prepared_edge_types": 80,
+      "prepared_node_types": 18,
+      "profile_mode": "no_profile",
+      "robustness_logits_shape": [
+        1,
+        3
+      ],
+      "runtime_mode": "full"
+    },
+    {
+      "binary_logits_shape": [
+        1,
+        2
+      ],
+      "finite": true,
+      "numeric_features": 7,
+      "prepared_edge_types": 80,
+      "prepared_node_types": 18,
+      "profile_mode": "no_profile",
+      "robustness_logits_shape": [
+        1,
+        3
+      ],
+      "runtime_mode": "strong_only"
+    },
+    {
+      "binary_logits_shape": [
+        1,
+        2
+      ],
+      "finite": true,
+      "numeric_features": 7,
+      "prepared_edge_types": 80,
+      "prepared_node_types": 18,
+      "profile_mode": "no_profile",
+      "robustness_logits_shape": [
+        1,
+        3
+      ],
+      "runtime_mode": "none"
+    }
+  ],
+  "pytest": {
+    "passed": true,
+    "returncode": 0,
+    "summary": [
+      "12 passed in 1.30s"
+    ]
+  },
+  "raw_schema": {
+    "forward_edge_set_exact": true,
+    "forward_edge_types": 57,
+    "node_set_exact": true,
+    "node_types": 18
+  },
+  "status": "PASS",
+  "trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
+  "version": "archiguard_complete_wrsg_certification_v1"
+}

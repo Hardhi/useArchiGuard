@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "path": "src/archiguard/wrsg/builder.py",
+      "sha256": "6a2b50d56e18cdea1e388529720bd983301fde6eea7dcb0b5cc429778b8b2a1a",
+      "size": 5699
+    },
+    {
+      "path": "src/archiguard/wrsg/__init__.py",
+      "sha256": "018961e9ab52bf9de04496a4a6e1d3b8ff3af3bda5b26a4c310cfeda09bdac60",
+      "size": 830
+    },
+    {
+      "path": "tests/test_complete_wrsg_builder.py",
+      "sha256": "3b0fd2e86962184944970c8b7249828642f24abe33e2eb88d856a331b087537f",
+      "size": 6387
+    },
+    {
+      "path": "scripts/certify_complete_wrsg.py",
+      "sha256": "398b18eb423d0e904db4c621a2d2912d4b268f3a4a903377b2b010a70b50ca77",
+      "size": 13096
+    },
+    {
+      "path": "README.md",
+      "sha256": "ee960840de8e438945410036c0c35b7c1fd2ce65a3ccbf63c048db93be819643",
+      "size": 6605
+    },
+    {
+      "path": "audit/complete_wrsg_report.json",
+      "sha256": "fe636a121ca8ef2955e5109e37ec7caf03041ff8ca350d0426c6d405322e0f68",
+      "size": 3175
+    },
+    {
+      "path": "audit/complete_wrsg_provenance.json",
+      "sha256": "074eefa0c2c97023ba7075372efe76343945dcc4d2242a7d37d2bc2330ed71b1",
+      "size": 1992
+    }
+  ],
+  "status": "PASS",
+  "version": "archiguard_complete_wrsg_transfer_v1"
+}
