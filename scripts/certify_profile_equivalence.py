@@ -30,6 +30,10 @@ REPORT_PATH = ROOT / "audit/profile_equivalence_report.json"
 PROVENANCE_PATH = ROOT / "audit/profile_provenance.json"
 TRANSFER_PATH = ROOT / "audit/profile_transfer_manifest.json"
 PROFILE_NODE = "step5s_runtime_profile"
+EXPECTED_HISTORICAL_SHA256 = (
+    "8afa90b3e9b068cf5916bc12d61914d8"
+    "4d3b348e86b7cf4d3c331c3bb41cae80"
+)
 
 
 def sha256(path: Path) -> str:
@@ -263,6 +267,12 @@ def main() -> None:
     if not HISTORICAL_PATH.is_file():
         raise SystemExit(f"missing historical source: {HISTORICAL_PATH}")
 
+    historical_sha256 = sha256(HISTORICAL_PATH)
+    if historical_sha256 != EXPECTED_HISTORICAL_SHA256:
+        raise SystemExit(
+            "historical v95i source SHA256 does not match the certified source"
+        )
+
     historical = import_historical()
     cases = [
         {
@@ -316,7 +326,7 @@ def main() -> None:
     report = {
         "version": "archiguard_public_profile_equivalence_v1",
         "historical_source": HISTORICAL_PATH.relative_to(ROOT).as_posix(),
-        "historical_source_sha256": sha256(HISTORICAL_PATH),
+        "historical_source_sha256": historical_sha256,
         "public_module": PUBLIC_PATH.relative_to(ROOT).as_posix(),
         "public_module_sha256": sha256(PUBLIC_PATH),
         "profile_dimension": 48,
@@ -334,7 +344,7 @@ def main() -> None:
     provenance = {
         "version": "archiguard_public_profile_provenance_v1",
         "historical_source": HISTORICAL_PATH.relative_to(ROOT).as_posix(),
-        "historical_source_sha256": sha256(HISTORICAL_PATH),
+        "historical_source_sha256": historical_sha256,
         "public_module": PUBLIC_PATH.relative_to(ROOT).as_posix(),
         "public_module_sha256": sha256(PUBLIC_PATH),
         "test_suite": TEST_PATH.relative_to(ROOT).as_posix(),
@@ -345,7 +355,7 @@ def main() -> None:
         "equivalence_report_sha256": sha256(REPORT_PATH),
         "profile_dimension": 48,
         "historical_profile_forward_edge_count": 17,
-        "generation_policy": "sha256_recorded_historical_core_extraction",
+        "generation_policy": "sha256_certified_historical_core_extraction",
         "newline": "LF",
         "status": "PASS" if all_passed else "FAIL",
     }

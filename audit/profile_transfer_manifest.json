@@ -18,18 +18,18 @@
     },
     {
       "path": "scripts/certify_profile_equivalence.py",
-      "sha256": "0ca4d998a3b9bd2f04be2d74d213628972f03c5a0da04a5e07678dc3944b2d66",
-      "size": 14266
+      "sha256": "3d19e1c5771e109804a262337976a52052055a3fae1c2c943b60142d9d204261",
+      "size": 14587
     },
     {
       "path": "audit/profile_equivalence_report.json",
-      "sha256": "1241365e0cd6b5a73e4deeab00006165121dd95b2d45b88b07ce576288a6519b",
+      "sha256": "f006d441c65d9dc4e1630e22a95d4f88aa11c0d5130c606d5ca01b7f85dbb0d5",
       "size": 3376
     },
     {
       "path": "audit/profile_provenance.json",
-      "sha256": "984ecacf32ac71238c1d65fb57b5d045a39389ae36d55d4c7fc8eea57811b389",
-      "size": 1044
+      "sha256": "b5fbe804e5129d59c94d63172fe066d0c98e4a65994bda4d33a97d953cdb0c69",
+      "size": 1045
     }
   ],
   "status": "PASS"
