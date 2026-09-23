@@ -1,0 +1,42 @@
+{
+  "benchmark_data_required_for_certification": false,
+  "checks": {
+    "dimension_counts_exact": true,
+    "formal_mock_prohibition_frozen": true,
+    "frozen_counts_exact": true,
+    "ground_truth_freeze_boundary_frozen": true,
+    "llama_identity_exact": true,
+    "model_path_environment_exact": true,
+    "no_forbidden_binary_assets_tracked": true,
+    "no_generated_run_assets_tracked": true,
+    "no_private_absolute_paths": true,
+    "offline_workflow_tested": true,
+    "protected_archive_not_tracked": true,
+    "public_files_complete": true,
+    "three_arms_exact": true,
+    "unit_tests_pass": true
+  },
+  "formal_ground_truth_read": false,
+  "frozen_counts": {
+    "base_rows": 4299,
+    "deterministic_records": 5842,
+    "full_agent_records": 2756,
+    "ground_truth_items": 8419,
+    "item_predictions": 50514,
+    "new_model_item_calls": 40298,
+    "score_records": 24948,
+    "scoring_variant_rows": 8316,
+    "variant_artifacts": 8598,
+    "variant_items": 16838
+  },
+  "ground_truth_opened_during_certification": "synthetic_demo_only",
+  "model_weights_required_for_certification": false,
+  "status": "PASS",
+  "unit_tests": {
+    "errors": 0,
+    "failures": 0,
+    "framework": "unittest",
+    "tests_run": 2
+  },
+  "version": "archiguard_codecriticbench_reproduction_certification_v1"
+}

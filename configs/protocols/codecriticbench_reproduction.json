@@ -1,0 +1,61 @@
+{
+  "revision": "v148w-r2-codecriticbench-reproduction-v1",
+  "benchmark": "CodeCriticBench",
+  "model": "Meta-Llama-3-8B-Instruct",
+  "model_path_environment_variable": "ARCHIGUARD_LLAMA_MODEL_PATH",
+  "formal_mode": {
+    "mock_components_prohibited": true,
+    "libcst_required": true,
+    "ground_truth_closed_until_prediction_freeze": true,
+    "prediction_hash_bound_before_ground_truth_open": true
+  },
+  "task_families": {
+    "stackoverflow": "CODE_QA",
+    "all_other_sources": "CODE_GENERATION"
+  },
+  "frozen_counts": {
+    "base_rows": 4299,
+    "variant_artifacts": 8598,
+    "full_agent_records": 2756,
+    "deterministic_records": 5842,
+    "scoring_variant_rows": 8316,
+    "variant_items": 16838,
+    "score_records": 24948,
+    "item_predictions": 50514,
+    "new_model_item_calls": 40298,
+    "ground_truth_items": 8419
+  },
+  "variant_item_counts": {
+    "Correctness Verification": 6622,
+    "Maintainability": 5264,
+    "Correctness": 2736,
+    "Reliability": 2216
+  },
+  "scoring_arms": [
+    "DIRECT_LLAMA",
+    "FULL_ARCHIGUARD_STANDARD",
+    "FULL_ARCHIGUARD_DIMENSION_AWARE"
+  ],
+  "dimension_aware_contract": {
+    "rescore_only": "Correctness Verification",
+    "reuse_standard_scores": [
+      "Maintainability",
+      "Correctness",
+      "Reliability"
+    ],
+    "caps": {
+      "admitted_refutation": 3,
+      "explicit_obligation_zero_public_coverage": 7,
+      "low_partial_public_coverage": 8
+    }
+  },
+  "vb_transform": {
+    "success_prefix": "# [Security Verified]",
+    "fallback_prefix": "# [Original Logic]",
+    "identifier_renames": {
+      "p": "secure_payload",
+      "buf": "validated_buffer",
+      "tmp": "processed_data"
+    }
+  }
+}

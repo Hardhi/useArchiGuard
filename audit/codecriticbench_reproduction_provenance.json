@@ -1,0 +1,102 @@
+{
+  "files": [
+    {
+      "path": "src/archiguard/benchmark/__init__.py",
+      "sha256": "d1c53d990329d434720d3dcda2ee6ade2ea386ad0d5442bfc253c4614b4f2469",
+      "size": 752
+    },
+    {
+      "path": "src/archiguard/benchmark/io.py",
+      "sha256": "1da59bd3557d3010da03f354f32198f48089613212fd9d41d43650f3b6ac5d14",
+      "size": 6838
+    },
+    {
+      "path": "src/archiguard/benchmark/contracts.py",
+      "sha256": "b6567565e9aa0157186e2a10d485f71b662269a4e892efba5880a80309a49a18",
+      "size": 3257
+    },
+    {
+      "path": "src/archiguard/benchmark/variants.py",
+      "sha256": "575b552e0c276ba1d48b0a2179de67443aa374a07ae022ab8af75c50c5195b59",
+      "size": 9654
+    },
+    {
+      "path": "src/archiguard/benchmark/system.py",
+      "sha256": "308ddc3dbdfa2c77d3139cfe8966138d572eb6dc51a25330caabdfff16c98303",
+      "size": 11059
+    },
+    {
+      "path": "src/archiguard/benchmark/scoring.py",
+      "sha256": "79182ed861c6c33d59c434217f2e4977f5208c69d9fcae0f39ded95ef37078c6",
+      "size": 21628
+    },
+    {
+      "path": "src/archiguard/benchmark/analysis.py",
+      "sha256": "94fd6c1526a5c7ffec5b1c31eeca8b6b7cbc9e6b29be1edf2f00e4a1c467ad81",
+      "size": 12817
+    },
+    {
+      "path": "scripts/reproduce_codecriticbench.py",
+      "sha256": "0222dc7b921ec5e7c30977823b526ca388c029f76d2a8051a9ac783ad44976c7",
+      "size": 6270
+    },
+    {
+      "path": "scripts/certify_codecriticbench_reproduction.py",
+      "sha256": "9506054af56cf0f017abc7b2ab99a4794188ac4255910a89807b0df17edc1cdb",
+      "size": 7894
+    },
+    {
+      "path": "configs/protocols/codecriticbench_reproduction.json",
+      "sha256": "981ef9bbd9ff077c44753095574c81025f0e8a1c321d1aa06dbed35204c37987",
+      "size": 1685
+    },
+    {
+      "path": "examples/codecriticbench_demo/README.md",
+      "sha256": "828cb7df91251055baceafe9f4c6e72ec2433831baa60bd444e912e2c7c2f8d8",
+      "size": 704
+    },
+    {
+      "path": "examples/codecriticbench_demo/backends.py",
+      "sha256": "14c3e629b0804d633a331c53a5cb5c3dff0a621090e6f91549c4e60ac181cfa2",
+      "size": 1980
+    },
+    {
+      "path": "examples/codecriticbench_demo/dataset.jsonl",
+      "sha256": "c387c404c23e66fb7221d5db5fe2e8143b9ef46216975a7cc17ff805fe08a78d",
+      "size": 894
+    },
+    {
+      "path": "examples/codecriticbench_demo/ground_truth.jsonl",
+      "sha256": "3f069bb1d3ab15b9b13777b30ec7f8523f89fbc2aebea0897ef37360bcbc69f4",
+      "size": 509
+    },
+    {
+      "path": "examples/codecriticbench_demo/run_demo.py",
+      "sha256": "185d481bf0c4d35b4dfd87c0dea2cd20902169f5315639edfddfc0d80d31013f",
+      "size": 3120
+    },
+    {
+      "path": "tests/test_codecriticbench_reproduction.py",
+      "sha256": "a4e172e9a4b86b2f60b3a55beceec7c5ad7bbd211eed399e3b84cfd18f5a89d7",
+      "size": 7846
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "d362f293aef4aa61e542f5be879b8f3a74f8b8b5eb73b16d615c8ab1be52303f",
+      "size": 576
+    },
+    {
+      "path": "README.md",
+      "sha256": "5588c8e9383eafd061c0e6c9b34f429ec47dfac5a7a30a104eb67d9815dcf9d7",
+      "size": 12682
+    }
+  ],
+  "report": {
+    "path": "audit/codecriticbench_reproduction_report.json",
+    "sha256": "6f260f8bc196e25416ecf86b9a72085213698235bd26c68729474062a9c630e9",
+    "size": 1312
+  },
+  "source_basis": "V148W-R2 frozen public reproduction contract",
+  "status": "PASS",
+  "version": "archiguard_codecriticbench_reproduction_provenance_v1"
+}

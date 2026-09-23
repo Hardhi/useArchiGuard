@@ -77,8 +77,8 @@
     },
     {
       "path": "scripts/certify_agent_controller_scorer.py",
-      "sha256": "272eb77ba46a68391036984c8aa09a84f872fce0ca9aac7caaea2818ac032238",
-      "size": 6196
+      "sha256": "3e0bc4f6d7a0cccc410aeefbf41a8fe33afe315cfe0f45c31b980b9c19f0706f",
+      "size": 6372
     },
     {
       "path": "scripts/verify_local_llama.py",
@@ -87,8 +87,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "39a76e2fa2f68244aa7d46ad78a20d086d5c55c8457419a3eaa0768b63cc768b",
-      "size": 8952
+      "sha256": "5588c8e9383eafd061c0e6c9b34f429ec47dfac5a7a30a104eb67d9815dcf9d7",
+      "size": 12682
     }
   ],
   "report": {

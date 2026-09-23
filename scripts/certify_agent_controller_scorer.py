@@ -18,6 +18,12 @@ if str(SRC) not in sys.path:
 
 REPORT_PATH = ROOT / "audit" / "agent_controller_scorer_report.json"
 PROVENANCE_PATH = ROOT / "audit" / "agent_controller_scorer_provenance.json"
+PROTOCOL_NAMES = (
+    "v148w_public_protocol.json",
+    "scoring_protocol.json",
+    "codecriticbench_dimensions.json",
+    "llama3_model_manifest.json",
+)
 PUBLIC_FILES = (
     "src/archiguard/llama.py",
     "src/archiguard/pipeline.py",
@@ -77,8 +83,10 @@ def main() -> None:
     from archiguard.scoring import LABEL_TO_SCORE, TASK_DIMENSIONS
 
     protocols = {
-        path.name: json.loads(path.read_text(encoding="utf-8"))
-        for path in (ROOT / "configs" / "protocols").glob("*.json")
+        name: json.loads(
+            (ROOT / "configs" / "protocols" / name).read_text(encoding="utf-8")
+        )
+        for name in PROTOCOL_NAMES
     }
     combined_text = "\n".join(
         (ROOT / relative).read_text(encoding="utf-8") for relative in RUNTIME_FILES

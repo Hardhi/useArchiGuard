@@ -19,6 +19,9 @@ llama = [
     "transformers>=4.40",
     "accelerate>=0.29",
 ]
+benchmark = [
+    "libcst>=1.0",
+]
 
 [tool.setuptools]
 package-dir = {"" = "src"}

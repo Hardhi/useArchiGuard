@@ -170,6 +170,14 @@ EXCLUDED_DIR_NAMES = {
     ".venv",
     "venv",
     "env",
+    "runs",
+    "server_runs",
+    "model_weights",
+    "private_data",
+    "score_shards",
+    "shards",
+    "state",
+    "output",
 
 }
 
@@ -178,6 +186,9 @@ EXCLUDED_FILE_SUFFIXES = {
 
     ".pyc",
     ".pyo",
+    ".zip",
+    ".safetensors",
+    ".bin",
 
 }
 

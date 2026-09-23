@@ -129,6 +129,97 @@ The complete offline contract certification is:
 python scripts/certify_agent_controller_scorer.py
 ```
 
+## CodeCriticBench reproduction
+
+The public V148W-R2 workflow is implemented as a sequence of independently
+audited stages. It creates VR/VB pairs, runs the ArchiGuard system, produces the
+three benchmark-aligned scoring arms, freezes every prediction, and only then
+permits ground truth to be opened. The formal model is
+`Meta-Llama-3-8B-Instruct`, loaded locally through
+`ARCHIGUARD_LLAMA_MODEL_PATH`.
+
+The frozen formal counts are:
+
+- 4,299 base rows and 8,598 VR/VB artifacts
+- 2,756 full-agent and 5,842 deterministic system records
+- 8,316 scoring rows and 16,838 variant checklist items
+- 24,948 three-arm records and 50,514 item predictions
+- 40,298 new model item calls and 8,419 ground-truth items
+
+The three arms are `DIRECT_LLAMA`, `FULL_ARCHIGUARD_STANDARD`, and
+`FULL_ARCHIGUARD_DIMENSION_AWARE`. The dimension-aware arm rescores only
+Correctness Verification. It reuses the Standard scores item-for-item for
+Maintainability, Correctness, and Reliability, and applies the frozen 3/7/8
+caps only under their specified conditions.
+
+Install the formal extras and verify the local model before starting:
+
+```bash
+python -m pip install -e ".[benchmark,llama]" --no-build-isolation
+export ARCHIGUARD_LLAMA_MODEL_PATH=/path/to/Meta-Llama-3-8B-Instruct
+python scripts/verify_local_llama.py
+```
+
+Use a new workspace for each run. A workspace becomes permanently analysis-only
+after ground truth is opened. The dataset, route/contract records, checklist
+coverage, ground truth, model weights, shard outputs, and generated reports stay
+outside Git.
+
+```bash
+WORKSPACE=/path/to/fresh/codecriticbench-run
+DATASET=/path/to/codecriticbench.jsonl
+ROUTES=/path/to/paired_routes_no_target.jsonl
+COVERAGE=/path/to/cv_coverage_no_target.jsonl
+GROUND_TRUTH=/path/to/ground_truth.jsonl
+
+python scripts/reproduce_codecriticbench.py prepare \
+  --dataset "$DATASET" --workspace "$WORKSPACE" --formal
+
+for i in $(seq 0 15); do
+  python scripts/reproduce_codecriticbench.py system-shard \
+    --workspace "$WORKSPACE" --routes "$ROUTES" \
+    --executor-factory project.executor:create_executor \
+    --shard-index "$i" --shard-count 16 --formal
+done
+
+python scripts/reproduce_codecriticbench.py merge-system \
+  --workspace "$WORKSPACE" --shard-count 16 --formal
+
+for i in $(seq 0 15); do
+  python scripts/reproduce_codecriticbench.py score-shard \
+    --workspace "$WORKSPACE" --coverage "$COVERAGE" \
+    --shard-index "$i" --shard-count 16 --formal
+done
+
+python scripts/reproduce_codecriticbench.py merge-scores \
+  --workspace "$WORKSPACE" --shard-count 16 --formal
+python scripts/reproduce_codecriticbench.py authorize-ground-truth \
+  --workspace "$WORKSPACE" --formal
+python scripts/reproduce_codecriticbench.py analyze \
+  --workspace "$WORKSPACE" --ground-truth "$GROUND_TRUTH" --formal
+```
+
+`ROUTES` is a target-blind JSONL file keyed by prepared `sample_id`. Each
+record binds `artifact_sha256`, selects `FULL_AGENT` or
+`DETERMINISTIC_CONTRACT`, and carries the frozen `routes` field used for
+candidate discovery. The full-agent executor factory returns the public
+`EvidenceExecutor` adapter for the reviewer's sandbox. Formal mode rejects
+mock Agent, executor, route, and scoring components, requires all 6,622
+Correctness Verification coverage records, and validates every frozen count.
+
+For an offline smoke reproduction that needs neither model weights nor
+benchmark data:
+
+```bash
+python examples/codecriticbench_demo/run_demo.py --workspace /tmp/archiguard-demo
+python scripts/certify_codecriticbench_reproduction.py
+```
+
+The exact contract is frozen in
+`configs/protocols/codecriticbench_reproduction.json`. The certification writes
+`audit/codecriticbench_reproduction_report.json` and
+`audit/codecriticbench_reproduction_provenance.json`.
+
 ## Repository and server are separate
 
 The Git repository can be maintained on a local computer while the large WRSG
@@ -291,5 +382,5 @@ public historical-replay mode remains disabled.
 ## Development roadmap
 
 Completed public stages are the frozen V76 HGT release, WRSG preprocessing and
-schema, complete WRSG construction, and Lead/Review + Controller + Scorer. The
-next stage is the end-to-end CodeCriticBench reproduction scripts and examples.
+schema, complete WRSG construction, Lead/Review + Controller + Scorer, and the
+end-to-end CodeCriticBench reproduction scripts and examples.
