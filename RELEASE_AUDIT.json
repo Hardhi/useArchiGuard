@@ -1,54 +1,47 @@
 {
-  "checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+  "status": "PASS",
+  "generated_at_utc": "2026-09-23T15:07:34.354602+00:00",
   "checks": {
-    "checkpoint_not_lfs_pointer": true,
+    "sha256s_exists": true,
+    "manifest_exists": true,
+    "checkpoint_exists": true,
+    "stage1_exists": true,
+    "stage2_exists": true,
+    "stage2_summary_exists": true,
+    "pyproject_exists": true,
+    "verify_checkpoint_script_exists": true,
+    "build_manifest_script_exists": true,
     "checkpoint_sha256_exact": true,
-    "graph_spec_present": true,
-    "manifest_present": true,
-    "manifest_self_verification": true,
-    "metrics_present": true,
-    "model_manifest_present": true,
-    "pyproject_present": true,
-    "readme_present": true,
-    "release_checkpoint_exists": true,
-    "release_root_exists": true,
-    "sha256sums_present": true,
-    "stage1_certified": true,
+    "stage2_status_pass": true,
     "stage2_all_passed": true,
-    "stage2_certified": true,
-    "trainer_exists": true,
-    "trainer_sha256_exact": true,
-    "training_log_present": true,
-    "variant_plan_present": true
+    "stage2_validation_count_exact": true,
+    "stage2_threshold_exact": true,
+    "stage2_val_score_exact": true,
+    "sha256sum_missing_files_zero": true,
+    "sha256sum_hash_mismatches_zero": true,
+    "manifest_file_count_exact": true,
+    "manifest_paths_match_sha256s": true,
+    "manifest_hashes_match_sha256s": true
   },
-  "formal_variant": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
-  "generated_at": "2026-09-22T08:33:20.037828+00:00",
-  "root_manifest": {
-    "file_count": 127,
-    "verification_failures": 0
-  },
-  "stage1": {
-    "status": "PASS",
-    "summary_path": "artifacts/v76/stage1/audit/stage1_summary.json"
+  "checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
+  "checkpoint": {
+    "path": "checkpoints/wrsg_hgt_v76_seed42.pt",
+    "sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459"
   },
   "stage2": {
-    "all_passed": true,
     "status": "PASS",
-    "summary_path": "artifacts/v76/stage2/audit/stage2_summary.json"
+    "all_passed": true,
+    "validation_count": 1812,
+    "threshold": 0.57,
+    "val_score": 0.8537332684758019
   },
-  "status": "PASS",
-  "trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
-  "v76_checkpoint": {
-    "exists": true,
-    "git_lfs_pointer": false,
-    "path": "checkpoints/wrsg_hgt_v76_seed42.pt",
-    "sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
-    "size_bytes": 20586307
+  "sha256s": {
+    "file_count": 148,
+    "missing_files": [],
+    "hash_mismatches": []
   },
-  "v76_trainer": {
-    "exists": true,
-    "path": "artifacts/v76/stage1/original/step5s_c_clean_masked_runtime_hgt_trainer.py",
-    "sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
-    "size_bytes": 92537
+  "manifest": {
+    "file_count": 148,
+    "hash_mismatches": []
   }
 }

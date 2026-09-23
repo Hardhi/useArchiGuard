@@ -1,7 +1,7 @@
 {
   "exact_v76_checkpoint_sha256": "15c0865a34ee48502df7fb5e7f7b26039ef38950a17be8d5d382cf9592ef7459",
   "exact_v76_trainer_sha256": "d35ad3bdd5d8149ceea7f1842f1585e5a747b758c376836b5c33af92a26efee8",
-  "file_count": 127,
+  "file_count": 148,
   "files": [
     {
       "path": ".gitattributes",
@@ -10,8 +10,8 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "bfe5ec469145eacbccbb26e76fb8f39e25b95cb52f3bdd3e24f4016aa5c63ad7",
-      "size_bytes": 219
+      "sha256": "1e941615815ca19019e42a78d8d83e2d5cbc9a6e56ff26af6ed68edd4f3f0209",
+      "size_bytes": 325
     },
     {
       "path": "MODEL_MANIFEST.md",
@@ -20,8 +20,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "ee960840de8e438945410036c0c35b7c1fd2ce65a3ccbf63c048db93be819643",
-      "size_bytes": 6605
+      "sha256": "39a76e2fa2f68244aa7d46ad78a20d086d5c55c8457419a3eaa0768b63cc768b",
+      "size_bytes": 8952
     },
     {
       "path": "artifacts/v76/public_validation/README.md",
@@ -194,6 +194,11 @@
       "size_bytes": 1699
     },
     {
+      "path": "artifacts/v76/stage2/SHA256SUMS.txt",
+      "sha256": "85d5634cf28d0a838bb2bfafe7f1e5925ff836a768e57cf5fcff374b3f3f3de9",
+      "size_bytes": 1018
+    },
+    {
       "path": "artifacts/v76/stage2/audit/cuda_numerical_equivalence.json",
       "sha256": "bbb726493d3085938145fb12e43734a918de09a3dae0c3ca35a1fa9c53a182a7",
       "size_bytes": 1606
@@ -244,6 +249,11 @@
       "size_bytes": 1713
     },
     {
+      "path": "artifacts/v76/wrsg/SHA256SUMS.txt",
+      "sha256": "02ebc5de17c1e5a0e6b1a2750bf4d6b986f834520e447d61813de1420fd6b09c",
+      "size_bytes": 1150
+    },
+    {
       "path": "artifacts/v76/wrsg/audit/historical_reference_inventory.json",
       "sha256": "8cf73aeb427ac0e4a68fad2fde1d8d7f0926a70fb148278cfcf28a5339a840f5",
       "size_bytes": 4709
@@ -272,6 +282,16 @@
       "path": "artifacts/v76/wrsg/reference/v76_preprocessing_reference.txt",
       "sha256": "564ceb9de587a9a2b49b1122670c5cb3d4c5ebbd40116b8e33d90f914d3ea85b",
       "size_bytes": 15576
+    },
+    {
+      "path": "audit/agent_controller_scorer_provenance.json",
+      "sha256": "bce8eabe2a181c657619770d498437e193150ca4344f5618a5f538fe973ba8c2",
+      "size_bytes": 3388
+    },
+    {
+      "path": "audit/agent_controller_scorer_report.json",
+      "sha256": "7b5c761deb44c42de40ac6b81b9e368ee7fe1ec25c70c8c098afe592bd624292",
+      "size_bytes": 930
     },
     {
       "path": "audit/base_builder_equivalence_report.json",
@@ -359,6 +379,26 @@
       "size_bytes": 1070
     },
     {
+      "path": "configs/protocols/codecriticbench_dimensions.json",
+      "sha256": "fdbb6e8f2bbd7a2c80da5bbb59e5c1896c324d2c4dfb897a7318933042b68108",
+      "size_bytes": 2345
+    },
+    {
+      "path": "configs/protocols/llama3_model_manifest.json",
+      "sha256": "87578bc5af94d8b416739479a162dfcf384fba167c42685effc89ee17d429952",
+      "size_bytes": 1503
+    },
+    {
+      "path": "configs/protocols/scoring_protocol.json",
+      "sha256": "2c7142217b7d5ca8407fc89777339d636778126c4e17dd26a247ee96717edf67",
+      "size_bytes": 957
+    },
+    {
+      "path": "configs/protocols/v148w_public_protocol.json",
+      "sha256": "717f930605c6bdfad851a82dfa25eb6cc3ad51eea7d86cc1ebe4081f2f61e600",
+      "size_bytes": 1166
+    },
+    {
       "path": "data/README.md",
       "sha256": "1dbf19a1517c926d369830766c5c8973d33832e4cb6f85b34dd69014d6509def",
       "size_bytes": 1169
@@ -375,8 +415,8 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "4ef92197b5315c7d596926187666224c5ffe863ccd4b8c2ecc37f0968d19c274",
-      "size_bytes": 503
+      "sha256": "026e74691722e517c778700d70cbcdad7d9bf9c39ed998910412507e96985030",
+      "size_bytes": 541
     },
     {
       "path": "scripts/build_public_base_builder.py",
@@ -385,8 +425,8 @@
     },
     {
       "path": "scripts/build_release_artifacts.py",
-      "sha256": "8fdd6df8391675cdc59422a86342d9babda3087ff66881ed0bd33848fb036a81",
-      "size_bytes": 24680
+      "sha256": "53a1fa36f399dd8d2d3249a7d001260e522ae029cfa466605240cd3b6e74a08e",
+      "size_bytes": 23062
     },
     {
       "path": "scripts/build_release_manifest.py",
@@ -397,6 +437,11 @@
       "path": "scripts/build_server_bundle.py",
       "sha256": "b69291dede904b1773a328945659714c84fd525989757d1f84fc000bc75cff22",
       "size_bytes": 7557
+    },
+    {
+      "path": "scripts/certify_agent_controller_scorer.py",
+      "sha256": "272eb77ba46a68391036984c8aa09a84f872fce0ca9aac7caaea2818ac032238",
+      "size_bytes": 6196
     },
     {
       "path": "scripts/certify_base_builder_equivalence.py",
@@ -454,6 +499,11 @@
       "size_bytes": 15888
     },
     {
+      "path": "scripts/verify_local_llama.py",
+      "sha256": "0344da23630cc0255b8a211ab016cd0f693ecf5bb75f27aa392f314a62440521",
+      "size_bytes": 2011
+    },
+    {
       "path": "scripts/verify_release.py",
       "sha256": "623b2737b4da3179fcbb41fc7a6921ad5c7c55dd51ab43306b699f17d94fed89",
       "size_bytes": 14370
@@ -470,8 +520,33 @@
     },
     {
       "path": "src/archiguard/__init__.py",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "size_bytes": 0
+      "sha256": "3c4ff299d567f5874bc7fab29ce934f07914f624648a8d126c06620450cc0b58",
+      "size_bytes": 182
+    },
+    {
+      "path": "src/archiguard/agents/__init__.py",
+      "sha256": "730d43e6738f94c3fc36b81f0d167e0c9db394386f38a88196cbe0397bbeb41d",
+      "size_bytes": 534
+    },
+    {
+      "path": "src/archiguard/agents/backends.py",
+      "sha256": "a9c7d78dad5fb7e6928d9f3e8e787c300892dd84cca5ae706840f90c227d2e87",
+      "size_bytes": 2805
+    },
+    {
+      "path": "src/archiguard/agents/contracts.py",
+      "sha256": "5b4461974f865bc4acd4163959cfeb16d5606b6f7363deaf97559cfe14f6b6b1",
+      "size_bytes": 7492
+    },
+    {
+      "path": "src/archiguard/controller/__init__.py",
+      "sha256": "176fdf5e431fe28f393ed3cdc4274b04e6cddbcf9bf7ac3eb55dd62b0fdce75d",
+      "size_bytes": 368
+    },
+    {
+      "path": "src/archiguard/controller/core.py",
+      "sha256": "a3320d444ea672c875d7eaa2d5fa35c85b46358fb800143f60c21da3f7ac06c4",
+      "size_bytes": 5968
     },
     {
       "path": "src/archiguard/hgt/__init__.py",
@@ -529,6 +604,31 @@
       "size_bytes": 21171
     },
     {
+      "path": "src/archiguard/llama.py",
+      "sha256": "2e447a1eef3037e7e4310deb7e5e4a8af5844df5bc822ada2b03403ac7a9b0c2",
+      "size_bytes": 5398
+    },
+    {
+      "path": "src/archiguard/pipeline.py",
+      "sha256": "f7825f44fa8d62ab3f6a37e63bed63f88cf085d91f931c8ff4cc77cf961dfd93",
+      "size_bytes": 3576
+    },
+    {
+      "path": "src/archiguard/scoring/__init__.py",
+      "sha256": "c6631c375589468e7ae6cd879379b54511a2c85339223933bd7d5dc83b25ffb8",
+      "size_bytes": 545
+    },
+    {
+      "path": "src/archiguard/scoring/backends.py",
+      "sha256": "038e93e1329c84ef12e6c2a7a8bd21352d007ab2ca53edb25c6dea0168468ff7",
+      "size_bytes": 423
+    },
+    {
+      "path": "src/archiguard/scoring/core.py",
+      "sha256": "65368f10e40e2866c3b170dea59996080248c463bb2398efb040a99f499fad21",
+      "size_bytes": 6543
+    },
+    {
       "path": "src/archiguard/wrsg/__init__.py",
       "sha256": "018961e9ab52bf9de04496a4a6e1d3b8ff3af3bda5b26a4c310cfeda09bdac60",
       "size_bytes": 830
@@ -572,6 +672,11 @@
       "path": "tests/conftest.py",
       "sha256": "b7edbbb1a45c48b6e8f151676a3c61d27e70d5c956f9bb81107006239d03d1d4",
       "size_bytes": 171
+    },
+    {
+      "path": "tests/test_agent_controller_scorer.py",
+      "sha256": "3f65145b7be53c5b64a51b7ba5d22542c4ef33a345d3665375eb4f07847e8802",
+      "size_bytes": 9928
     },
     {
       "path": "tests/test_base_builder_smoke.py",
@@ -641,7 +746,7 @@
   ],
   "formal_seed": 42,
   "formal_variant": "hgt_full_profile_clean__profile_profile__rt_full__sel_performance__h128_l2",
-  "generated_at": "2026-09-22T08:33:19.866948+00:00",
+  "generated_at": "2026-09-23T15:07:32.585867+00:00",
   "policy": {
     "checkpoint_reserialized": false,
     "exact_historical_training_replay_certified": false,

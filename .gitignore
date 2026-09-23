@@ -22,5 +22,15 @@ dist/
 runs/
 server_runs/
 
+.env
+model_weights/
+private_data/
+score_shards/
+shards/
+state/
+output/
+*.safetensors
+pytorch_model*.bin
+
 archiguard_*_patch.zip
 archiguard_*_server_bundle.zip

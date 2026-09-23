@@ -1,0 +1,31 @@
+{
+  "benchmark_data_required_for_certification": false,
+  "checks": {
+    "agent_c_not_verifier": true,
+    "claim_states_exact": true,
+    "controller_only_admission": true,
+    "four_dimensions_exact": true,
+    "label_mapping_exact": true,
+    "llama_identity_exact": true,
+    "model_manifest_excludes_weights": true,
+    "model_path_is_environment_configured": true,
+    "no_model_weights_in_public_files": true,
+    "no_private_absolute_paths": true,
+    "protocol_json_count": true,
+    "selective_review_flow_exact": true,
+    "unit_test_count_nonzero": true,
+    "unit_tests_pass": true
+  },
+  "model_weights_required_for_certification": false,
+  "private_tests_read": false,
+  "scores_read": false,
+  "status": "PASS",
+  "targets_read": false,
+  "unit_tests": {
+    "errors": 0,
+    "failures": 0,
+    "framework": "unittest",
+    "tests_run": 9
+  },
+  "version": "archiguard_agent_controller_scorer_certification_v1"
+}

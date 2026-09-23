@@ -1,0 +1,102 @@
+{
+  "files": [
+    {
+      "path": "src/archiguard/llama.py",
+      "sha256": "2e447a1eef3037e7e4310deb7e5e4a8af5844df5bc822ada2b03403ac7a9b0c2",
+      "size": 5398
+    },
+    {
+      "path": "src/archiguard/pipeline.py",
+      "sha256": "f7825f44fa8d62ab3f6a37e63bed63f88cf085d91f931c8ff4cc77cf961dfd93",
+      "size": 3576
+    },
+    {
+      "path": "src/archiguard/agents/__init__.py",
+      "sha256": "730d43e6738f94c3fc36b81f0d167e0c9db394386f38a88196cbe0397bbeb41d",
+      "size": 534
+    },
+    {
+      "path": "src/archiguard/agents/backends.py",
+      "sha256": "a9c7d78dad5fb7e6928d9f3e8e787c300892dd84cca5ae706840f90c227d2e87",
+      "size": 2805
+    },
+    {
+      "path": "src/archiguard/agents/contracts.py",
+      "sha256": "5b4461974f865bc4acd4163959cfeb16d5606b6f7363deaf97559cfe14f6b6b1",
+      "size": 7492
+    },
+    {
+      "path": "src/archiguard/controller/__init__.py",
+      "sha256": "176fdf5e431fe28f393ed3cdc4274b04e6cddbcf9bf7ac3eb55dd62b0fdce75d",
+      "size": 368
+    },
+    {
+      "path": "src/archiguard/controller/core.py",
+      "sha256": "a3320d444ea672c875d7eaa2d5fa35c85b46358fb800143f60c21da3f7ac06c4",
+      "size": 5968
+    },
+    {
+      "path": "src/archiguard/scoring/__init__.py",
+      "sha256": "c6631c375589468e7ae6cd879379b54511a2c85339223933bd7d5dc83b25ffb8",
+      "size": 545
+    },
+    {
+      "path": "src/archiguard/scoring/backends.py",
+      "sha256": "038e93e1329c84ef12e6c2a7a8bd21352d007ab2ca53edb25c6dea0168468ff7",
+      "size": 423
+    },
+    {
+      "path": "src/archiguard/scoring/core.py",
+      "sha256": "65368f10e40e2866c3b170dea59996080248c463bb2398efb040a99f499fad21",
+      "size": 6543
+    },
+    {
+      "path": "configs/protocols/v148w_public_protocol.json",
+      "sha256": "717f930605c6bdfad851a82dfa25eb6cc3ad51eea7d86cc1ebe4081f2f61e600",
+      "size": 1166
+    },
+    {
+      "path": "configs/protocols/scoring_protocol.json",
+      "sha256": "2c7142217b7d5ca8407fc89777339d636778126c4e17dd26a247ee96717edf67",
+      "size": 957
+    },
+    {
+      "path": "configs/protocols/codecriticbench_dimensions.json",
+      "sha256": "fdbb6e8f2bbd7a2c80da5bbb59e5c1896c324d2c4dfb897a7318933042b68108",
+      "size": 2345
+    },
+    {
+      "path": "configs/protocols/llama3_model_manifest.json",
+      "sha256": "87578bc5af94d8b416739479a162dfcf384fba167c42685effc89ee17d429952",
+      "size": 1503
+    },
+    {
+      "path": "tests/test_agent_controller_scorer.py",
+      "sha256": "3f65145b7be53c5b64a51b7ba5d22542c4ef33a345d3665375eb4f07847e8802",
+      "size": 9928
+    },
+    {
+      "path": "scripts/certify_agent_controller_scorer.py",
+      "sha256": "272eb77ba46a68391036984c8aa09a84f872fce0ca9aac7caaea2818ac032238",
+      "size": 6196
+    },
+    {
+      "path": "scripts/verify_local_llama.py",
+      "sha256": "0344da23630cc0255b8a211ab016cd0f693ecf5bb75f27aa392f314a62440521",
+      "size": 2011
+    },
+    {
+      "path": "README.md",
+      "sha256": "39a76e2fa2f68244aa7d46ad78a20d086d5c55c8457419a3eaa0768b63cc768b",
+      "size": 8952
+    }
+  ],
+  "report": {
+    "path": "audit/agent_controller_scorer_report.json",
+    "sha256": "7b5c761deb44c42de40ac6b81b9e368ee7fe1ec25c70c8c098afe592bd624292",
+    "size": 930
+  },
+  "source_basis": "V148W public role, evidence, local-model, and four-dimension contracts",
+  "status": "PASS",
+  "version": "archiguard_agent_controller_scorer_provenance_v1"
+}

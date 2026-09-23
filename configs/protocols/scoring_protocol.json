@@ -1,0 +1,62 @@
+{
+  "revision": "v148o-r4a-public-constrained-scoring",
+  "model": "Meta-Llama-3-8B-Instruct",
+  "arms": [
+    "DIRECT_RUBRIC",
+    "ARCHIGUARD_EVIDENCE"
+  ],
+  "same_rubric_across_arms": true,
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J"
+  ],
+  "label_to_score": {
+    "A": 1,
+    "B": 2,
+    "C": 3,
+    "D": 4,
+    "E": 5,
+    "F": 6,
+    "G": 7,
+    "H": 8,
+    "I": 9,
+    "J": 10
+  },
+  "label_token_ids": [
+    362,
+    426,
+    356,
+    423,
+    469,
+    435,
+    480,
+    473,
+    358,
+    622
+  ],
+  "inference": {
+    "do_sample": false,
+    "free_form_generation": false,
+    "max_input_tokens": 6500,
+    "item_batch_size": 2,
+    "padding_side": "left"
+  },
+  "deterministic_cap": {
+    "claim_state": "REFUTED",
+    "maximum_score": 3,
+    "dimensions": [
+      "Correctness Verification",
+      "Correctness",
+      "Reliability"
+    ],
+    "maintainability_independent": true
+  }
+}

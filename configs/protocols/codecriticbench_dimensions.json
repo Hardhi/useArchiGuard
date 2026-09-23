@@ -1,0 +1,54 @@
+{
+  "benchmark": "CodeCriticBench",
+  "task_dimensions": {
+    "CODE_GENERATION": [
+      "Correctness Verification",
+      "Maintainability"
+    ],
+    "CODE_QA": [
+      "Correctness",
+      "Reliability"
+    ]
+  },
+  "dimension_contracts": {
+    "Correctness Verification": {
+      "official_definition": "Assess whether the code is capable of solving the problem accurately and passing all test cases.",
+      "guardrails": [
+        "Evaluate functional problem solving and test-case behavior.",
+        "Finite public tests support only exercised inputs and paths.",
+        "Do not infer maintainability from functional correctness."
+      ]
+    },
+    "Maintainability": {
+      "official_definition": "Assess whether the code structure is modular, easily optimized and expandable in the future.",
+      "guardrails": [
+        "Evaluate modularity, structure, optimization readiness, and extensibility.",
+        "A functional defect does not automatically imply poor maintainability.",
+        "Correctness-specific public-test coverage caps are forbidden."
+      ]
+    },
+    "Correctness": {
+      "official_definition": "Ensure the solution is accurate and addresses the core needs of the problem.",
+      "guardrails": [
+        "Evaluate the accuracy of the answer and whether it solves the core need.",
+        "Do not reinterpret this dimension as code test-case correctness.",
+        "Code-generation public-test coverage caps are forbidden."
+      ]
+    },
+    "Reliability": {
+      "official_definition": "Ensure that the opinions and suggestions are based on reliable, verifiable evidence.",
+      "guardrails": [
+        "Evaluate evidence traceability, verifiability, and appropriate uncertainty.",
+        "Do not reinterpret Reliability as runtime robustness.",
+        "Code-generation public-test coverage caps are forbidden."
+      ]
+    }
+  },
+  "score_anchors": [
+    {"minimum": 1, "maximum": 2, "guideline": "Critical, fundamental failures"},
+    {"minimum": 3, "maximum": 4, "guideline": "Significant technical deficiencies"},
+    {"minimum": 5, "maximum": 6, "guideline": "Functional but requires major improvements"},
+    {"minimum": 7, "maximum": 8, "guideline": "Solid implementation with minor refinement needs"},
+    {"minimum": 9, "maximum": 10, "guideline": "Exceptional, near-perfect solution"}
+  ]
+}

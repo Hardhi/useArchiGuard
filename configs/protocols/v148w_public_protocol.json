@@ -1,0 +1,46 @@
+{
+  "revision": "v148w-r2-public-reproduction",
+  "benchmark": "CodeCriticBench",
+  "base_row_n": 4299,
+  "variant_artifact_n": 8598,
+  "agent_backbone": "Meta-Llama-3-8B-Instruct",
+  "model_path_environment_variable": "ARCHIGUARD_LLAMA_MODEL_PATH",
+  "agent_flow": [
+    "LEAD",
+    "AGENT_A",
+    "GATE",
+    "AGENT_B",
+    "AGENT_C",
+    "AGENT_D",
+    "AGENT_E"
+  ],
+  "all_agents_are_residual_challengers": true,
+  "agent_c_is_verifier": false,
+  "controller_is_only_evidence_admission_authority": true,
+  "router_output_is_candidate_discovery_only": true,
+  "claim_states": [
+    "REFUTED",
+    "UNRESOLVED"
+  ],
+  "global_supported_claim_prohibited": true,
+  "evidence_requirements": [
+    "exact_artifact_route_path_provenance_binding",
+    "runtime_path_coverage",
+    "two_run_reproducibility",
+    "predicted_observed_failure_agreement"
+  ],
+  "closed_until_prediction_freeze": [
+    "ground_truth",
+    "private_tests",
+    "correctness_labels",
+    "scores"
+  ],
+  "historical_audit": {
+    "record_n": 8598,
+    "refuted_n": 828,
+    "unresolved_n": 7770,
+    "full_agent_n": 2756,
+    "deterministic_contract_n": 5842,
+    "targets_read": false
+  }
+}

@@ -1,12 +1,9 @@
 # ArchiGuard
 
-This repository contains the public implementation and certified artifact for the
-WRSG-aware HGT component used by ArchiGuard.
-
-The current release scope is the frozen V76 HGT encoder and its reproducibility
-artifacts. The remaining ArchiGuard components, including WRSG construction,
-inspection routing, PCR construction, constrained agents, deterministic evidence
-admission, and final scoring, will be added in later stages.
+This repository contains the public ArchiGuard implementation: the certified
+V76 WRSG-aware HGT component, complete WRSG construction, selective Lead/Review
+agents, deterministic evidence admission, and constrained four-dimension
+scoring.
 
 ## Current certified component
 
@@ -62,6 +59,75 @@ PYTHONPATH=src python scripts/certify_complete_wrsg.py
 This performs six strict frozen-checkpoint forward passes, writes the complete
 audit records, and creates `ArchiGuard_WRSG_complete_builder_certified.zip` in
 the parent directory. It does not train or modify the model.
+
+## Lead/Review, Controller, and Scorer
+
+The public pipeline preserves the frozen V148W role boundary:
+
+```text
+Lead -> Agent A -> gate -> conditional B -> C -> D -> E
+```
+
+All agents are residual challengers. Agent C is not a verifier, agent output is
+not evidence, and router/HGT output is candidate discovery only. The
+deterministic Controller is the sole evidence-admission authority. A candidate
+refutation is admitted only when artifact, route, path, and provenance bindings
+match exactly; both executions cover the cited path; the two execution
+signatures agree; and the observed failure agrees with the predicted failure.
+The only public global claim states are `REFUTED` and `UNRESOLVED`.
+
+The scorer uses constrained A-J next-token decisions (A=1 through J=10), with
+`do_sample=false`, a 6,500-token input limit, and item batches of two. For the
+evidence arm, an admitted `REFUTED` result caps correctness-related dimensions
+at 3. Maintainability is independent and is never capped by that rule.
+
+The Python APIs are:
+
+```python
+from archiguard.agents import ArtifactFacts, RouteCandidate
+from archiguard.controller import DeterministicController
+from archiguard.pipeline import ArchiGuardPipeline
+from archiguard.scoring import DeterministicScorer, ScoringArm
+```
+
+Execution is adapter-based. Unit tests use deterministic fake agent, execution,
+and scoring adapters, so they require neither Llama weights nor benchmark data.
+The frozen public protocol is under `configs/protocols/`.
+
+### Use the local Meta-Llama-3-8B-Instruct model
+
+Model weights are deliberately excluded from Git. On the experiment server,
+point the runtime at the existing local model directory:
+
+```bash
+export ARCHIGUARD_LLAMA_MODEL_PATH=/path/to/Meta-Llama-3-8B-Instruct
+python -m pip install -e ".[llama]" --no-build-isolation
+python scripts/verify_local_llama.py
+```
+
+Then construct the shared local-only runtime and adapters:
+
+```python
+from archiguard.agents import LocalLlamaAgentBackend
+from archiguard.llama import LocalLlamaRuntime
+from archiguard.scoring import LocalLlamaScoringBackend
+
+runtime = LocalLlamaRuntime()  # reads ARCHIGUARD_LLAMA_MODEL_PATH
+agent_backend = LocalLlamaAgentBackend(runtime)
+scoring_backend = LocalLlamaScoringBackend(runtime)
+```
+
+Loading uses `local_files_only=True`; the public code never downloads weights
+and contains no absolute server path. The verification command checks all nine
+frozen configuration, tokenizer, and weight-shard hashes without loading the
+model. Ground truth, private tests, labels, and scores remain outside the
+pre-freeze input contract.
+
+The complete offline contract certification is:
+
+```bash
+python scripts/certify_agent_controller_scorer.py
+```
 
 ## Repository and server are separate
 
@@ -222,15 +288,8 @@ Exact historical optimization replay additionally requires the original V50
 warm-start checkpoint. Until that artifact is recovered and verified, the
 public historical-replay mode remains disabled.
 
-## Next development stage
+## Development roadmap
 
-After the V76 HGT release is finalized, the repository will be extended in this
-order:
-
-1. WRSG construction from source/repository inputs.
-2. HGT-based inspection routing.
-3. PCR construction and freezing.
-4. Lead and Observer Agent observation generation.
-5. Deterministic evidence admission and selective interaction.
-6. Evidence-grounded final scoring.
-7. End-to-end CodeCriticBench reproduction.
+Completed public stages are the frozen V76 HGT release, WRSG preprocessing and
+schema, complete WRSG construction, and Lead/Review + Controller + Scorer. The
+next stage is the end-to-end CodeCriticBench reproduction scripts and examples.
