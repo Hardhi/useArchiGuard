@@ -1,0 +1,17 @@
+{
+  "status": "PREDICTIONS_FROZEN",
+  "revision": "llama3-exec-v154a-matched-r1",
+  "method": "LLAMA3",
+  "record_n": 16838,
+  "checks": {
+    "record_n_exact": true,
+    "keys_unique": true,
+    "keys_exact": true,
+    "target_free": true
+  },
+  "prediction_path": "<external>/results/build/experiments/V154A_R1_EVIDENCE_MATCHED_BASELINE_CONTROL/llama3_exec/output/predictions_no_target.jsonl",
+  "prediction_sha256": "0b7ba162f6c42fb46462823500c60d4531870647637ab2bcaa2f4bdac01aa25f",
+  "ground_truth_read": false,
+  "source_sha256": "7d340351ce274a9777e948c42f836d79e55c1f6c40ac200cd839f75ae78d122c",
+  "raw_execution_sha256": "3b8bc45cae6d8ec2dae0ff6bdeff406babc9ad51b794ce1e01baec407b971bcb"
+}

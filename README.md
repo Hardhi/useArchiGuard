@@ -9,10 +9,14 @@
 | RQ2 · 3 | [R98 四基线统计与配对检验](target/r98_baselines_early394/R98四组基线指标与配对检验.md)、[逐例原始包](results/R98/)、[FAIR-Code 主臂 R392](target/table3_target392/) | 四组各 3,200 份；FAIR-Code 未验收，没有五方法排名 |
 | RQ3 · 4 | [R333 表 4](results/hrsg_paper333/RQ3表4结果与表5运行记录.md)、[逐程序](results/hrsg_paper333/table4_stats.json)、[题簇敏感性](results/hrsg_paper333/table4_question.json)、[排序账本](results/hrsg_paper333/frozen/) | 1,314 份、11,566 个候选区间；引用该文档的表 4，后文表 5 是历史记录 |
 | 5 / 6 | [冻结路由与原始入口](server501/paper501/)、[前缀验证](server501/paper501_continue388/)、[独立接续 R393](server501/t56_backup393/) | 评测 1,126×7、652×3，重叠 298 份，共 1,480 个程序、9,838 个逻辑评分；未验收 |
-| 7 | [反事实行为区分 R389](server501/table7_389/) · [接续审计 R395](server501/table7_395/) | 432 题、1,296 程序。原始运行在第 1,270 份后中断，已独立复验 38,015 次调用，剩余 26 份单独接续。尚无正式结论。 |
+| 7 | [432 题完整结果与复算](results/Table7/) · [原程序 R389](server501/table7_389/) · [接续 R395](server501/table7_395/) | 已验收：1,296 份盲测、432 份 Oracle、40,477 次调用。归因 F1 提升，但未改善无关项变分，FAIR 的正确排序低于 Single。 |
 | 8 | [独立版 R386](server501/table8_386/) | 原机已停止，未验收。主集 3,054、子集 1,323，三种深度共 9,162 逻辑评分；不是表 3 完成证明 |
 
 ### 目前可以引用的数据
+
+**Table 7（执行增强，独立于静态 Table 3）。** 同一反例下，Controller 对程序生成条件的适用项集合宏 F1 为 0.8439，直接逐项询问 LLM 为 0.6147（Holm p=0.00060）。非适用项变分率 36.84% 对全项 33.41%（Holm p=0.1119），没有降低的证据。FAIR 正确排序 206/432，Single 为 236/432（Holm p=0.00060，Single 占优）。[分组与统计](results/Table7/Table7_正文与审计.md) · [逐题配对](results/Table7/analysis/paired.json)。
+
+补充材料：[30 题已知映射先导实验](historical/table7_30/Table7_反事实行为区分_留出结果.md) · [原稿 Direct 逐项预测及 70B 部分配对快照](historical/direct/)。二者都不参与本次 Table 7 的六项检验。
 
 | R98 方法 | MSE ↓ | MAE ↓ | SER ↓ |
 |---|---:|---:|---:|
@@ -33,6 +37,8 @@ R333 的 Hit@1/3/5/10 为 0.5670 / 0.8706 / 0.9452 / 0.9901，MRR 为 0.7283。�
 umask 077
 sha256sum -c SHA256SUMS --quiet
 sha256sum -c SERVER_SHA256SUMS --quiet
+python -B results/Table7/verify.py
+python -B historical/direct/verify.py
 (cd target/faircode_paper_rc1b && python -B -m unittest -q test_system test_release)
 (cd packages/FAIR-Code-568 && python -B smoke.py)
 (cd packages/FAIR-Code-T56-5GPU && python -B smoke.py)

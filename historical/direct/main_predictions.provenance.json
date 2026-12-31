@@ -1,0 +1,31 @@
+{
+  "record_count": 59430,
+  "output_sha256": "899fe92e396f1a6e268f7686f7bfc5958835c35b62838c9fde17a849fbad38a8",
+  "baseline_records_checked": 16838,
+  "shared_source_and_execution": true,
+  "byte_identical_prompts": false,
+  "all_method_artifact_equality": true,
+  "refuted_cap": 4,
+  "sources": [
+    {
+      "file": "predictions_no_target.jsonl",
+      "sha256": "0b7ba162f6c42fb46462823500c60d4531870647637ab2bcaa2f4bdac01aa25f"
+    },
+    {
+      "file": "evidence_matched_baselines_with_gt.jsonl",
+      "sha256": "0bbcdb9415411a77bbfba78dcaa331f7954ed94f29666e44ac957c12b7cd1910"
+    },
+    {
+      "file": "frozen_codegen_pairs.jsonl",
+      "sha256": "f7c97f46ca2e0439e92ca4c9e90d050347ccbae4b59c901c76ffbeda2f09bb52"
+    },
+    {
+      "file": "four_dimension_three_arm_scores_no_target.jsonl",
+      "sha256": "a4edd8d9dd3c61414f5b81d18d44db6e434904ba3e1f5905700a9329669e4297"
+    },
+    {
+      "file": "CodeCriticBench.jsonl",
+      "sha256": "6213d916ffca1282a7a2d7dcdecb15535b09a76217bf7beb9944117123759843"
+    }
+  ]
+}
