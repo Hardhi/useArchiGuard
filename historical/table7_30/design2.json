@@ -1,0 +1,13 @@
+{
+  "name": "Counterfactual Behavioral Discrimination, execution-enhanced diagnostic, not R98",
+  "protocol": 338,
+  "development": 3,
+  "heldout": 30,
+  "units": "authored specification clusters, 10 each, all with one rename control",
+  "arms": "direct; single (one plan of <=5 tests, no self-dialogue); old (coverage prompt, not a historical run); no_scope; full; first (prefix)",
+  "primary": "Per-task first-output criterion: score(base)>score(fault); tie fails. Full minus coverage and Full minus unscoped. Two-sided exact discordant pair sign test, Holm 2, paired 95% bootstrap by task, n=10000 seed=42.",
+  "secondary": "Report all arms, ties, output-length check changes, rename shift, failures found, harmful flips, rechecks; missing results prevent inference. No variant selection. No natural-data claim.",
+  "protocol_limits": "Same Llama3 numeric 1..10 token score per item. Independent lookup only at submitted test. No target score available. Direct no execution. Max 5 tests per strategy; single one-shot, shared ceilings not identical costs. Identical prompt+limit+token encoding reused.",
+  "completion": "No autorestart after stop; completed split is reusable only with independent CPU replay and matching receipt.",
+  "changes": "R337 developer only: 9/9 lead cut, 38 invalid single attempts. Before test: grammar limited to legal unseen lists for everyone; optional one-edit syntax in full; single non-interactive batch, 144-token hypothesis for both iterative arms. Same scoring and analysis. Single may stop after first proposal."
+}
