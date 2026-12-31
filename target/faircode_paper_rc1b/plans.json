@@ -1,0 +1,98 @@
+{
+  "development": {
+    "p": "904237c0844a6fb1f19948fad460c92153d300c4f0ada438d6775b624137a023",
+    "doc": {
+      "code": {
+        "faircode/__init__.py": "88c0efb76b5e8907c56c6f8104d2b3cad32ee57763350b1706b8a6300dd33aff",
+        "faircode/controller.py": "fca85e9bd147449ad208eff8ff6474b020e134970f106586a9d1863e263497c6",
+        "faircode/r98.py": "ac2dc9e35ea38465c773446d8a69316e927166896d4cce1b7a6b30241d3a1a7b",
+        "faircode/structure.py": "3ea33439fac03e4f51154ae43199488f97167f5838875d21aaf37bd5e3a87086",
+        "faircode/tables.py": "c7de245f9e8bfe6e0d210f93773e5bf330600ade145ad7fa05c0e10c30d673eb",
+        "inference/__init__.py": "4e66ab2e42838cc5b544024fea2a97c6a23cccad3eab0ad9b282c8cb938b95bf",
+        "inference/cohorts.py": "5fbce8499ac9553dd8d0ccd274ebf4b14f37c922aee258ac84de0ab500e0c5e2",
+        "inference/hrsg.py": "81f02c14f7c75cb213913c90df135af75b8329e9be89cc4b3cfe42bef56c0670",
+        "inference/ledger.py": "78c4904b3d7d50cd4e2a035a17ee056c1b33bd5108aec671181ff3033e67ec69",
+        "run.py": "29ac1369e80ac06d827d5c822774111835f5e3ec6ec63be4d69335adcc35f0d1"
+      },
+      "evaluator": "95a2b54606bf899a91704c19f82444ba16ebc61b9f889fd03be4f6c426702e7d",
+      "executions": 0,
+      "logical": 1760,
+      "max_calls": 4424,
+      "max_input": 36241408,
+      "max_output": 3945472,
+      "membership": "81e8e0c1fff2795d53d024944e5ea0c91c6717f628fc099a1bf563cffc907499",
+      "model": "ada35c4112d5ce7060b38942d4e7a195add9e9774aa6a12e4cd60ead777d4ed9",
+      "peak_limit": 50465865728,
+      "programs": 290,
+      "r98": "5184b6dbbe78a24764b71f6a850d708d5d3e25db1763f23e187fedf6e4263d4b",
+      "routes": "cf36d8ced58036a4e616d4915e3983cb939a62d4791c5f092d5de22bbf285ca9",
+      "scope": "development",
+      "scoring": "R98 adapted; Direct=T5/NO_ROUTING; T8/5=T3; no stand-alone T8",
+      "targets_read": false
+    }
+  },
+  "tables": {
+    "p": "3c2a0bcf399148d47295f4dac68f12436921473adb6cd25291c0c9a650604fb3",
+    "doc": {
+      "code": {
+        "faircode/__init__.py": "88c0efb76b5e8907c56c6f8104d2b3cad32ee57763350b1706b8a6300dd33aff",
+        "faircode/controller.py": "fca85e9bd147449ad208eff8ff6474b020e134970f106586a9d1863e263497c6",
+        "faircode/r98.py": "ac2dc9e35ea38465c773446d8a69316e927166896d4cce1b7a6b30241d3a1a7b",
+        "faircode/structure.py": "3ea33439fac03e4f51154ae43199488f97167f5838875d21aaf37bd5e3a87086",
+        "faircode/tables.py": "c7de245f9e8bfe6e0d210f93773e5bf330600ade145ad7fa05c0e10c30d673eb",
+        "inference/__init__.py": "4e66ab2e42838cc5b544024fea2a97c6a23cccad3eab0ad9b282c8cb938b95bf",
+        "inference/cohorts.py": "5fbce8499ac9553dd8d0ccd274ebf4b14f37c922aee258ac84de0ab500e0c5e2",
+        "inference/hrsg.py": "81f02c14f7c75cb213913c90df135af75b8329e9be89cc4b3cfe42bef56c0670",
+        "inference/ledger.py": "78c4904b3d7d50cd4e2a035a17ee056c1b33bd5108aec671181ff3033e67ec69",
+        "run.py": "29ac1369e80ac06d827d5c822774111835f5e3ec6ec63be4d69335adcc35f0d1"
+      },
+      "evaluator": "95a2b54606bf899a91704c19f82444ba16ebc61b9f889fd03be4f6c426702e7d",
+      "executions": 0,
+      "logical": 9838,
+      "max_calls": 21574,
+      "max_input": 176734208,
+      "max_output": 21650432,
+      "membership": "81e8e0c1fff2795d53d024944e5ea0c91c6717f628fc099a1bf563cffc907499",
+      "model": "ada35c4112d5ce7060b38942d4e7a195add9e9774aa6a12e4cd60ead777d4ed9",
+      "peak_limit": 50465865728,
+      "programs": 1480,
+      "r98": "5184b6dbbe78a24764b71f6a850d708d5d3e25db1763f23e187fedf6e4263d4b",
+      "routes": "cf36d8ced58036a4e616d4915e3983cb939a62d4791c5f092d5de22bbf285ca9",
+      "scope": "tables",
+      "scoring": "R98 adapted; Direct=T5/NO_ROUTING; T8/5=T3; no stand-alone T8",
+      "targets_read": false
+    }
+  },
+  "table3": {
+    "p": "7ec99be78d6fc025a0b00f3ace8929d293b284fb5dda1aa89ac52cddd51508f8",
+    "doc": {
+      "code": {
+        "faircode/__init__.py": "88c0efb76b5e8907c56c6f8104d2b3cad32ee57763350b1706b8a6300dd33aff",
+        "faircode/controller.py": "fca85e9bd147449ad208eff8ff6474b020e134970f106586a9d1863e263497c6",
+        "faircode/r98.py": "ac2dc9e35ea38465c773446d8a69316e927166896d4cce1b7a6b30241d3a1a7b",
+        "faircode/structure.py": "3ea33439fac03e4f51154ae43199488f97167f5838875d21aaf37bd5e3a87086",
+        "faircode/tables.py": "c7de245f9e8bfe6e0d210f93773e5bf330600ade145ad7fa05c0e10c30d673eb",
+        "inference/__init__.py": "4e66ab2e42838cc5b544024fea2a97c6a23cccad3eab0ad9b282c8cb938b95bf",
+        "inference/cohorts.py": "5fbce8499ac9553dd8d0ccd274ebf4b14f37c922aee258ac84de0ab500e0c5e2",
+        "inference/hrsg.py": "81f02c14f7c75cb213913c90df135af75b8329e9be89cc4b3cfe42bef56c0670",
+        "inference/ledger.py": "78c4904b3d7d50cd4e2a035a17ee056c1b33bd5108aec671181ff3033e67ec69",
+        "run.py": "29ac1369e80ac06d827d5c822774111835f5e3ec6ec63be4d69335adcc35f0d1"
+      },
+      "evaluator": "95a2b54606bf899a91704c19f82444ba16ebc61b9f889fd03be4f6c426702e7d",
+      "executions": 0,
+      "logical": 9308,
+      "max_calls": 28508,
+      "max_input": 233537536,
+      "max_output": 21520384,
+      "membership": "81e8e0c1fff2795d53d024944e5ea0c91c6717f628fc099a1bf563cffc907499",
+      "model": "ada35c4112d5ce7060b38942d4e7a195add9e9774aa6a12e4cd60ead777d4ed9",
+      "peak_limit": 50465865728,
+      "programs": 3200,
+      "r98": "5184b6dbbe78a24764b71f6a850d708d5d3e25db1763f23e187fedf6e4263d4b",
+      "routes": "cf36d8ced58036a4e616d4915e3983cb939a62d4791c5f092d5de22bbf285ca9",
+      "scope": "table3",
+      "scoring": "R98 adapted; Direct=T5/NO_ROUTING; T8/5=T3; no stand-alone T8",
+      "targets_read": false
+    }
+  }
+}

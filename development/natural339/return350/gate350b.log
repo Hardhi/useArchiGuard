@@ -1,0 +1,7 @@
+WAIT_ONLY 4134d1b7f6a7bdbbe4980e8a25aa9ecf0808732d6c1fd160d41349b8e917d8c8 1256557
+PLAN b8d171421ef68c7fb1a975751bbe0c2c97a5b8e5ddf3701d36aed4298ed97bd2 150 41 Counter({'full': 10, 'unpaired': 10, 'unscoped': 10, 'no_history': 9, 'batch': 8, 'three': 6, 'no_hrsg': 5, 'first': 1, 'zero': 0})
+START_ONCE b8d171421ef68c7fb1a975751bbe0c2c97a5b8e5ddf3701d36aed4298ed97bd2 ['GPU-b051bc62-f311-38c7-123b-4c101ad79bb1', '24175', '53', '0', 'Not Active', 'Not Active']
+Gate score350 {'calls': 41, 'choice': 0, 'generated': 27678, 'input_tokens': 52817, 'length_limited': 0}
+VERIFIED cb396adccc350f46aebe191ffdf47204c89071c7f2ecb704e3eb29684bafd5d7 {'calls': 41, 'input_tokens': 52817, 'generated': 27678, 'choice': 0, 'length_limited': 0}
+STATS cb396adccc350f46aebe191ffdf47204c89071c7f2ecb704e3eb29684bafd5d7 {'calls': 41, 'choice': 0, 'generated': 27678, 'input_tokens': 52817, 'length_limited': 0}
+FINISHED dd1a072d98d7a80513ce9e02dc4d22a92e76529169c342ea4b9f8680d121a639 cb396adccc350f46aebe191ffdf47204c89071c7f2ecb704e3eb29684bafd5d7

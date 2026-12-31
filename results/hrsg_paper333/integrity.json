@@ -1,0 +1,10 @@
+{
+  "receipt": "9cb740c941fbd4436941d10ece3cb4ba9b03ece5b9021ebc2cc684bd32cab3f6",
+  "prompts": 4994,
+  "total_input_tokens": 5309550,
+  "overlap_with_any_paper_arm": 1428,
+  "identical_prompt_score_disagreements": 101,
+  "programs": 1314,
+  "paired_items": 2497,
+  "missing": 0
+}

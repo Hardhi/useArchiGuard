@@ -1,0 +1,5 @@
+{
+  "MBPP": "https://github.com/evalplus/mbppplus_release/releases/download/v0.2.0/MbppPlus.jsonl.gz",
+  "HumanEval": "https://github.com/evalplus/humanevalplus_release/releases/download/v0.1.10/HumanEvalPlus.jsonl.gz",
+  "original": "https://raw.githubusercontent.com/google-research/google-research/master/mbpp/mbpp.jsonl"
+}

@@ -1,0 +1,19 @@
+{
+  "version": 392,
+  "title": "Table 7: controlled execution-based counterfactual study, not the static evaluator, no official score labels",
+  "design": "All 432 unique retained task keys; clean, bounded differential mutant and renamed clean. Stratify by source and mutation; Original extended stratum always separately reported. EvalPlus is finite differential behavior, not official pass@k. No free-form natural checklist claim. Checklists are generated natural-language predicates (4, shuffled), not human annotations. Exact question screening only; no unseen pretraining claim.",
+  "screen": "Original/public tasks and filter manifests sealed before model calls; retain all accepted problems, ties fail. Original supplementary cases are input transformations, not new independent tasks. Record eligibility, syntax, run and question exclusions. One problem is one resampling unit.",
+  "A": "Single one noninteractive logit-ranked plan up to 5. Coverage, NoHistory, FAIR use shared HRSG and Lead, up to 5 freshly prompted same-role reviewers, stop when both pass and fail. NoHistory retains duplicate mask and stop, no observations. Constrained argument construction within common finite domain. Report detection, one atomic edit pass/fail, strict clean > faulty mean final score over affected criteria (those failed anywhere in domain); rename and direct controls; first/later and per-family breakdown. No label-based tie-break.",
+  "B": "First reproducible failing input in a keyed shuffle, independent of review; same replay for all, clean and rename controls. All, lexical, LLM, compiled Controller and cyclic error control. Controller: blind Llama translates criterion into a candidate typed rule with distractors and unknown, then deterministic scope on actual arguments and replicated mismatch. Report set micro P/R, micro and per-task macro F1 and exact set. Non-applicable score change rate averages per-task share differing from same program Direct on items outside this witness, not evidence of general validity. All four scorings see the same counterexample irrespective of scope. Gold oracle scored only in separate stage after verified blind freeze; diagnostic, not evidence of accuracy.",
+  "scoring": "Llama3-8B-Instruct bf16, common numeric 1-10 greedy token, recheck initial 10 with evidence; criterion-specific target requested with all 4 criteria and identical evidence cards except scope. No score cap. Distinct from R98. Lead generated greedy up to 80 tokens, cut logged, discard clipped. No retry. Cache keyed by tokens and operation limits.",
+  "primary": [
+    "FAIR - Coverage strict correct ranking",
+    "FAIR - NoHistory strict correct ranking",
+    "FAIR - Single strict correct ranking",
+    "Controller - LLM task set F1",
+    "Controller - Lexical task set F1",
+    "Controller - All off-target change rate"
+  ],
+  "statistics": "two-sided paired exact sign on binary ranking discordances; for other outcomes two-sided per-task sign flips of mean paired differences (10000, plus-one); Holm family 6. Paired percentile bootstrap 10000 per comparison. Seed 392. All other results descriptive. Never stop on a result. Close and verify original ledgers before opening sealed key. No Official RQ2/RQ3/RQ4 labels, no promotion or paper edits.",
+  "cost": "Max 180 model calls per blind program overall, 4 translations, 1 lead <=80 new tokens, 20 test lookups plus fixed probe. At most 8192 total tokens/request. Oracle at most 8 numeric calls per problem after freeze. No automatic recovery on STOP. Distinct single admission per stage."
+}

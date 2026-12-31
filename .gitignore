@@ -1,0 +1,23 @@
+# The four archived arms are distributed intact as results/R98/*.zip.
+/target/rq2_r98_baselines_20261228/live/AdvancedCritique/
+/target/rq2_r98_baselines_20261228/live/CodeJudge/
+/target/rq2_r98_baselines_20261228/live/CheckEval/
+/target/rq2_r98_baselines_20261228/live/MAD/
+/datasets/experiments/rq4_components/data/review_budget/review_plan_no_target.jsonl
+__pycache__/
+*.pyc
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.pem
+*.key
+.env
+.venv/
+**/private501/
+**/sealed.json
+/packages/*/results/
+/server501/table7_389/blind/
+/server501/table7_389/oracle/
+/server501/t56_backup393/heldout/
+/target/table3_target392/main/

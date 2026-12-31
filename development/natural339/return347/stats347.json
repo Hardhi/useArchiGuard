@@ -1,0 +1,174 @@
+{
+  "cost": {
+    "calls": 1831,
+    "clipped": 85,
+    "generated": 47146,
+    "input_tokens": 1516116,
+    "lead_cut": 0,
+    "probes": 1613,
+    "processes": 1814
+  },
+  "receipt": "dd1a072d98d7a80513ce9e02dc4d22a92e76529169c342ea4b9f8680d121a639",
+  "scope": "blind dev only; input properties do not prove new faults; prefixes descriptive",
+  "source": "ece17316b7378c2c1a81566b6ce037d7aac341bd38b6dfb835d9de0ce0302be2",
+  "tests": {
+    "full_vs_batch": {
+      "ci95": [
+        -0.0297029702970297,
+        0.13592233009708737
+      ],
+      "clusters": 44,
+      "effect": 0.045871559633027525,
+      "holm": 1,
+      "n": 109,
+      "negative": 4,
+      "p": 0.40625,
+      "positive": 9
+    },
+    "full_vs_no_history": {
+      "ci95": [
+        -0.025423728813559324,
+        0.02702702702702703
+      ],
+      "clusters": 44,
+      "effect": 0.0,
+      "holm": 1,
+      "n": 109,
+      "negative": 2,
+      "p": 1.0,
+      "positive": 2
+    },
+    "full_vs_no_hrsg": {
+      "ci95": [
+        0.010309278350515464,
+        0.08547008547008547
+      ],
+      "clusters": 44,
+      "effect": 0.045871559633027525,
+      "holm": 0.25,
+      "n": 109,
+      "negative": 2,
+      "p": 0.0625,
+      "positive": 7
+    },
+    "hide_lead_vs_lead_first": {
+      "ci95": [
+        -0.0196078431372549,
+        0.043010752688172046
+      ],
+      "clusters": 44,
+      "effect": 0.009174311926605505,
+      "holm": 1,
+      "n": 109,
+      "negative": 2,
+      "p": 1.0,
+      "positive": 3
+    }
+  },
+  "totals": {
+    "batch": {
+      "bound": 8,
+      "failed": 24,
+      "late": 3,
+      "late_bound": 2,
+      "n": 109,
+      "new_property": 0,
+      "one_edit": 2,
+      "steps": 353,
+      "stop": 0,
+      "unknown": 0,
+      "valid": 293
+    },
+    "first": {
+      "bound": 1,
+      "failed": 12,
+      "late": 0,
+      "late_bound": 0,
+      "n": 109,
+      "new_property": 0,
+      "one_edit": 0,
+      "steps": 109,
+      "stop": 0,
+      "unknown": 0,
+      "valid": 109
+    },
+    "full": {
+      "bound": 10,
+      "failed": 29,
+      "late": 17,
+      "late_bound": 9,
+      "n": 109,
+      "new_property": 77,
+      "one_edit": 5,
+      "steps": 538,
+      "stop": 0,
+      "unknown": 0,
+      "valid": 538
+    },
+    "hide_lead": {
+      "bound": 5,
+      "failed": 16,
+      "late": 0,
+      "late_bound": 0,
+      "n": 109,
+      "new_property": 0,
+      "one_edit": 0,
+      "steps": 109,
+      "stop": 0,
+      "unknown": 0,
+      "valid": 109
+    },
+    "lead_first": {
+      "bound": 4,
+      "failed": 15,
+      "late": 0,
+      "late_bound": 0,
+      "n": 109,
+      "new_property": 0,
+      "one_edit": 0,
+      "steps": 109,
+      "stop": 0,
+      "unknown": 0,
+      "valid": 109
+    },
+    "no_history": {
+      "bound": 9,
+      "failed": 29,
+      "late": 17,
+      "late_bound": 8,
+      "n": 109,
+      "new_property": 92,
+      "one_edit": 4,
+      "steps": 535,
+      "stop": 0,
+      "unknown": 0,
+      "valid": 535
+    },
+    "no_hrsg": {
+      "bound": 5,
+      "failed": 24,
+      "late": 12,
+      "late_bound": 3,
+      "n": 109,
+      "new_property": 76,
+      "one_edit": 3,
+      "steps": 540,
+      "stop": 0,
+      "unknown": 0,
+      "valid": 540
+    },
+    "three": {
+      "bound": 6,
+      "failed": 24,
+      "late": 12,
+      "late_bound": 5,
+      "n": 109,
+      "new_property": 67,
+      "one_edit": 2,
+      "steps": 326,
+      "stop": 0,
+      "unknown": 0,
+      "valid": 326
+    }
+  }
+}

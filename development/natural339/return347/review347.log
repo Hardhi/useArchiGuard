@@ -1,0 +1,146 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.26it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.26it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.26it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.81it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.56it/s]
+ACTIVE 0 {} processes 0 {'peak': 16064184320, 'free_mib': 8595}
+cooling 82
+ACTIVE 4 {'calls': 68, 'input_tokens': 56177, 'generated': 1998, 'clipped': 3, 'lead_cut': 0, 'probes': 60} processes 82 {'peak': 16817061888, 'free_mib': 7819}
+cooling 82
+cooling 81
+cooling 78
+cooling 80
+cooling 82
+ACTIVE 8 {'calls': 136, 'input_tokens': 105235, 'generated': 3854, 'clipped': 7, 'lead_cut': 0, 'probes': 120} processes 158 {'peak': 16890462208, 'free_mib': 7749}
+cooling 79
+cooling 81
+cooling 83
+cooling 81
+cooling 82
+ACTIVE 12 {'calls': 204, 'input_tokens': 154041, 'generated': 5452, 'clipped': 8, 'lead_cut': 0, 'probes': 180} processes 228 {'peak': 16892559360, 'free_mib': 7747}
+cooling 82
+cooling 82
+cooling 80
+cooling 81
+ACTIVE 16 {'calls': 272, 'input_tokens': 204120, 'generated': 6930, 'clipped': 8, 'lead_cut': 0, 'probes': 240} processes 306 {'peak': 16892559360, 'free_mib': 7747}
+cooling 82
+cooling 83
+cooling 81
+cooling 81
+ACTIVE 20 {'calls': 340, 'input_tokens': 254769, 'generated': 8382, 'clipped': 8, 'lead_cut': 0, 'probes': 300} processes 400 {'peak': 16892559360, 'free_mib': 7747}
+cooling 82
+cooling 79
+cooling 81
+cooling 83
+cooling 80
+ACTIVE 24 {'calls': 403, 'input_tokens': 301302, 'generated': 9611, 'clipped': 9, 'lead_cut': 0, 'probes': 355} processes 456 {'peak': 16892559360, 'free_mib': 7747}
+cooling 78
+cooling 82
+cooling 82
+cooling 78
+ACTIVE 28 {'calls': 471, 'input_tokens': 351353, 'generated': 11765, 'clipped': 16, 'lead_cut': 0, 'probes': 415} processes 538 {'peak': 16892559360, 'free_mib': 7747}
+cooling 80
+cooling 80
+cooling 81
+cooling 81
+ACTIVE 32 {'calls': 531, 'input_tokens': 395569, 'generated': 13503, 'clipped': 18, 'lead_cut': 0, 'probes': 467} processes 604 {'peak': 16892559360, 'free_mib': 7747}
+cooling 80
+cooling 80
+cooling 81
+cooling 79
+ACTIVE 36 {'calls': 599, 'input_tokens': 454432, 'generated': 15284, 'clipped': 22, 'lead_cut': 0, 'probes': 527} processes 662 {'peak': 16892559360, 'free_mib': 7747}
+cooling 79
+cooling 82
+cooling 81
+cooling 81
+ACTIVE 40 {'calls': 667, 'input_tokens': 506995, 'generated': 16669, 'clipped': 26, 'lead_cut': 0, 'probes': 587} processes 694 {'peak': 16892559360, 'free_mib': 7747}
+cooling 80
+cooling 81
+cooling 81
+cooling 78
+cooling 82
+ACTIVE 44 {'calls': 735, 'input_tokens': 571022, 'generated': 18432, 'clipped': 31, 'lead_cut': 0, 'probes': 647} processes 724 {'peak': 16892559360, 'free_mib': 7747}
+cooling 83
+cooling 80
+cooling 83
+cooling 78
+cooling 81
+cooling 81
+ACTIVE 48 {'calls': 803, 'input_tokens': 636244, 'generated': 19901, 'clipped': 34, 'lead_cut': 0, 'probes': 707} processes 750 {'peak': 16892559360, 'free_mib': 7747}
+cooling 81
+cooling 80
+cooling 80
+cooling 80
+cooling 81
+ACTIVE 52 {'calls': 871, 'input_tokens': 697227, 'generated': 21465, 'clipped': 35, 'lead_cut': 0, 'probes': 767} processes 782 {'peak': 16892559360, 'free_mib': 7747}
+cooling 81
+cooling 82
+cooling 79
+ACTIVE 56 {'calls': 939, 'input_tokens': 743006, 'generated': 23277, 'clipped': 35, 'lead_cut': 0, 'probes': 827} processes 888 {'peak': 16892559360, 'free_mib': 7747}
+cooling 79
+cooling 79
+cooling 81
+cooling 81
+ACTIVE 60 {'calls': 1007, 'input_tokens': 796611, 'generated': 24998, 'clipped': 38, 'lead_cut': 0, 'probes': 887} processes 976 {'peak': 17125343232, 'free_mib': 7525}
+cooling 79
+cooling 82
+cooling 81
+cooling 81
+cooling 81
+ACTIVE 64 {'calls': 1075, 'input_tokens': 869718, 'generated': 26855, 'clipped': 42, 'lead_cut': 0, 'probes': 947} processes 1046 {'peak': 17251172352, 'free_mib': 7405}
+cooling 83
+cooling 76
+cooling 72
+cooling 80
+cooling 81
+ACTIVE 68 {'calls': 1143, 'input_tokens': 921294, 'generated': 28718, 'clipped': 45, 'lead_cut': 0, 'probes': 1007} processes 1116 {'peak': 17251172352, 'free_mib': 7405}
+cooling 83
+cooling 81
+cooling 80
+ACTIVE 72 {'calls': 1211, 'input_tokens': 974700, 'generated': 30567, 'clipped': 51, 'lead_cut': 0, 'probes': 1067} processes 1196 {'peak': 17251172352, 'free_mib': 7405}
+cooling 82
+cooling 81
+cooling 80
+ACTIVE 76 {'calls': 1273, 'input_tokens': 1036140, 'generated': 32262, 'clipped': 54, 'lead_cut': 0, 'probes': 1121} processes 1268 {'peak': 17251172352, 'free_mib': 7405}
+cooling 78
+cooling 81
+cooling 81
+ACTIVE 80 {'calls': 1341, 'input_tokens': 1104777, 'generated': 34005, 'clipped': 59, 'lead_cut': 0, 'probes': 1181} processes 1350 {'peak': 17251172352, 'free_mib': 7405}
+cooling 80
+cooling 81
+cooling 83
+cooling 81
+cooling 82
+ACTIVE 84 {'calls': 1409, 'input_tokens': 1156978, 'generated': 35853, 'clipped': 63, 'lead_cut': 0, 'probes': 1241} processes 1396 {'peak': 17251172352, 'free_mib': 7405}
+cooling 76
+cooling 81
+cooling 83
+cooling 79
+cooling 78
+ACTIVE 88 {'calls': 1477, 'input_tokens': 1213406, 'generated': 37750, 'clipped': 65, 'lead_cut': 0, 'probes': 1301} processes 1470 {'peak': 17251172352, 'free_mib': 7405}
+cooling 78
+cooling 81
+cooling 80
+cooling 82
+cooling 81
+ACTIVE 92 {'calls': 1545, 'input_tokens': 1270561, 'generated': 39513, 'clipped': 69, 'lead_cut': 0, 'probes': 1361} processes 1530 {'peak': 17251172352, 'free_mib': 7405}
+cooling 82
+cooling 79
+cooling 79
+cooling 81
+ACTIVE 96 {'calls': 1610, 'input_tokens': 1328503, 'generated': 41225, 'clipped': 75, 'lead_cut': 0, 'probes': 1418} processes 1610 {'peak': 17251172352, 'free_mib': 7405}
+cooling 81
+cooling 81
+cooling 81
+cooling 82
+ACTIVE 100 {'calls': 1678, 'input_tokens': 1387360, 'generated': 43090, 'clipped': 79, 'lead_cut': 0, 'probes': 1478} processes 1662 {'peak': 17251172352, 'free_mib': 7405}
+cooling 81
+cooling 82
+cooling 82
+cooling 78
+ACTIVE 104 {'calls': 1746, 'input_tokens': 1449117, 'generated': 44878, 'clipped': 82, 'lead_cut': 0, 'probes': 1538} processes 1752 {'peak': 17251172352, 'free_mib': 7405}
+cooling 80
+cooling 81
+cooling 80
+cooling 81
+cooling 80
+ACTIVE 108 {'calls': 1814, 'input_tokens': 1503793, 'generated': 46674, 'clipped': 83, 'lead_cut': 0, 'probes': 1598} processes 1802 {'peak': 17251172352, 'free_mib': 7405}
+cooling 80
+COMPLETE 2f5579686fec13db8a0841da5120112298ce54871afdddb6343785ed0cd626d4 {'calls': 1831, 'input_tokens': 1516116, 'generated': 47146, 'clipped': 85, 'lead_cut': 0, 'probes': 1613, 'processes': 1814}
